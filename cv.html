@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdihakim Said - CV</title>
-    <meta name="description" content="CV of Abdihakim Said, Cloud & Platform Engineer in London: AWS, Azure, Kubernetes, Terraform, DevSecOps, SRE, AI infrastructure and FinOps.">
+    <title>Abdihakim Said – CV</title>
+    <meta name="author" content="Abdihakim Said">
+    <meta name="description" content="CV of Abdihakim Said, Site Reliability and Platform Engineer in London: Kubernetes (CKA), AWS, Azure, Terraform, Argo CD, SLOs, on-call and incident response. British citizen with full UK right to work.">
     <style>
         @page {
             size: A4;
@@ -65,16 +66,24 @@
             margin-top: 3px;
         }
 
-        .contact {
+        .contact,
+        .rtw {
             font-size: 8.8pt;
             margin-top: 5px;
         }
 
-        .contact span {
+        .rtw {
+            margin-top: 2px;
+            font-size: 8.4pt;
+        }
+
+        .contact span,
+        .rtw span {
             white-space: nowrap;
         }
 
-        .contact span + span::before {
+        .contact span + span::before,
+        .rtw span + span::before {
             content: "|";
             margin: 0 5px;
         }
@@ -91,6 +100,7 @@
             border-bottom: 0.75px solid #000;
             padding-bottom: 2px;
             margin-bottom: 6px;
+            break-after: avoid;
         }
 
         p {
@@ -99,7 +109,7 @@
 
         .skills {
             display: grid;
-            grid-template-columns: 185px 1fr;
+            grid-template-columns: 170px 1fr;
             row-gap: 2px;
         }
 
@@ -108,16 +118,12 @@
         }
 
         .role {
-            margin-top: 9px;
-        }
-
-        .role-head,
-        .org {
-            break-after: avoid;
-        }
-
-        li {
+            margin-top: 10px;
             break-inside: avoid;
+        }
+
+        .role.long {
+            break-inside: auto;
         }
 
         .role:first-of-type {
@@ -129,6 +135,7 @@
             justify-content: space-between;
             align-items: baseline;
             gap: 12px;
+            break-after: avoid;
         }
 
         .role-title {
@@ -142,14 +149,38 @@
         .org {
             font-style: italic;
             margin-bottom: 2px;
+            break-after: avoid;
         }
 
         ul {
-            padding-left: 15px;
+            list-style: none;
+            padding-left: 13px;
         }
 
         li {
-            margin-top: 1.5px;
+            margin-top: 2px;
+            position: relative;
+            break-inside: avoid;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: -11px;
+        }
+
+        .note {
+            font-size: 9.5pt;
+            margin-top: 3px;
+            padding-left: 13px;
+        }
+
+        .intro {
+            margin-bottom: 4px;
+        }
+
+        .project-name {
+            font-weight: 700;
         }
 
         .two-col {
@@ -177,13 +208,16 @@
                 gap: 0;
             }
 
-            .contact span + span::before {
+            .contact span + span::before,
+            .rtw span + span::before {
                 content: "";
                 margin: 0;
             }
 
-            .contact span {
+            .contact span,
+            .rtw span {
                 display: block;
+                white-space: normal;
             }
         }
 
@@ -204,35 +238,43 @@
 
     <header>
         <h1>Abdihakim Said</h1>
-        <div class="headline">Cloud &amp; Platform Engineer | AI Infrastructure &amp; FinOps | AWS Solutions Architect | CKA</div>
+        <div class="headline">Site Reliability &amp; Platform Engineer | Kubernetes (CKA) · AWS · Azure · Terraform</div>
         <div class="contact">
             <span>London, UK</span>
             <span><a href="mailto:abdihakim@humanlayer.uk">abdihakim@humanlayer.uk</a></span>
             <span><a href="https://www.linkedin.com/in/said-devops/">linkedin.com/in/said-devops</a></span>
             <span><a href="https://github.com/abdihakim-said">github.com/abdihakim-said</a></span>
-            <span><a href="https://humanlayer.uk">humanlayer.uk</a></span>
+        </div>
+        <div class="rtw">
+            <span>British citizen, full UK right to work (no sponsorship needed)</span>
+            <span>Work authorised in Austria and Romania</span>
+            <span>Eligible for SC vetting</span>
         </div>
     </header>
 
     <section>
         <h2>Profile</h2>
-        <p>Cloud and platform engineer with 6 years running production infrastructure on AWS and Azure, most of it in regulated healthcare. I build internal platforms with Terraform, Kubernetes and GitOps, put security gates into CI/CD, and run SRE practice: SLOs, observability, on-call and postmortems. Cut AWS costs by 63% at Moorfields Private Eye Hospital while keeping patient-facing systems at 99.95% uptime. Current focus is AI infrastructure: integrating LLM services (Amazon Bedrock, OpenAI, Azure AI) with cost controls and least-privilege guardrails.</p>
+        <p>Site reliability and platform engineer on AWS, Azure and Kubernetes (CKA), with 6 years in production infrastructure. Since 2022 at Luul Solutions: SLOs across 15+ services, production incidents led end to end, and CI on every pull request for a team of around 16 engineers. Before Luul, at Moorfields Private Eye Hospital, I cut AWS costs by 63% while patient-facing systems held 99.95% uptime. I started at Chelsea &amp; Westminster NHS, running Windows, Active Directory and SQL for 1,000+ staff. In my own time I build and open-source guardrails for running LLMs and AI agents safely.</p>
     </section>
 
     <section>
         <h2>Core Skills</h2>
         <dl class="skills">
+            <dt>Kubernetes &amp; GitOps</dt>
+            <dd>Kubernetes (CKA): EKS, AKS, GKE; Helm, Argo CD, Docker</dd>
+            <dt>Infrastructure as Code</dt>
+            <dd>Terraform (layered per-environment state, reusable modules for AWS, Azure and GCP), Packer golden images</dd>
+            <dt>CI/CD &amp; supply chain</dt>
+            <dd>GitHub Actions, Jenkins, Azure DevOps Pipelines, AWS CodePipeline; Trivy, tfsec, Checkov, Gitleaks, Amazon Inspector, SBOMs</dd>
+            <dt>SRE &amp; observability</dt>
+            <dd>SLOs and error budgets, alerting, on-call, incident response, runbooks, blameless postmortems; Prometheus, Grafana, CloudWatch, ELK, OpenTelemetry</dd>
             <dt>Cloud</dt>
-            <dd>AWS (EKS, EC2, Lambda, IAM, S3, DynamoDB, EFS, CloudWatch, Bedrock), Azure (AKS, Key Vault, ACR, AI Services), GCP (GKE)</dd>
-            <dt>Platform &amp; IaC</dt>
-            <dd>Terraform, Packer, CloudFormation, Kubernetes, Helm, ArgoCD (GitOps), Docker</dd>
-            <dt>CI/CD &amp; DevSecOps</dt>
-            <dd>GitHub Actions, Azure DevOps Pipelines, Jenkins, AWS CodePipeline; Trivy, tfsec, Checkov, Semgrep, Gitleaks, SBOMs; IAM least privilege</dd>
-            <dt>Observability &amp; SRE</dt>
-            <dd>Prometheus, Grafana, OpenTelemetry, ELK, CloudWatch; SLOs and error budgets, incident response, runbooks</dd>
-            <dt>AI Infrastructure &amp; FinOps</dt>
-            <dd>LLM integration (Amazon Bedrock, OpenAI, Azure AI), guardrails for AI agents, cloud cost optimisation</dd>
-            <dt>Languages &amp; Systems</dt>
+            <dd>AWS (primary: EKS, EC2, Lambda, IAM, S3, EFS, CloudWatch), Azure (AKS, Key Vault, ACR), GCP (GKE)</dd>
+            <dt>Security &amp; cost</dt>
+            <dd>Least-privilege IAM, permission boundaries, secrets via Key Vault CSI; right-sizing, scheduling and safe clean-up</dd>
+            <dt>AI infrastructure</dt>
+            <dd>Guardrails around LLM calls (budgets, PII redaction, tool allow-lists, human approval), Amazon Bedrock, OpenAI, Claude</dd>
+            <dt>Languages &amp; systems</dt>
             <dd>Python, Bash, PowerShell, Node.js; Linux, Windows Server, Active Directory, SQL</dd>
         </dl>
     </section>
@@ -240,71 +282,69 @@
     <section>
         <h2>Professional Experience</h2>
 
-        <div class="role">
+        <div class="role long">
             <div class="role-head">
-                <span class="role-title">Founder &amp; Cloud / AI Infrastructure Consultant</span>
-                <span class="dates">Feb 2026 – Present</span>
-            </div>
-            <div class="org">HumanLayer AI Ltd, London</div>
-            <ul>
-                <li>Independent consultancy offering AWS cost and reliability reviews, AI spend and guardrails reviews, and implementation sprints for UK engineering teams.</li>
-                <li>Open-sourced an AWS FinOps tool (Python, Terraform) that turns waste into an approval plan: gp2-to-gp3 migration with IOPS parity, safe snapshot clean-up, Compute Optimizer rightsizing, and read-only versus least-privilege apply roles.</li>
-                <li>Open-sourced an LLM guardrails gateway (Python): per-team budgets enforced before each model call, cost per call, redaction of personal data, tool allow-lists, human approval for risky agent actions and a tamper-evident audit log.</li>
-                <li>Built a multi-agent banking assistant (Python, Claude, MCP): PII redacted before the model, agents limited to MCP tool servers, customer confirmation before any action, cost and trace per turn, and an evaluation suite in CI.</li>
-                <li>Built an LLM pilot-to-production platform on private GKE (London): vLLM serving with RAG and PII redaction, Argo CD GitOps, Argo Rollouts canaries gated by an evaluation suite and Prometheus error rate, and MLflow 3 tracing.</li>
-            </ul>
-        </div>
-
-        <div class="role">
-            <div class="role-head">
-                <span class="role-title">Site Reliability Engineer &amp; Cloud AI Integration Specialist</span>
+                <span class="role-title">Site Reliability Engineer &amp; Cloud AI Integration Specialist | Luul Solutions Ltd</span>
                 <span class="dates">Aug 2022 – Present</span>
             </div>
-            <div class="org">Luul Solutions Ltd, London (contract, via HumanLayer AI Ltd since Feb 2026)</div>
+            <div class="org">Contract. London, Hybrid. Contracted via my own company, HumanLayer AI Ltd, since Feb 2026.</div>
             <ul>
-                <li>Implemented an SLA/SLO/SLI framework with automated monitoring across 15+ services.</li>
-                <li>Built a golden-image pipeline (Packer, Trivy, Amazon Inspector) and a Terraform-provisioned Jenkins platform on AWS with a disposable, EFS-backed controller and security-gated infrastructure pipelines (tfsec, Checkov, Gitleaks, approval before production).</li>
-                <li>Delivered GitOps on Azure AKS: layered Terraform, build-once images promoted by Git commit, ArgoCD, Key Vault secrets via CSI, and a Trivy image gate with SBOMs.</li>
-                <li>Added an Azure DevOps pipeline for the AKS platform (Terraform validate, Helm lint, Checkov results in the Tests tab, then plan and approval-gated apply through workload identity federation), and cleared a 100-finding Checkov backlog that had blocked the infrastructure pipeline: 55 fixed in Terraform, 44 accepted with documented reasons.</li>
-                <li>Ran production Kubernetes (EKS, AKS, GKE) and CI/CD with GitHub Actions and AWS CodePipeline; maintained reusable Terraform modules for AWS, Azure and GCP.</li>
-                <li>Built AI integrations with guardrails: Amazon Bedrock drafting IAM policies within permission boundaries, and serverless services orchestrating Azure AI Speech, OpenAI and Google Vision.</li>
-                <li>Built monitoring, logging and alerting (Prometheus, Grafana, CloudWatch, ELK) with on-call rotation, runbooks and postmortems.</li>
+                <li>Introduced an SLA/SLO/SLI framework with automated alerting across 15+ services, and ran on-call, runbooks and blameless postmortems on it.</li>
+                <li>Led two production incidents end to end, from triage to preventive fix: a deploy that reported success while the old image was still running (proved by image digest, fixed through GitOps), and a disk still full after clean-up (a deleted file held open by a running process; added an alert that fires before writes fail).</li>
+                <li>Moved CI onto pull requests for a team of around 16 engineers, so every change is tested and built in about 3.5 minutes before merge instead of breaking develop. Fixed a shallow clone that gave every build the same version number, so each release now traces to a commit.</li>
+                <li>Built a golden-image pipeline (Packer, Trivy, Amazon Inspector) and a Terraform-provisioned Jenkins on AWS with tfsec, Checkov and Gitleaks gates.</li>
+                <li>Built GitOps on Azure AKS: layered Terraform, build-once images promoted by Git commit, Argo CD, Key Vault secrets via the CSI driver, and a Trivy gate with SBOMs.</li>
+                <li>Ran production Kubernetes on EKS, AKS and GKE from reusable Terraform modules, with Prometheus, Grafana, CloudWatch and ELK for metrics, logs and alerting.</li>
+                <li>Ran an onboarding audit of 1,233 commits and turned it into a prioritised 25-item DevOps backlog (P0 to P3) and a 20-diagram architecture guide for leadership.</li>
             </ul>
         </div>
 
         <div class="role">
             <div class="role-head">
-                <span class="role-title">Cloud Engineer &amp; Infrastructure Specialist</span>
+                <span class="role-title">Cloud Engineer &amp; Infrastructure Specialist | Moorfields Private Eye Hospital</span>
                 <span class="dates">Feb 2021 – Aug 2022</span>
             </div>
-            <div class="org">Moorfields Private Eye Hospital, London</div>
+            <div class="org">London</div>
             <ul>
-                <li>Reduced AWS costs by 63% through right-sizing, automation and scheduling.</li>
-                <li>Ran highly available infrastructure for patient-facing systems at 99.95% uptime.</li>
-                <li>Implemented monitoring and alerting for critical healthcare systems and took part in the on-call rotation.</li>
-                <li>Built automated backup and disaster-recovery procedures, tested regularly.</li>
+                <li>Cut AWS costs by 63% through right-sizing, automation and scheduling, while patient-facing systems held 99.95% uptime.</li>
+                <li>Started from data, not recommendations: tagging so every resource had an owner and a purpose, changes in staging first, and a rollback plan before touching anything.</li>
+                <li>Automated backup and disaster recovery, and tested them regularly.</li>
+                <li>On-call for production systems where downtime affected patient care.</li>
             </ul>
         </div>
 
         <div class="role">
             <div class="role-head">
-                <span class="role-title">System Administrator &amp; Production Support</span>
+                <span class="role-title">System Administrator &amp; Production Support | Chelsea &amp; Westminster NHS FT</span>
                 <span class="dates">Mar 2020 – Feb 2021</span>
             </div>
-            <div class="org">Chelsea &amp; Westminster Hospital NHS Foundation Trust, London</div>
+            <div class="org">Contract. London. Chelsea and Westminster Hospital NHS Foundation Trust.</div>
             <ul>
-                <li>Administered Windows Server, Active Directory, DNS and Group Policy for 1,000+ staff.</li>
-                <li>Automated patching and maintenance with PowerShell; managed Remote Desktop Services for clinical remote access.</li>
-                <li>Maintained SQL databases for hospital systems and automated secure SFTP transfers between departments.</li>
+                <li>Windows Server, Active Directory, DNS and Group Policy for 1,000+ staff.</li>
+                <li>Automated patching with PowerShell; ran Remote Desktop Services for clinical remote access.</li>
+                <li>SQL maintenance and SFTP transfers between departments.</li>
             </ul>
         </div>
     </section>
 
     <section>
+        <h2>Open Source &amp; Independent Work</h2>
+        <p class="intro">Director, HumanLayer AI Ltd, my own limited company (since Feb 2026). My Luul contract runs through it. Everything below was built in my own time, in my own AWS and Azure accounts, with no customer data.</p>
+        <ul>
+            <li><span class="project-name">LLM guardrails gateway</span> (open source, Python, 21 tests): wraps every model call and agent tool call in deterministic controls. Per-team budgets reserved before each call, redaction of personal data before anything is logged, tool allow-lists, single-use human approval for risky tools, and a tamper-evident audit log with OpenTelemetry traces.</li>
+            <li><span class="project-name">AWS FinOps tool: plan, approve, apply</span> (open source, Python, Terraform, 33 tests): finds AWS waste and writes a plan. Nothing changes until a named person approves it, and every action is re-checked against the live resource first. gp2 to gp3 with IOPS parity, safe snapshot clean-up, a read-only scan role and an apply role limited to three actions.</li>
+            <li><span class="project-name">AI-assisted IAM with Amazon Bedrock</span> (lab, built in my own AWS account): Bedrock drafts least-privilege IAM policies from plain-English requests, and permission boundaries cap what any generated policy can grant.</li>
+            <li><span class="project-name">Serverless AI integration</span> (lab, built in my own AWS account, sample data): AWS Lambda services orchestrating Azure AI Speech, OpenAI and Google Vision, with Cognito JWT authentication and Terraform.</li>
+            <li><span class="project-name">UK banking agent platform</span> (reference build, synthetic customers, 118 tests): PII redacted before any model sees it, agents reach backends only through MCP tool servers, and the customer confirms every action. A 39-attack AI red team runs in CI and fails the build on any successful attack.</li>
+        </ul>
+        <p class="note">Public, anonymised rebuilds of my Luul Jenkins and AKS work are also on GitHub: jenkins-enterprise-platform and robot-shop-azure-platform.</p>
+    </section>
+
+    <section>
         <h2>Certifications</h2>
         <ul>
-            <li>AWS Certified Solutions Architect – Associate</li>
             <li>Certified Kubernetes Administrator (CKA)</li>
+            <li>AWS Certified Solutions Architect – Associate</li>
         </ul>
     </section>
 
