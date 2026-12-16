@@ -170,7 +170,7 @@
         }
 
         .note {
-            font-size: 9.5pt;
+            font-size: 10.5pt;
             margin-top: 3px;
             padding-left: 13px;
         }
@@ -241,7 +241,7 @@
         <div class="headline">Site Reliability &amp; Platform Engineer | Kubernetes (CKA) · AWS · Azure · Terraform</div>
         <div class="contact">
             <span>London, UK</span>
-            <span><a href="mailto:abdihakim@humanlayer.uk">abdihakim@humanlayer.uk</a></span>
+            <span><a href="mailto:abdihakimsaid1@gmail.com">abdihakimsaid1@gmail.com</a></span>
             <span><a href="https://www.linkedin.com/in/said-devops/">linkedin.com/in/said-devops</a></span>
             <span><a href="https://github.com/abdihakim-said">github.com/abdihakim-said</a></span>
         </div>
@@ -294,6 +294,7 @@
                 <li>Moved CI onto pull requests for a team of around 16 engineers, so every change is tested and built in about 3.5 minutes before merge instead of breaking develop. Fixed a shallow clone that gave every build the same version number, so each release now traces to a commit.</li>
                 <li>Built a golden-image pipeline (Packer, Trivy, Amazon Inspector) and a Terraform-provisioned Jenkins on AWS with tfsec, Checkov and Gitleaks gates.</li>
                 <li>Built GitOps on Azure AKS: layered Terraform, build-once images promoted by Git commit, Argo CD, Key Vault secrets via the CSI driver, and a Trivy gate with SBOMs.</li>
+                <li>Added an Azure DevOps pipeline for the AKS platform (Terraform validate, Helm lint, Checkov, then plan and an approval-gated apply through workload identity federation), and cleared a 100-finding Checkov backlog that had blocked it: 55 fixed in Terraform, 44 accepted with documented reasons.</li>
                 <li>Ran production Kubernetes on EKS, AKS and GKE from reusable Terraform modules, with Prometheus, Grafana, CloudWatch and ELK for metrics, logs and alerting.</li>
                 <li>Ran an onboarding audit of 1,233 commits and turned it into a prioritised 25-item DevOps backlog (P0 to P3) and a 20-diagram architecture guide for leadership.</li>
             </ul>
@@ -304,7 +305,7 @@
                 <span class="role-title">Cloud Engineer &amp; Infrastructure Specialist | Moorfields Private Eye Hospital</span>
                 <span class="dates">Feb 2021 – Aug 2022</span>
             </div>
-            <div class="org">London</div>
+            <div class="org">Full-time. London.</div>
             <ul>
                 <li>Cut AWS costs by 63% through right-sizing, automation and scheduling, while patient-facing systems held 99.95% uptime.</li>
                 <li>Started from data, not recommendations: tagging so every resource had an owner and a purpose, changes in staging first, and a rollback plan before touching anything.</li>

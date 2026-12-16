@@ -315,7 +315,7 @@ footer a { color: var(--on-ink-muted); }
         <div class="shot" style="background:#fff"><img src="assets/llm-pilot-architecture.png" alt="Architecture: Argo CD syncs a private GKE platform; assistant-api releases as an Argo Rollouts canary that only promotes when the evaluation suite and error-rate gate pass; vLLM serves the model; MLflow records traces" loading="lazy" style="object-fit:contain;object-position:center"></div>
         <div class="body">
           <h3>LLM pilot to production on GKE</h3>
-          <p>A UK bank's GenAI assistant stuck in pilot, taken to production: private GKE in London, self-hosted vLLM serving with RAG and PII redaction, MLflow traces and Grafana dashboards, and canary releases that only promote when the evaluation suite passes.</p>
+          <p>A reference build, on synthetic data, for taking a bank's GenAI assistant from pilot to production: private GKE in London, self-hosted vLLM serving with RAG and PII redaction, MLflow traces and Grafana dashboards, and canary releases that only promote when the evaluation suite passes.</p>
           <div class="tags"><span class="tag">GKE</span><span class="tag">vLLM</span><span class="tag">Argo CD &amp; Rollouts</span><span class="tag">MLflow</span></div>
           <div class="links"><a href="https://github.com/abdihakim-said/llm-pilot-to-production" target="_blank" rel="noopener">Architecture &amp; code &rarr;</a></div>
         </div>
@@ -438,6 +438,7 @@ footer a { color: var(--on-ink-muted); }
             <li>Moved CI onto pull requests for a team of around 16 engineers, so every change is tested and built in about 3.5 minutes before merge</li>
             <li>Built a golden-image pipeline (Packer, Trivy, Amazon Inspector) and a Terraform-provisioned Jenkins on AWS with tfsec, Checkov and Gitleaks gates</li>
             <li>Built GitOps on Azure AKS: layered Terraform, build-once images promoted by Git commit, Argo CD, Key Vault secrets via the CSI driver, and a Trivy gate with SBOMs</li>
+            <li>Cleared a 100-finding Checkov backlog that had blocked the AKS infrastructure pipeline: 55 fixed in Terraform, 44 accepted with documented reasons</li>
             <li>Ran production Kubernetes on EKS, AKS and GKE, and an onboarding audit of 1,233 commits that became a prioritised 25-item DevOps backlog</li>
           </ul></div>
       </article>
@@ -449,7 +450,7 @@ footer a { color: var(--on-ink-muted); }
           <li>Built two AI infrastructure reference builds on synthetic data: a multi-agent banking assistant and an LLM pilot-to-production platform on GKE</li></ul></div>
       </article>
       <article class="job">
-        <div class="when"><strong>Moorfields Private Eye Hospital</strong>Feb 2021 – Aug 2022<br>London, UK</div>
+        <div class="when"><strong>Moorfields Private Eye Hospital</strong>Feb 2021 – Aug 2022<br>London, UK<br>Full-time</div>
         <div><h3>Cloud Engineer &amp; Infrastructure Specialist</h3>
           <ul>
             <li>Reduced AWS costs by <span class="metric">63%</span> through right-sizing, automation and scheduling</li>
