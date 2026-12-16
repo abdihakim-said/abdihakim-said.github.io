@@ -244,7 +244,7 @@ footer a { color: var(--on-ink-muted); }
     <div>
       <p class="eyebrow">Platform engineering · AI infrastructure · FinOps</p>
       <h1 id="hero-title">Cloud platforms that stay <em>reliable, secure and affordable</em>, including the AI running on them.</h1>
-      <p class="lede">I'm <strong>Abdihakim Said</strong>, a platform engineer with 6 years in production infrastructure on AWS and Azure, most of it in regulated healthcare. Through <strong>HumanLayer AI Ltd</strong> I run fixed-price reviews for UK engineering teams: 2 weeks, read-only access, and a written report you keep.</p>
+      <p class="lede">I'm <strong>Abdihakim Said</strong>, a platform engineer with 6 years in production infrastructure on AWS and Azure, the last four as a site reliability engineer at Luul Solutions. Through <strong>HumanLayer AI Ltd</strong> I run fixed-price reviews for UK engineering teams: 2 weeks, read-only access, and a written report you keep.</p>
       <div class="ctas">
         <a class="btn btn-accent" href="#contact">Book a free 30-minute call</a>
         <a class="btn btn-ghost" href="#work-with-me">See the reviews</a>
@@ -265,9 +265,9 @@ footer a { color: var(--on-ink-muted); }
 <div class="trust">
   <div class="wrap">
     <span>Experience from</span>
+    <strong>Luul Solutions</strong>
     <strong>Moorfields Private Eye Hospital</strong>
     <strong>Chelsea &amp; Westminster Hospital NHS Foundation Trust</strong>
-    <strong>Luul Solutions</strong>
   </div>
 </div>
 
@@ -315,7 +315,7 @@ footer a { color: var(--on-ink-muted); }
         <div class="shot" style="background:#fff"><img src="assets/llm-pilot-architecture.png" alt="Architecture: Argo CD syncs a private GKE platform; assistant-api releases as an Argo Rollouts canary that only promotes when the evaluation suite and error-rate gate pass; vLLM serves the model; MLflow records traces" loading="lazy" style="object-fit:contain;object-position:center"></div>
         <div class="body">
           <h3>LLM pilot to production on GKE</h3>
-          <p>A UK bank's GenAI assistant stuck in pilot, taken to production: private GKE in London, self-hosted vLLM serving with RAG and PII redaction, MLflow traces and Grafana dashboards, and canary releases that only promote when the evaluation suite passes.</p>
+          <p>A reference build, on synthetic data, for taking a bank's GenAI assistant from pilot to production: private GKE in London, self-hosted vLLM serving with RAG and PII redaction, MLflow traces and Grafana dashboards, and canary releases that only promote when the evaluation suite passes.</p>
           <div class="tags"><span class="tag">GKE</span><span class="tag">vLLM</span><span class="tag">Argo CD &amp; Rollouts</span><span class="tag">MLflow</span></div>
           <div class="links"><a href="https://github.com/abdihakim-said/llm-pilot-to-production" target="_blank" rel="noopener">Architecture &amp; code &rarr;</a></div>
         </div>
@@ -323,7 +323,7 @@ footer a { color: var(--on-ink-muted); }
     </div>
 
     <h3 class="subhead">Selected platform work</h3>
-    <p class="subnote">Platforms I have designed and delivered. The code is published in anonymised form, with employer and client details removed.</p>
+    <p class="subnote">The Jenkins and AKS platforms are public, anonymised rebuilds of work I did at Luul Solutions. The Bedrock IAM and serverless AI builds are labs I built in my own AWS account, with sample data.</p>
     <div class="platforms">
       <article class="platform">
         <div class="thumb"><img src="assets/jenkins-enterprise-platform.png" alt="Architecture: golden-AMI pipeline, infrastructure pipeline, disposable runtime and operations" loading="lazy"></div>
@@ -430,26 +430,27 @@ footer a { color: var(--on-ink-muted); }
     </div>
     <div class="timeline">
       <article class="job">
-        <div class="when"><strong>HumanLayer AI Ltd</strong>Feb 2026 – Present<br>London, UK</div>
-        <div><h3>Founder &amp; Cloud / AI Infrastructure Consultant</h3>
-          <ul><li>Independent consultancy offering AWS cost and reliability reviews, AI spend and guardrails reviews, and implementation sprints for UK engineering teams</li>
-          <li>Open-sourced an AWS FinOps tool and an LLM guardrails gateway (see Open source, above)</li>
-          <li>Built two AI infrastructure reference builds: a multi-agent banking assistant and an LLM pilot-to-production platform on GKE</li></ul></div>
-      </article>
-      <article class="job">
-        <div class="when"><strong>Luul Solutions Ltd</strong>Aug 2022 – Present<br>London, UK<br>Contract, via HumanLayer AI Ltd since Feb 2026</div>
+        <div class="when"><strong>Luul Solutions Ltd</strong>Aug 2022 – Present<br>London, UK · Hybrid<br>Contract, via my own company HumanLayer AI Ltd since Feb 2026</div>
         <div><h3>Site Reliability Engineer &amp; Cloud AI Integration Specialist</h3>
           <ul>
-            <li>Implemented an SLA/SLO/SLI framework with automated monitoring across 15+ services</li>
-            <li>Built a golden-image pipeline (Packer, Trivy, Amazon Inspector) and a Terraform-provisioned Jenkins platform on AWS with a disposable, EFS-backed controller and security-gated infrastructure pipelines</li>
-            <li>Delivered GitOps on Azure AKS: layered Terraform, build-once images promoted by Git commit, ArgoCD, Key Vault secrets via CSI, and a Trivy image gate with SBOMs</li>
-            <li>Ran production Kubernetes (EKS, AKS, GKE) and CI/CD with GitHub Actions and AWS CodePipeline; maintained reusable Terraform modules for AWS, Azure and GCP</li>
-            <li>Built AI integrations with guardrails: Amazon Bedrock drafting IAM policies within permission boundaries, and serverless services orchestrating Azure AI Speech, OpenAI and Google Vision</li>
-            <li>Built monitoring, logging and alerting (Prometheus, Grafana, CloudWatch, ELK) with on-call rotation and postmortems</li>
+            <li>Introduced an SLA/SLO/SLI framework with automated alerting across <span class="metric">15+</span> services, and ran on-call, runbooks and blameless postmortems on it</li>
+            <li>Led two production incidents end to end, from triage to preventive fix: a deploy that reported success while the old image was still running, and a disk still full after clean-up</li>
+            <li>Moved CI onto pull requests for a team of around 16 engineers, so every change is tested and built in about 3.5 minutes before merge</li>
+            <li>Built a golden-image pipeline (Packer, Trivy, Amazon Inspector) and a Terraform-provisioned Jenkins on AWS with tfsec, Checkov and Gitleaks gates</li>
+            <li>Built GitOps on Azure AKS: layered Terraform, build-once images promoted by Git commit, Argo CD, Key Vault secrets via the CSI driver, and a Trivy gate with SBOMs</li>
+            <li>Cleared a 100-finding Checkov backlog that had blocked the AKS infrastructure pipeline: 55 fixed in Terraform, 44 accepted with documented reasons</li>
+            <li>Ran production Kubernetes on EKS, AKS and GKE, and an onboarding audit of 1,233 commits that became a prioritised 25-item DevOps backlog</li>
           </ul></div>
       </article>
       <article class="job">
-        <div class="when"><strong>Moorfields Private Eye Hospital</strong>Feb 2021 – Aug 2022<br>London, UK</div>
+        <div class="when"><strong>HumanLayer AI Ltd</strong>Since Feb 2026<br>London, UK</div>
+        <div><h3>Director</h3>
+          <ul><li>My own limited company. My Luul contract runs through it, and it offers the fixed-price reviews above</li>
+          <li>Open-sourced an AWS FinOps tool and an LLM guardrails gateway (see Open source, above)</li>
+          <li>Built two AI infrastructure reference builds on synthetic data: a multi-agent banking assistant and an LLM pilot-to-production platform on GKE</li></ul></div>
+      </article>
+      <article class="job">
+        <div class="when"><strong>Moorfields Private Eye Hospital</strong>Feb 2021 – Aug 2022<br>London, UK<br>Full-time</div>
         <div><h3>Cloud Engineer &amp; Infrastructure Specialist</h3>
           <ul>
             <li>Reduced AWS costs by <span class="metric">63%</span> through right-sizing, automation and scheduling</li>
@@ -482,9 +483,9 @@ footer a { color: var(--on-ink-muted); }
     </div>
     <div class="skills">
       <div><h3>Cloud</h3><p><strong>AWS:</strong> EC2, EKS, Lambda, DynamoDB, S3, IAM, CloudWatch, Bedrock</p><p><strong>Azure:</strong> AKS, Key Vault, ACR, AI Speech</p><p><strong>GCP:</strong> GKE, Vision AI</p></div>
-      <div><h3>Platform engineering</h3><p><strong>IaC:</strong> Terraform, Packer, CloudFormation</p><p><strong>Kubernetes:</strong> EKS, AKS, Helm, ArgoCD</p><p><strong>CI/CD:</strong> GitHub Actions, Jenkins, AWS CodePipeline</p><p><strong>Languages:</strong> Python, Bash, PowerShell, TypeScript/Node.js</p></div>
+      <div><h3>Platform engineering</h3><p><strong>IaC:</strong> Terraform, Packer</p><p><strong>Kubernetes:</strong> EKS, AKS, GKE, Helm, Argo CD</p><p><strong>CI/CD:</strong> GitHub Actions, Jenkins, AWS CodePipeline</p><p><strong>Languages:</strong> Python, Bash, PowerShell, TypeScript/Node.js</p></div>
       <div><h3>DevSecOps</h3><p><strong>Scanning:</strong> Trivy, tfsec, Checkov, Semgrep, Gitleaks, SBOMs</p><p><strong>Cloud security:</strong> IAM least privilege, permission boundaries, GuardDuty, Security Hub</p></div>
-      <div><h3>Observability &amp; SRE</h3><p><strong>Observability:</strong> OpenTelemetry, Prometheus, Grafana, CloudWatch, ELK, Jaeger</p><p><strong>Practice:</strong> SLOs and error budgets, alerting, runbooks, postmortems</p></div>
+      <div><h3>Observability &amp; SRE</h3><p><strong>Observability:</strong> OpenTelemetry, Prometheus, Grafana, CloudWatch, ELK, Jaeger</p><p><strong>Practice:</strong> SLOs and error budgets, alerting, on-call, incident response, runbooks, postmortems</p></div>
       <div><h3>AI infrastructure &amp; FinOps</h3><p><strong>LLM integration:</strong> OpenAI (tool calling), Amazon Bedrock, Azure AI</p><p><strong>AI guardrails:</strong> least-privilege and ownership checks for agent tools, deterministic checks on model output</p><p><strong>Cloud cost:</strong> right-sizing, scheduling, cost automation</p></div>
     </div>
     <div class="certs">
