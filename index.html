@@ -32,30 +32,50 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="aurora" aria-hidden="true">
-  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <svg class="aurora-static" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
     <defs>
-      <linearGradient id="ribbon-cyan" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-        <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.95"/>
-        <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
-      </linearGradient>
-      <linearGradient id="ribbon-cobalt" x1="1" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#3B82F6" stop-opacity="0"/>
-        <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.9"/>
-        <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-      </linearGradient>
-      <linearGradient id="ribbon-violet" x1="0" y1="1" x2="1" y2="0">
-        <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
-        <stop offset="50%" stop-color="#818CF8" stop-opacity="0.85"/>
-        <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-      </linearGradient>
+      <radialGradient id="nebula-a" cx="78%" cy="22%" r="42%">
+        <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+        <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="nebula-b" cx="18%" cy="78%" r="40%">
+        <stop offset="0%" stop-color="#818CF8" stop-opacity="0.2"/>
+        <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+      </radialGradient>
     </defs>
-    <path class="aurora-ribbon r1" d="M-40 210 C 220 80, 420 340, 700 220 S 1120 80, 1500 260"/>
-    <path class="aurora-ribbon r2" d="M-60 430 C 260 300, 480 560, 760 410 S 1180 280, 1520 470"/>
-    <path class="aurora-ribbon r3" d="M-20 640 C 240 520, 520 760, 820 610 S 1200 500, 1500 690"/>
-    <path class="aurora-ribbon r4" d="M-80 140 C 300 260, 540 40, 860 180 S 1240 300, 1540 120"/>
+    <rect width="1440" height="900" fill="url(#nebula-a)"/>
+    <rect width="1440" height="900" fill="url(#nebula-b)"/>
+    <g fill="#E2E8F0" opacity="0.7">
+      <circle cx="120" cy="80" r="1.2"/><circle cx="260" cy="160" r="0.9"/><circle cx="410" cy="70" r="1.1"/>
+      <circle cx="540" cy="210" r="0.8"/><circle cx="690" cy="90" r="1.3"/><circle cx="820" cy="180" r="0.8"/>
+      <circle cx="980" cy="60" r="1"/><circle cx="1120" cy="140" r="1.2"/><circle cx="1280" cy="90" r="0.9"/>
+      <circle cx="180" cy="320" r="0.8"/><circle cx="340" cy="410" r="1.1"/><circle cx="500" cy="360" r="0.7"/>
+      <circle cx="760" cy="300" r="1"/><circle cx="910" cy="390" r="0.8"/><circle cx="1210" cy="340" r="1.1"/>
+      <circle cx="150" cy="560" r="1"/><circle cx="300" cy="640" r="0.8"/><circle cx="470" cy="590" r="1.2"/>
+      <circle cx="640" cy="700" r="0.9"/><circle cx="880" cy="620" r="1"/><circle cx="1090" cy="680" r="0.8"/>
+      <circle cx="1300" cy="610" r="1.1"/><circle cx="220" cy="780" r="0.9"/><circle cx="760" cy="820" r="1"/>
+    </g>
+    <g fill="none" stroke-linecap="round" opacity="0.55">
+      <path d="M860 210 L1040 170 L1220 250 L1180 430 L980 470 L860 340 Z" stroke="#38BDF8" stroke-width="1.4"/>
+      <path d="M1040 170 L1180 430" stroke="#3B82F6" stroke-width="1.2"/>
+      <path d="M1220 250 L1320 180" stroke="#818CF8" stroke-width="1.2"/>
+      <path d="M980 470 L1120 560" stroke="#38BDF8" stroke-width="1.2"/>
+    </g>
+    <g fill="#0A1128" stroke="#38BDF8" stroke-width="1.6">
+      <circle cx="860" cy="210" r="16"/><circle cx="1040" cy="170" r="16"/><circle cx="1220" cy="250" r="16"/>
+      <circle cx="860" cy="340" r="16"/><circle cx="1180" cy="430" r="16"/><circle cx="980" cy="470" r="16"/>
+      <circle cx="1320" cy="180" r="14"/><circle cx="1120" cy="560" r="14"/>
+    </g>
+    <g fill="none" stroke="#7DD3FC" stroke-width="1.3" stroke-linecap="round">
+      <path d="M852 214c0-4 3-7 7-7 1-4 6-5 8-2 4 0 6 3 5 6 3 1 3 5 0 6h-16c-3 0-5-2-4-3z"/>
+      <path d="M1040 163l6 3v7l-6 3-6-3v-7z"/>
+      <path d="M1214 246c0-4 3-7 7-7 1-4 6-5 8-2 4 0 6 3 5 6 3 1 3 5 0 6h-16c-3 0-5-2-4-3z"/>
+      <ellipse cx="860" cy="336" rx="6" ry="2.4"/><path d="M854 336v8c0 1.4 2.7 2.4 6 2.4s6-1 6-2.4v-8"/>
+      <path d="M1180 423l6 3v6c0 4-3 7-6 8-3-1-6-4-6-8v-6z"/>
+      <ellipse cx="980" cy="466" rx="6" ry="2.4"/><path d="M974 466v8c0 1.4 2.7 2.4 6 2.4s6-1 6-2.4v-8"/>
+    </g>
   </svg>
-  <canvas id="aurora-particles"></canvas>
+  <canvas id="space-architecture"></canvas>
 </div>
 
 <div class="page">
