@@ -74,6 +74,7 @@ button, input, textarea { font: inherit; }
   height: 100%;
 }
 .aurora-static { display: none; }
+.aurora-static-mobile { display: none; }
 
 .page { position: relative; z-index: 1; }
 
@@ -481,6 +482,11 @@ footer a:hover { color: var(--white); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .aurora canvas { display: none; }
-  .aurora-static { display: block; }
+  .aurora-static-desktop { display: block; }
   .btn:hover { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) and (max-width: 760px) {
+  .aurora-static-desktop { display: none; }
+  .aurora-static-mobile { display: block; }
 }
