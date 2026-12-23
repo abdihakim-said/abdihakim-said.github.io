@@ -1,0 +1,92 @@
+/* Sales sections: how-it-works flow, case study chart, guarantee, sample report, access, FAQ, trust strip. */
+.trust { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 26px; font: 500 13px var(--mono); color: var(--muted); letter-spacing: .02em; }
+.trust span::before { content: "✓ "; color: var(--cyan); }
+
+/* How it works: animated pipeline */
+.flow { padding: 28px; }
+.flow svg { width: 100%; height: auto; display: block; }
+.flow .node rect { fill: rgba(10,17,40,.9); stroke: var(--line); stroke-width: 1.5; }
+.flow .node.human rect { stroke: var(--cyan); }
+.flow .node text { fill: var(--white); font: 600 15px var(--display); text-anchor: middle; }
+.flow .node .sub { fill: var(--muted); font: 400 12px var(--sans); }
+.flow .node .ico { font: 22px var(--sans); }
+.flow .wire { stroke: rgba(148,163,184,.35); stroke-width: 2; fill: none; }
+.flow .pulse { stroke: url(#flowGrad); stroke-width: 3; fill: none; stroke-dasharray: 26 600; animation: flowdash 3.2s linear infinite; }
+.flow .gate { fill: none; stroke: var(--cyan); stroke-width: 2; stroke-dasharray: 4 5; animation: spin 9s linear infinite; transform-box: fill-box; transform-origin: center; }
+.flow-steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; margin-top: 18px; }
+.flow-steps p { color: var(--muted); font-size: 15px; }
+.flow-steps b { color: var(--white); display: block; font-family: var(--display); font-size: 15px; margin-bottom: 4px; }
+@keyframes flowdash { from { stroke-dashoffset: 626; } to { stroke-dashoffset: 0; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Case study */
+.case { display: grid; grid-template-columns: 1.1fr 1fr; gap: 22px; padding: 28px; align-items: center; }
+.case dl { display: grid; gap: 14px; }
+.case dt { font: 500 12px var(--mono); color: var(--cyan); text-transform: uppercase; letter-spacing: .06em; }
+.case dd { margin: 2px 0 0; color: var(--slate); }
+.chart svg { width: 100%; height: auto; }
+.chart .bar { fill: url(#barA); transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); transition: transform 1.1s cubic-bezier(.2,.8,.2,1); }
+.chart .bar.after { fill: url(#barB); transition-delay: .35s; }
+.chart.on .bar { transform: scaleY(1); }
+.chart text { fill: var(--muted); font: 500 12px var(--mono); }
+.chart .big { fill: var(--white); font: 700 30px var(--display); }
+.chart .up { stroke: #34D399; stroke-width: 2.5; fill: none; stroke-dasharray: 400; stroke-dashoffset: 400; transition: stroke-dashoffset 1.6s .6s ease; }
+.chart.on .up { stroke-dashoffset: 0; }
+.chart .uptxt { fill: #34D399; }
+
+/* Offers v2 */
+.offer.featured { border-color: rgba(56,189,248,.55); box-shadow: 0 0 0 1px rgba(56,189,248,.25), var(--shadow); }
+.offer .badge { align-self: flex-start; font: 600 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: #041018; background: linear-gradient(135deg, var(--cyan), var(--cobalt)); padding: 5px 9px; border-radius: 999px; }
+.offer ul { margin: 0; padding-left: 18px; color: var(--slate); display: grid; gap: 6px; font-size: 15px; }
+.guarantee { margin-top: 22px; padding: 22px 26px; display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center; }
+.guarantee svg { width: 54px; height: 54px; }
+.guarantee h3 { margin-bottom: 4px; }
+.guarantee p { color: var(--muted); }
+.partner { margin-top: 14px; color: var(--muted); font-size: 15px; }
+.partner b { color: var(--white); }
+
+/* Sample report */
+.report-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: stretch; }
+.report { background: #F8FAFC; color: #0F172A; border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); position: relative; overflow: hidden; font-family: var(--sans); }
+.report h4 { font: 700 18px var(--display); margin: 0 0 4px; }
+.report .meta { font: 500 11px var(--mono); color: #64748B; margin-bottom: 16px; }
+.report table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.report th, .report td { text-align: left; padding: 7px 6px; border-bottom: 1px solid #E2E8F0; }
+.report th { font: 600 11px var(--mono); color: #475569; text-transform: uppercase; }
+.report td.s { font-weight: 700; color: #047857; font-variant-numeric: tabular-nums; }
+.report .risk { font: 600 10px var(--mono); padding: 2px 6px; border-radius: 6px; background: #DCFCE7; color: #166534; }
+.report .risk.m { background: #FEF3C7; color: #92400E; }
+.report .fade { position: absolute; inset: auto 0 0 0; height: 90px; background: linear-gradient(transparent, #F8FAFC); }
+.report .total { margin-top: 14px; display: flex; justify-content: space-between; font: 700 15px var(--display); }
+.access { padding: 26px; display: flex; flex-direction: column; gap: 12px; }
+.access pre { margin: 0; background: rgba(2,6,23,.7); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font: 12.5px/1.5 var(--mono); color: var(--slate); overflow-x: auto; }
+.access pre .k { color: var(--cyan); }
+.access ul { margin: 0; padding-left: 18px; color: var(--slate); display: grid; gap: 6px; }
+
+/* FAQ */
+.faq { display: grid; gap: 10px; max-width: 860px; }
+.faq details { padding: 18px 22px; }
+.faq summary { cursor: pointer; font: 600 17px var(--display); color: var(--white); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--cyan); font-size: 22px; line-height: 1; transition: transform .2s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { color: var(--muted); margin-top: 10px; }
+
+.hiring { margin-top: 16px; padding: 16px 20px; border-left: 3px solid var(--cyan); color: var(--slate); }
+.contact-form select { width: 100%; }
+.reply-note { font: 500 13px var(--mono); color: var(--cyan); margin-top: 6px; }
+
+@media (max-width: 980px) {
+  .case, .report-grid { grid-template-columns: minmax(0,1fr); }
+  .flow-steps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 640px) {
+  .flow { padding: 16px; }
+  .flow-steps { grid-template-columns: minmax(0,1fr); }
+  .guarantee { grid-template-columns: minmax(0,1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow .pulse, .flow .gate { animation: none; }
+  .chart .bar { transform: none; transition: none; }
+  .chart .up { stroke-dashoffset: 0; transition: none; }
+}

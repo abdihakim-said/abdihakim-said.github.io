@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HumanLayer AI | Cloud FinOps, Kubernetes SRE &amp; AI Guardrails</title>
-<meta name="description" content="HumanLayer AI helps teams cut cloud and AI spend without risking production. Fixed-price Cloud FinOps audits, Kubernetes reliability reviews, and human-approved AI guardrails, led by Abdihakim Said.">
+<meta name="description" content="Fixed-price, read-only cloud cost audits for UK teams. Find at least 3x the fee in yearly savings or you don't pay. Kubernetes reliability reviews and human-approved AI guardrails, led by Abdihakim Said (CKA).">
 <link rel="canonical" href="https://humanlayer.uk/">
 <meta name="theme-color" content="#050914">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -22,11 +22,12 @@
 <meta name="twitter:title" content="HumanLayer AI | Cloud FinOps, Kubernetes SRE &amp; AI Guardrails">
 <meta name="twitter:description" content="Fixed-price Cloud FinOps audits, Kubernetes reliability reviews, and human-approved AI guardrails.">
 <meta name="twitter:image" content="https://humanlayer.uk/og-image.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://humanlayer.uk/#org","name":"HumanLayer AI","url":"https://humanlayer.uk/","logo":"https://humanlayer.uk/apple-touch-icon.png","founder":{"@id":"https://humanlayer.uk/#person"},"areaServed":["GB","AT","RO"],"makesOffer":[{"@type":"Offer","name":"48-Hour Cloud Cost and Waste Audit (Read-Only)","price":"595","priceCurrency":"GBP"},{"@type":"Offer","name":"Kubernetes and Terraform Health Check (3 Days)","price":"795","priceCurrency":"GBP"},{"@type":"Offer","name":"Cloud FinOps or AI Guardrails Sprint","priceCurrency":"GBP","description":"Fixed quote"}]},{"@type":"Person","@id":"https://humanlayer.uk/#person","name":"Abdihakim Said","jobTitle":"Founder, HumanLayer AI","url":"https://humanlayer.uk/#about","image":"https://humanlayer.uk/og-image.png","worksFor":{"@id":"https://humanlayer.uk/#org"},"address":{"@type":"PostalAddress","addressLocality":"London","addressCountry":"GB"},"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"AWS Certified Solutions Architect - Associate"},{"@type":"EducationalOccupationalCredential","name":"Certified Kubernetes Administrator (CKA)"}],"sameAs":["https://www.linkedin.com/in/said-devops/","https://github.com/abdihakim-said"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://humanlayer.uk/#org","name":"HumanLayer AI","url":"https://humanlayer.uk/","logo":"https://humanlayer.uk/apple-touch-icon.png","founder":{"@id":"https://humanlayer.uk/#person"},"areaServed":["GB","AT","RO"],"makesOffer":[{"@type":"Offer","name":"Cloud Waste Audit (read-only, 5 working days)","price":"1500","priceCurrency":"GBP","description":"If it does not find at least 3x the fee in yearly savings on bills of £5,000 a month or more, no fee."},{"@type":"Offer","name":"Kubernetes Reliability Review (3 days)","price":"2000","priceCurrency":"GBP"},{"@type":"Offer","name":"FinOps or AI Guardrails Sprint","priceCurrency":"GBP","description":"Fixed quote from £5,000"}]},{"@type":"Person","@id":"https://humanlayer.uk/#person","name":"Abdihakim Said","jobTitle":"Founder, HumanLayer AI","url":"https://humanlayer.uk/#about","image":"https://humanlayer.uk/og-image.png","worksFor":{"@id":"https://humanlayer.uk/#org"},"address":{"@type":"PostalAddress","addressLocality":"London","addressCountry":"GB"},"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"AWS Certified Solutions Architect - Associate"},{"@type":"EducationalOccupationalCredential","name":"Certified Kubernetes Administrator (CKA)"}],"sameAs":["https://www.linkedin.com/in/said-devops/","https://github.com/abdihakim-said"]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/sales.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -112,8 +113,9 @@
     </a>
     <nav class="nav-links" aria-label="Sections">
       <a href="calculator.html">Free Spend Calculator</a>
-      <a href="#offers">Offers</a>
-      <a href="#proof">Proof</a>
+      <a href="#how">How it works</a>
+      <a href="#offers">Pricing</a>
+      <a href="#case">Results</a>
       <a href="#opensource">Open Source</a>
       <a href="#about">About</a>
     </nav>
@@ -126,8 +128,10 @@
   <div class="drawer-sheet">
     <button class="drawer-close" type="button" aria-label="Close menu">Close</button>
     <a href="calculator.html">Free Spend Calculator</a>
-    <a href="#offers">Offers</a>
-    <a href="#proof">Proof</a>
+    <a href="#how">How it works</a>
+    <a href="#offers">Pricing</a>
+    <a href="#case">Results</a>
+    <a href="#faq">FAQ</a>
     <a href="#opensource">Open Source</a>
     <a href="#about">About</a>
     <a href="#contact">Get in touch</a>
@@ -140,13 +144,15 @@
   <div class="wrap">
     <div class="hero-copy">
       <p class="kicker">HUMANLAYER AI · CLOUD FINOPS, SRE &amp; AI GUARDRAILS</p>
-      <h1 id="hero-title">Cut cloud and AI spend without risking production.</h1>
-      <p class="quote">Fixed-price Cloud FinOps audits, Kubernetes reliability reviews, and human-approved AI guardrails, led directly by <strong>Abdihakim Said</strong> (CKA, AWS Solutions Architect, 6 years in production infrastructure).</p>
+      <h1 id="hero-title">Find the cloud spend you're wasting. Read-only, fixed price, nothing touched in production.</h1>
+      <p class="quote">A 5-day AWS, Azure or Google Cloud cost audit for UK tech teams, run by <strong>Abdihakim Said</strong>, the SRE who cut AWS costs 63% at Moorfields Private Eye Hospital while holding 99.95% uptime. <strong>If it doesn't find at least 3× its fee in yearly savings, you don't pay.</strong></p>
       <div class="ctas">
-        <a class="btn btn-primary" href="#offers">See January Founding Offers</a>
-        <a class="btn btn-ghost" href="calculator.html">Free Spend Calculator</a>
-        <a class="btn btn-ghost" href="#contact">Book a free 20-min call</a>
-        <a class="subtle-link" href="https://github.com/abdihakim-said" target="_blank" rel="noopener">Inspect GitHub tools</a>
+        <a class="btn btn-primary" href="#contact">Book a 20-min call</a>
+        <a class="btn btn-ghost" href="calculator.html">Estimate your waste (free, 2 min)</a>
+        <a class="subtle-link" href="#report">See a sample report</a>
+      </div>
+      <div class="trust" aria-label="Why teams trust us">
+        <span>Read-only access</span><span>NDA before kickoff</span><span>Fixed price, fixed scope</span><span>CKA · AWS Solutions Architect</span><span>UK Ltd no. 17023325</span>
       </div>
     </div>
     <div class="proof" id="proof">
@@ -158,31 +164,141 @@
   </div>
 </section>
 
+<section id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="how-title">How the audit works</h2>
+      <p>You keep control the whole way. I read, I measure, I write the plan. Nothing changes unless a named person on your team approves it.</p>
+    </div>
+    <div class="glass flow">
+      <svg viewBox="0 0 1040 200" role="img" aria-label="Four steps: read-only access, scan and measure, savings plan, your team approves each change">
+        <defs><linearGradient id="flowGrad" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/></linearGradient></defs>
+        <path class="wire" d="M200 100 H300 M480 100 H560 M740 100 H820"/>
+        <path class="pulse" d="M110 100 H940"/>
+        <g class="node" transform="translate(20 40)"><rect width="180" height="120" rx="16"/><text class="ico" x="90" y="44">🔑</text><text x="90" y="76">Read-only access</text><text class="sub" x="90" y="98">IAM role or bill export</text></g>
+        <g class="node" transform="translate(300 40)"><rect width="180" height="120" rx="16"/><text class="ico" x="90" y="44">🔍</text><text x="90" y="76">Scan &amp; measure</text><text class="sub" x="90" y="98">12 months of spend</text></g>
+        <g class="node" transform="translate(560 40)"><rect width="180" height="120" rx="16"/><text class="ico" x="90" y="44">📋</text><text x="90" y="76">Savings plan</text><text class="sub" x="90" y="98">£ per item, risk, effort</text></g>
+        <g class="node human" transform="translate(820 40)"><rect width="200" height="120" rx="16"/><circle class="gate" cx="100" cy="36" r="20"/><text class="ico" x="100" y="44">✅</text><text x="100" y="76">You approve</text><text class="sub" x="100" y="98">each change, or none</text></g>
+      </svg>
+      <div class="flow-steps">
+        <p><b>Day 0</b>You run one CloudFormation or Terraform snippet that creates a read-only role. Revoke it any time.</p>
+        <p><b>Days 1–3</b>I go through compute, storage, Kubernetes, data transfer, commitments and AI/LLM spend.</p>
+        <p><b>Day 4</b>You get a report: every saving in £ per year, how risky it is, and how long it takes.</p>
+        <p><b>Day 5</b>A 45-min walkthrough with your team. You choose what to do. I can implement it, or you can.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="case" aria-labelledby="case-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="case-title">Result: 63% off the AWS bill at a private eye hospital</h2>
+      <p>Patient-facing systems, regulated data, and no room for downtime.</p>
+    </div>
+    <div class="glass case">
+      <dl>
+        <div><dt>Problem</dt><dd>AWS spend kept growing, and nobody could say what each resource was for. The same systems serve patients every day.</dd></div>
+        <div><dt>Constraints</dt><dd>Healthcare data, 24/7 clinical use, and changes only through reviewed pipelines.</dd></div>
+        <div><dt>What I did</dt><dd>Started from data, not guesses: tagged every resource with an owner and a purpose. Then right-sized, automated and scheduled what didn't need to run all the time. Every change went to staging first, with a rollback plan ready.</dd></div>
+        <div><dt>Result</dt><dd><strong>63% lower AWS cost</strong>, with <strong>99.95% uptime</strong> held on patient-facing systems.</dd></div>
+      </dl>
+      <div class="chart" id="case-chart">
+        <svg viewBox="0 0 420 300" role="img" aria-label="Monthly AWS cost index: 100 before, 37 after. Uptime held at 99.95 percent.">
+          <defs>
+            <linearGradient id="barA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#94A3B8"/><stop offset="1" stop-color="#334155"/></linearGradient>
+            <linearGradient id="barB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+          </defs>
+          <line x1="40" y1="250" x2="400" y2="250" stroke="rgba(148,163,184,.35)"/>
+          <rect class="bar" x="80" y="50" width="100" height="200" rx="10"/>
+          <rect class="bar after" x="250" y="176" width="100" height="74" rx="10"/>
+          <text x="130" y="272" text-anchor="middle">Before</text>
+          <text x="300" y="272" text-anchor="middle">After</text>
+          <text class="big" x="300" y="160" text-anchor="middle">−63%</text>
+          <text x="130" y="40" text-anchor="middle">monthly cost = 100</text>
+          <path class="up" d="M60 120 C 160 118, 260 122, 390 119"/>
+          <text class="uptxt" x="390" y="108" text-anchor="end">uptime 99.95% held</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="offers" aria-labelledby="offer-title">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="offer-title">January Founding Client Offer: up to 60% off for the first 3 teams in January (in exchange for a public review)</h2>
-      <p>Read-only where it says so. A named person still approves any later change.</p>
+      <h2 id="offer-title">Three ways to work together</h2>
+      <p>Fixed prices, published here. No day-rate surprises. Most teams start with the audit.</p>
     </div>
     <div class="offers">
-      <article class="glass offer">
-        <h3>48-Hour Cloud Cost &amp; Waste Audit (Read-Only)</h3>
-        <div class="price"><s>£1,500</s>£595<span>Intro price · first 3 teams</span></div>
-        <p>Read-only AWS, Azure or Google Cloud review, zero production risk, and a prioritised savings plan. The 48-hour clock starts once read-only access is granted.</p>
-        <a class="btn btn-ghost" href="#contact">Ask about this audit</a>
+      <article class="glass offer featured">
+        <span class="badge">Most teams start here</span>
+        <h3>Cloud Waste Audit</h3>
+        <div class="price">£1,500<span>Fixed price · report in 5 working days</span></div>
+        <ul><li>Read-only review of AWS, Azure or Google Cloud</li><li>Every saving in £ per year, with risk and effort</li><li>Kubernetes and AI/LLM spend included</li><li>45-min walkthrough with your team</li></ul>
+        <a class="btn btn-primary" href="#contact">Book the audit</a>
       </article>
       <article class="glass offer">
-        <h3>Kubernetes &amp; Terraform Health Check (3 Days)</h3>
-        <div class="price"><s>£2,000</s>£795<span>Intro price · first 3 teams</span></div>
-        <p>SLOs, alerting, rollback safety, IaC drift and security gates.</p>
-        <a class="btn btn-ghost" href="#contact">Ask about this check</a>
+        <h3>Kubernetes Reliability Review</h3>
+        <div class="price">£2,000<span>Fixed price · 3 days</span></div>
+        <ul><li>SLOs, alerting and on-call noise</li><li>Rollback safety and deploy pipeline</li><li>Terraform drift and security gates</li><li>Ranked fix list your team can own</li></ul>
+        <a class="btn btn-ghost" href="#contact">Ask about the review</a>
       </article>
       <article class="glass offer">
-        <h3>Cloud FinOps or AI Guardrails Sprint</h3>
-        <div class="price">Fixed quote<span>Hands-on implementation</span></div>
-        <p>Hands-on implementation with human-in-the-loop approval gates and audit logs.</p>
-        <a class="btn btn-ghost" href="#contact">Ask for a quote</a>
+        <h3>FinOps or AI Guardrails Sprint</h3>
+        <div class="price">From £5,000<span>Fixed quote · 2–4 weeks hands-on</span></div>
+        <ul><li>I implement the savings or guardrails</li><li>Budgets, alerts and cost per team</li><li>Human approval gates and audit log</li><li>Audit fee credited if booked within 60 days</li></ul>
+        <a class="btn btn-ghost" href="#contact">Get a fixed quote</a>
       </article>
+    </div>
+    <div class="glass guarantee">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z" fill="none" stroke="#38BDF8" stroke-width="3"/><path d="m21 32 8 8 15-16" fill="none" stroke="#34D399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h3>The 3× guarantee</h3>
+        <p>If the audit doesn't find at least £4,500 in yearly savings (3× the fee), you don't pay. This applies to cloud bills of £5,000 a month or more. You keep the report either way.</p>
+      </div>
+    </div>
+    <p class="partner"><b>Founding partners:</b> I take on two audits a month. The first teams each quarter get a free 30-day re-check of their savings, and in return agree to a short case study if they're happy with the result.</p>
+  </div>
+</section>
+
+<section id="report" aria-labelledby="report-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="report-title">What you get, and what access I need</h2>
+      <p>A plain report your engineers and your finance lead can both read. Example below with made-up numbers.</p>
+    </div>
+    <div class="report-grid">
+      <div class="report" aria-label="Example audit report page with sample numbers">
+        <h4>Cloud Waste Audit: savings plan</h4>
+        <div class="meta">EXAMPLE · SAMPLE DATA · AWS eu-west-2 · 12 months</div>
+        <table>
+          <thead><tr><th>Finding</th><th>Risk</th><th>£ / year</th></tr></thead>
+          <tbody>
+            <tr><td>Non-prod EKS nodes run 24/7</td><td><span class="risk">Low</span></td><td class="s">£18,400</td></tr>
+            <tr><td>No Savings Plan on steady compute</td><td><span class="risk">Low</span></td><td class="s">£14,900</td></tr>
+            <tr><td>Over-sized RDS (avg CPU 6%)</td><td><span class="risk m">Medium</span></td><td class="s">£9,700</td></tr>
+            <tr><td>Unattached EBS + old snapshots</td><td><span class="risk">Low</span></td><td class="s">£5,200</td></tr>
+            <tr><td>NAT gateway data transfer</td><td><span class="risk m">Medium</span></td><td class="s">£4,100</td></tr>
+            <tr><td>LLM calls with no per-team budget</td><td><span class="risk m">Medium</span></td><td class="s">£3,600</td></tr>
+          </tbody>
+        </table>
+        <div class="total"><span>Identified</span><span>£55,900 / year</span></div>
+        <div class="fade"></div>
+      </div>
+      <div class="glass access">
+        <h3>Access: read-only, and you can revoke it any time</h3>
+        <pre><span class="k">ManagedPolicyArns:</span>
+  - arn:aws:iam::aws:policy/<span class="k">ReadOnlyAccess</span>
+  - arn:aws:iam::aws:policy/<span class="k">AWSBillingReadOnlyAccess</span>
+<span class="k">MaxSessionDuration:</span> 3600   <span class="k"># 1-hour sessions</span></pre>
+        <ul>
+          <li>No write access, no data copied out of your account</li>
+          <li>NDA signed before kickoff, notes deleted after delivery</li>
+          <li>Azure: Reader + Cost Management Reader. Google Cloud: Viewer + Billing Viewer</li>
+          <li>Prefer no access at all? A billing export works too</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -271,6 +387,21 @@
     <div class="glass company">
       <p>Abdihakim has 6 years in production infrastructure. He is a Site Reliability Engineer at Luul Solutions, where he introduced an SLO framework with automated monitoring across 15+ services. At Moorfields Private Eye Hospital he cut AWS costs by 63% while holding 99.95% uptime on patient-facing systems.</p>
       <p>Certified Kubernetes Administrator (CKA) and AWS Certified Solutions Architect - Associate. SC eligible. HumanLayer AI is registered in England and Wales, no. 17023325.</p>
+      <p class="hiring">Hiring rather than buying? I'm also open to contract (outside IR35) and permanent SRE and platform roles in London or remote UK. <a href="cv.html">See my CV</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head"><h2 id="faq-title">Questions teams ask first</h2></div>
+    <div class="faq">
+      <details class="glass"><summary>Is it safe to give you access?</summary><p>The role is read-only and uses short sessions, so I can't change or delete anything. You create it, you can see everything it does in CloudTrail, and you can remove it the moment we're done. If you'd rather not grant access, a billing export is enough for most of the audit.</p></details>
+      <details class="glass"><summary>What if you don't find much?</summary><p>If the audit doesn't find at least 3× its fee in yearly savings, on a bill of £5,000 a month or more, you don't pay. You still keep the report.</p></details>
+      <details class="glass"><summary>Who actually does the work?</summary><p>I do, personally. There's no hand-off to a junior team. You get the same person on the kickoff call, in the analysis and on the walkthrough.</p></details>
+      <details class="glass"><summary>We're small. Is this worth it?</summary><p>If your cloud bill is under about £3,000 a month, the free calculator and a 20-minute call are probably enough. I'll tell you honestly if an audit isn't worth it.</p></details>
+      <details class="glass"><summary>How do contracts, invoices and IR35 work?</summary><p>You contract with HumanLayer AI Ltd for a fixed deliverable at a fixed price. I invoice 50% at kickoff and 50% on delivery. Fixed-scope work like this is normally outside IR35, and I'm happy to go through your contract's status determination.</p></details>
+      <details class="glass"><summary>What happens after the audit?</summary><p>Your team can do the work from the plan, or I can do it in a fixed-price sprint. If you book a sprint within 60 days, the audit fee comes off its price.</p></details>
     </div>
   </div>
 </section>
@@ -278,8 +409,9 @@
 <section id="contact" aria-labelledby="contact-title">
   <div class="wrap contact-grid">
     <div>
-      <h2 id="contact-title">Book a free 20-min call</h2>
-      <p class="lede">Tell us which January founding offer you want, or send a short note on the cloud, Kubernetes or AI spend problem. We'll reply within two working days.</p>
+      <h2 id="contact-title">Book a 20-min call</h2>
+      <p class="lede">Tell me your cloud and roughly what you spend a month. I'll reply the same working day with times for a call, and an honest view on whether an audit is worth it for you.</p>
+      <p class="reply-note">Reply the same working day · no sales team · no obligation</p>
       <div class="direct">
         <a href="mailto:abdihakim@humanlayer.uk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2V5zm2 2v.5l8 5 8-5V7H4zm16 2.8-8 5-8-5V17h16V9.8z"/></svg>abdihakim@humanlayer.uk</a>
         <a href="https://www.linkedin.com/in/said-devops/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4V9.5z"/></svg>linkedin.com/in/said-devops</a>
@@ -291,9 +423,13 @@
         <label for="name">Name<input type="text" id="name" name="name" autocomplete="name" required></label>
         <label for="email">Email<input type="email" id="email" name="email" autocomplete="email" required></label>
       </div>
-      <label for="company">Company<input type="text" id="company" name="company" autocomplete="organization"></label>
-      <label for="message">Message<textarea id="message" name="message" rows="5" placeholder="Which offer, or a short note on the problem" required></textarea></label>
-      <button type="submit" class="btn btn-primary submit-btn">Send message</button>
+      <div class="row">
+        <label for="company">Company<input type="text" id="company" name="company" autocomplete="organization"></label>
+        <label for="cloud">Main cloud<select id="cloud" name="cloud"><option>AWS</option><option>Azure</option><option>Google Cloud</option><option>More than one</option></select></label>
+      </div>
+      <label for="spend">Monthly cloud bill<select id="spend" name="monthly_spend"><option>Under £3k</option><option selected>£3k–£10k</option><option>£10k–£50k</option><option>£50k+</option><option>Not sure</option></select></label>
+      <label for="message">Message<textarea id="message" name="message" rows="5" placeholder="What made you look at this now? (bill jumped, new AI costs, reliability worries...)" required></textarea></label>
+      <button type="submit" class="btn btn-primary submit-btn">Request a call</button>
     </form>
   </div>
 </section>
@@ -310,6 +446,14 @@
 
 <script src="assets/aurora.js"></script>
 <script src="assets/nav.js"></script>
+<script>
+  (function () {
+    var c = document.getElementById("case-chart");
+    if (!c) return;
+    if (!("IntersectionObserver" in window)) { c.classList.add("on"); return; }
+    new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { c.classList.add("on"); o.disconnect(); } }, { threshold: 0.4 }).observe(c);
+  })();
+</script>
 <script>
   document.querySelector(".contact-form").addEventListener("submit", function () {
     var b = this.querySelector(".submit-btn");
