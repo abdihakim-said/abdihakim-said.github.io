@@ -200,12 +200,14 @@ section { padding-block: 88px; }
 .drawer-sheet a:hover { background: rgba(56, 189, 248, 0.1); }
 .drawer-close {
   justify-self: end;
-  width: 40px;
+  min-width: 40px;
   height: 40px;
+  padding: 0 14px;
   border-radius: 10px;
   border: 1px solid var(--line);
   background: transparent;
   color: var(--white);
+  font: 600 14px/1 var(--sans);
   cursor: pointer;
   margin-bottom: 8px;
 }
