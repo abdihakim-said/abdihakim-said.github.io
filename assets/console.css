@@ -1,5 +1,21 @@
 /* Product console in the hero: a faithful mock of the open-source tools (sample data). */
-.aurora canvas, .aurora .aurora-static { display: none !important; }
+.aurora .aurora-static { display: none !important; }
+.aurora canvas { display: block !important; opacity: .95; }
+.hero h1 .grad { background: linear-gradient(100deg, #7DD3FC 0%, #38BDF8 35%, #818CF8 70%, #C4B5FD 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; }
+.console-wrap { position: relative; }
+.console-wrap::before { content: ""; position: absolute; inset: -12% -8%; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(56,189,248,.28), rgba(129,140,248,.14) 55%, transparent 75%); filter: blur(20px);
+  animation: breathe 7s ease-in-out infinite; }
+@keyframes breathe { 50% { opacity: .65; transform: scale(.97); } }
+.console { transform: perspective(1600px) rotateY(-6deg) rotateX(2deg); transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.console:hover { transform: perspective(1600px) rotateY(0) rotateX(0); }
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+.glass { transition: border-color .3s, transform .3s; }
+.offer:hover, .oss-card:hover, .platform:hover { border-color: rgba(56,189,248,.45); transform: translateY(-3px); }
+@media (max-width: 1080px) { .console { transform: none; } }
+@media (max-width: 760px) { .aurora canvas { opacity: .38; } }
 .hero::before { display: none; }
 .hero { padding: 64px 0 36px; }
 .hero .wrap.hero-grid { max-width: 1280px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 48px; align-items: center; }
@@ -83,6 +99,9 @@
   .c-kpi b { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .console, .console:hover { transform: none; }
+  .console-wrap::before { animation: none; }
   .c-log div { transition: none; }
   .budget .fill { transition: none; }
 }
