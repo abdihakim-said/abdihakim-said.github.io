@@ -161,24 +161,24 @@
 
       <div class="field">
         <div class="field-top">
-          <label for="cloud-spend">Monthly cloud spend</label>
+          <label for="cloud-spend-num">Monthly cloud spend</label>
           <div class="num-wrap">
             <input type="number" id="cloud-spend-num" min="0" max="1000000" step="100" value="25000" inputmode="numeric">
           </div>
         </div>
-        <input type="range" id="cloud-spend" min="2000" max="250000" step="500" value="25000" aria-valuetext="25000">
+        <input type="range" id="cloud-spend" min="2000" max="250000" step="500" value="25000" aria-label="Monthly cloud spend slider" aria-valuetext="25000">
         <p class="hint" id="cloud-hint">AWS, Azure or Google Cloud. Slider covers £2,000 to £250,000. Type a higher figure if you need to.</p>
       </div>
 
       <div class="field">
         <div class="field-top">
-          <label for="nonprod">Non-prod running 24/7</label>
+          <label for="nonprod-num">Non-prod running 24/7</label>
           <div class="num-wrap">
             <input type="number" id="nonprod-num" min="0" max="100" step="1" value="50" inputmode="numeric">
             <span class="suffix">%</span>
           </div>
         </div>
-        <input type="range" id="nonprod" min="0" max="100" step="1" value="50">
+        <input type="range" id="nonprod" min="0" max="100" step="1" value="50" aria-label="Non-prod running 24/7 slider">
         <label class="switch">
           <span>Dev, test or staging stays on overnight and at weekends</span>
           <input type="checkbox" id="nonprod-always" role="switch">
@@ -206,12 +206,12 @@
 
       <div class="field">
         <div class="field-top">
-          <label for="ai-spend">Monthly AI / LLM API spend</label>
+          <label for="ai-spend-num">Monthly AI / LLM API spend</label>
           <div class="num-wrap">
             <input type="number" id="ai-spend-num" min="0" max="1000000" step="50" value="4000" inputmode="numeric">
           </div>
         </div>
-        <input type="range" id="ai-spend" min="0" max="50000" step="100" value="4000">
+        <input type="range" id="ai-spend" min="0" max="50000" step="100" value="4000" aria-label="Monthly AI / LLM API spend slider">
         <p class="hint" id="ai-hint">OpenAI, Anthropic, Bedrock or similar. Slider covers £0 to £50,000.</p>
       </div>
 

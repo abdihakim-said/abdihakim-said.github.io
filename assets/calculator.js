@@ -8,6 +8,9 @@
   var form = document.getElementById("calc-form");
   if (!form) return;
 
+  var lastGood = { cloud: 25000, ai: 4000, nonprod: 50 };
+  var lastNonprodShare = 50;
+
   var els = {
     currency: form.querySelectorAll('input[name="currency"]'),
     cloudHint: document.getElementById("cloud-hint"),
@@ -59,10 +62,24 @@
     slider.style.setProperty("--control-value", slider.value);
   }
 
+  function parseTyped(raw) {
+    if (raw === "" || raw === "-" || raw === "." || raw === "-.") return null;
+    var n = Number(raw);
+    return isFinite(n) ? n : null;
+  }
+
+  function typedOrLast(el, key, min, max) {
+    var parsed = parseTyped(el.value);
+    if (parsed === null) return lastGood[key];
+    var value = clamp(parsed, min, max);
+    lastGood[key] = value;
+    return value;
+  }
+
   function readState() {
-    var cloud = clamp(Number(els.cloudNum.value), 0, 1000000);
-    var ai = clamp(Number(els.aiNum.value), 0, 1000000);
-    var nonprod = clamp(Number(els.nonprodNum.value), 0, 100);
+    var cloud = typedOrLast(els.cloudNum, "cloud", 0, 1000000);
+    var ai = typedOrLast(els.aiNum, "ai", 0, 1000000);
+    var nonprod = typedOrLast(els.nonprodNum, "nonprod", 0, 100);
     return {
       currency: selected(els.currency) || "GBP",
       cloud: cloud,
@@ -308,55 +325,82 @@
     return lines.join("\n");
   }
 
-  function bindMoney(slider, number, min, max) {
+  function bindMoney(slider, number, min, max, key) {
     function fromSlider() {
       number.value = slider.value;
+      lastGood[key] = Number(slider.value);
       syncSliderFill(slider);
       render();
     }
-    function fromNumber() {
-      var value = clamp(Number(number.value), 0, 1000000);
+    function fromNumberInput() {
+      var parsed = parseTyped(number.value);
+      if (parsed !== null) {
+        var value = clamp(parsed, 0, 1000000);
+        lastGood[key] = value;
+        slider.value = String(clamp(value, min, max));
+        syncSliderFill(slider);
+      }
+      render();
+    }
+    function fromNumberCommit() {
+      var parsed = parseTyped(number.value);
+      var value = clamp(parsed === null ? lastGood[key] : parsed, 0, 1000000);
+      lastGood[key] = value;
       number.value = String(Math.round(value));
       slider.value = String(clamp(value, min, max));
       syncSliderFill(slider);
       render();
     }
     slider.addEventListener("input", fromSlider);
-    number.addEventListener("input", fromNumber);
-    number.addEventListener("change", fromNumber);
+    number.addEventListener("input", fromNumberInput);
+    number.addEventListener("change", fromNumberCommit);
+    number.addEventListener("blur", fromNumberCommit);
     syncSliderFill(slider);
+  }
+
+  function setNonprod(value, writeNumber) {
+    var next = clamp(Math.round(value), 0, 100);
+    lastGood.nonprod = next;
+    if (next < 100) lastNonprodShare = next;
+    els.nonprod.value = String(next);
+    if (writeNumber) els.nonprodNum.value = String(next);
+    els.nonprodAlways.checked = next >= 100;
+    syncSliderFill(els.nonprod);
   }
 
   function bindPercent() {
     function fromSlider() {
-      els.nonprodNum.value = els.nonprod.value;
-      els.nonprodAlways.checked = Number(els.nonprod.value) >= 100;
-      syncSliderFill(els.nonprod);
+      setNonprod(Number(els.nonprod.value), true);
       render();
     }
-    function fromNumber() {
-      var value = clamp(Number(els.nonprodNum.value), 0, 100);
-      els.nonprodNum.value = String(Math.round(value));
-      els.nonprod.value = String(Math.round(value));
-      els.nonprodAlways.checked = value >= 100;
-      syncSliderFill(els.nonprod);
+    function fromNumberInput() {
+      var parsed = parseTyped(els.nonprodNum.value);
+      if (parsed !== null) setNonprod(parsed, false);
+      render();
+    }
+    function fromNumberCommit() {
+      var parsed = parseTyped(els.nonprodNum.value);
+      setNonprod(parsed === null ? lastGood.nonprod : parsed, true);
       render();
     }
     els.nonprod.addEventListener("input", fromSlider);
-    els.nonprodNum.addEventListener("input", fromNumber);
-    els.nonprodNum.addEventListener("change", fromNumber);
+    els.nonprodNum.addEventListener("input", fromNumberInput);
+    els.nonprodNum.addEventListener("change", fromNumberCommit);
+    els.nonprodNum.addEventListener("blur", fromNumberCommit);
     els.nonprodAlways.addEventListener("change", function () {
-      var value = els.nonprodAlways.checked ? 100 : 0;
-      els.nonprod.value = String(value);
-      els.nonprodNum.value = String(value);
-      syncSliderFill(els.nonprod);
+      if (els.nonprodAlways.checked) {
+        if (lastGood.nonprod < 100) lastNonprodShare = lastGood.nonprod;
+        setNonprod(100, true);
+      } else {
+        setNonprod(lastNonprodShare, true);
+      }
       render();
     });
     syncSliderFill(els.nonprod);
   }
 
-  bindMoney(els.cloud, els.cloudNum, CLOUD_MIN, CLOUD_MAX);
-  bindMoney(els.ai, els.aiNum, AI_MIN, AI_MAX);
+  bindMoney(els.cloud, els.cloudNum, CLOUD_MIN, CLOUD_MAX, "cloud");
+  bindMoney(els.ai, els.aiNum, AI_MIN, AI_MAX, "ai");
   bindPercent();
 
   form.addEventListener("input", render);
