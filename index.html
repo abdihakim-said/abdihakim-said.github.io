@@ -28,6 +28,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/sales.css">
+<link rel="stylesheet" href="assets/console.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -141,11 +142,11 @@
 <main id="main">
 
 <section class="hero" id="top" aria-labelledby="hero-title">
-  <div class="wrap">
+  <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="kicker">HUMANLAYER AI · CLOUD FINOPS, SRE &amp; AI GUARDRAILS</p>
-      <h1 id="hero-title">Find the cloud spend you're wasting. Read-only, fixed price, nothing touched in production.</h1>
-      <p class="quote">A 5-day AWS, Azure or Google Cloud cost audit for UK tech teams, run by <strong>Abdihakim Said</strong>, the SRE who cut AWS costs 63% at Moorfields Private Eye Hospital while holding 99.95% uptime. <strong>If it doesn't find at least 3× its fee in yearly savings, you don't pay.</strong></p>
+      <h1 id="hero-title">Find the cloud spend you're wasting.</h1>
+      <p class="quote">Read-only, fixed price, nothing touched in production. A 5-day AWS, Azure or Google Cloud cost audit for UK tech teams, run by <strong>Abdihakim Said</strong>, the SRE who cut AWS costs 63% at Moorfields Private Eye Hospital while holding 99.95% uptime. <strong>If it doesn't find at least 3× its fee in yearly savings, you don't pay.</strong></p>
       <div class="ctas">
         <a class="btn btn-primary" href="#contact">Book a 20-min call</a>
         <a class="btn btn-ghost" href="calculator.html">Estimate your waste (free, 2 min)</a>
@@ -155,12 +156,58 @@
         <span>Read-only access</span><span>NDA before kickoff</span><span>Fixed price, fixed scope</span><span>CKA · AWS Solutions Architect</span><span>UK Ltd no. 17023325</span>
       </div>
     </div>
+    <div class="console" id="console" role="region" aria-label="Product preview with sample data: a cost clean-up plan waiting for human approval, and AI guardrails">
+      <div class="c-bar"><span class="c-dot"></span><span class="c-dot"></span><span class="c-dot"></span><span class="c-url">humanlayer · prod-eu-west-2</span><span class="c-sample">SAMPLE DATA</span></div>
+      <div class="c-body">
+        <div class="c-side" role="tablist" aria-label="Views">
+          <div class="brand-sm"><i></i>HumanLayer</div>
+          <button class="c-tab" role="tab" data-view="plan" aria-selected="true">◧ Cost plan</button>
+          <button class="c-tab" role="tab" data-view="guard" aria-selected="false">◈ AI guardrails</button>
+          <span class="muted">▤ Reports</span>
+          <span class="muted">⚙ Settings</span>
+        </div>
+        <div class="c-main">
+          <div class="c-view" id="view-plan" role="tabpanel">
+            <div class="c-head"><h4>Plan p-7f3a · awaiting approval</h4><span class="digest">sha256:9c1e…a41</span></div>
+            <div class="c-kpis">
+              <div class="c-kpi good"><b id="kpi-saved">$0/mo</b><span>applied savings</span></div>
+              <div class="c-kpi"><b>3</b><span>safe actions</span></div>
+              <div class="c-kpi"><b>4</b><span>report only</span></div>
+            </div>
+            <table class="c-table">
+              <tr><td>gp2 → gp3, IOPS matched to baseline</td><td><span class="pill act">ACTION</span></td><td>$286/mo</td></tr>
+              <tr><td>Orphaned snapshots &gt; 30 days</td><td><span class="pill act">ACTION</span></td><td>$119/mo</td></tr>
+              <tr><td>4 unattached Elastic IPs</td><td><span class="pill act">ACTION</span></td><td>$14.60/mo</td></tr>
+              <tr><td>Idle RDS, 0 connections in 14 days</td><td><span class="pill rep">REPORT</span></td><td>$640/mo</td></tr>
+              <tr><td>Idle SageMaker endpoint</td><td><span class="pill rep">REPORT</span></td><td>$1,210/mo</td></tr>
+            </table>
+            <div class="c-actions"><button class="c-btn" id="c-approve" type="button">Approve plan</button><span class="c-note">Nothing runs until a named person approves this exact plan.</span></div>
+            <div class="c-log" id="plan-log" aria-live="polite"><div class="in"><span class="c">$ finops scan --read-only</span></div><div class="in">7 findings · plan written · waiting for approval</div></div>
+          </div>
+          <div class="c-view" id="view-guard" role="tabpanel" hidden>
+            <div class="c-head"><h4>AI spend this month</h4><span class="digest">gateway · 3 teams</span></div>
+            <div class="budget"><div class="row2"><span>support-bot</span><span>$412 / $500</span></div><div class="track"><div class="fill" data-w="82%"></div></div></div>
+            <div class="budget"><div class="row2"><span>search-agent</span><span>$300 / $300</span></div><div class="track"><div class="fill hot" data-w="100%"></div></div></div>
+            <div class="budget"><div class="row2"><span>internal-tools</span><span>$96 / $400</span></div><div class="track"><div class="fill" data-w="24%"></div></div></div>
+            <div class="c-log" id="guard-log" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+      <div class="c-foot"><span>Built on my open-source tools, MIT licensed</span><a href="#opensource">See the code →</a></div>
+    </div>
     <div class="proof" id="proof">
       <article class="glass"><div class="num">63<small>%</small></div><p>AWS cost cut at Moorfields Private Eye Hospital</p></article>
       <article class="glass"><div class="num">99.95<small>%</small></div><p>uptime held on patient-facing systems</p></article>
       <article class="glass"><div class="num">15+</div><p>services on the SLO framework at Luul Solutions</p></article>
       <article class="glass"><div class="num word">Human-Approved</div><p>every change reviewed before apply</p></article>
     </div>
+  </div>
+</section>
+
+<section class="works" aria-label="Platforms I work with">
+  <div class="wrap">
+    <p>Works with your stack</p>
+    <span>AWS</span><span>Azure</span><span>Google Cloud</span><span>Kubernetes</span><span>Terraform</span><span>Argo CD</span><span>Prometheus</span><span>OpenTelemetry</span><span>Claude</span><span>OpenAI</span>
   </div>
 </section>
 
@@ -446,6 +493,7 @@
 
 <script src="assets/aurora.js"></script>
 <script src="assets/nav.js"></script>
+<script src="assets/console.js"></script>
 <script>
   (function () {
     var c = document.getElementById("case-chart");
