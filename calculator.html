@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Cloud and AI Spend Calculator | HumanLayer AI</title>
+<meta name="description" content="Free client-side calculator from HumanLayer AI. Get an indicative range for recoverable cloud and AI spend, with a plain breakdown you can paste into Slack.">
+<link rel="canonical" href="https://humanlayer.uk/calculator.html">
+<meta name="theme-color" content="#050914">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HumanLayer AI">
+<meta property="og:title" content="Free Cloud and AI Spend Calculator | HumanLayer AI">
+<meta property="og:description" content="Estimate an indicative range for recoverable cloud and AI spend. Runs in your browser. No account needed.">
+<meta property="og:url" content="https://humanlayer.uk/calculator.html">
+<meta property="og:image" content="https://humanlayer.uk/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HumanLayer AI: Cloud FinOps, Kubernetes SRE and AI Guardrails">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Cloud and AI Spend Calculator | HumanLayer AI">
+<meta name="twitter:description" content="Indicative cloud and AI waste range, calculated in your browser.">
+<meta name="twitter:image" content="https://humanlayer.uk/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Cloud and AI Spend Leak Calculator","url":"https://humanlayer.uk/calculator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"publisher":{"@type":"Organization","name":"HumanLayer AI","url":"https://humanlayer.uk/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/calculator.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="aurora" aria-hidden="true">
+  <svg class="aurora-static aurora-static-desktop" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <radialGradient id="nebula-a" cx="78%" cy="22%" r="42%">
+        <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+        <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="nebula-b" cx="18%" cy="78%" r="40%">
+        <stop offset="0%" stop-color="#818CF8" stop-opacity="0.2"/>
+        <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="1440" height="900" fill="url(#nebula-a)"/>
+    <rect width="1440" height="900" fill="url(#nebula-b)"/>
+    <g fill="#E2E8F0" opacity="0.7">
+      <circle cx="120" cy="80" r="1.2"/><circle cx="260" cy="160" r="0.9"/><circle cx="410" cy="70" r="1.1"/>
+      <circle cx="540" cy="210" r="0.8"/><circle cx="690" cy="90" r="1.3"/><circle cx="820" cy="180" r="0.8"/>
+      <circle cx="980" cy="60" r="1"/><circle cx="1120" cy="140" r="1.2"/><circle cx="1280" cy="90" r="0.9"/>
+      <circle cx="180" cy="320" r="0.8"/><circle cx="340" cy="410" r="1.1"/><circle cx="500" cy="360" r="0.7"/>
+      <circle cx="760" cy="300" r="1"/><circle cx="910" cy="390" r="0.8"/><circle cx="1210" cy="340" r="1.1"/>
+      <circle cx="150" cy="560" r="1"/><circle cx="300" cy="640" r="0.8"/><circle cx="470" cy="590" r="1.2"/>
+      <circle cx="640" cy="700" r="0.9"/><circle cx="880" cy="620" r="1"/><circle cx="1090" cy="680" r="0.8"/>
+      <circle cx="1300" cy="610" r="1.1"/><circle cx="220" cy="780" r="0.9"/><circle cx="760" cy="820" r="1"/>
+    </g>
+    <g fill="none" stroke-linecap="round" opacity="0.55">
+      <path d="M980 200 L1120 160 L1280 240 L1240 420 L1060 470 L940 330 Z" stroke="#38BDF8" stroke-width="1.4"/>
+      <path d="M1120 160 L1240 420" stroke="#3B82F6" stroke-width="1.2"/>
+      <path d="M1280 240 L1360 175" stroke="#818CF8" stroke-width="1.2"/>
+      <path d="M1060 470 L1180 560" stroke="#38BDF8" stroke-width="1.2"/>
+    </g>
+    <g fill="#0A1128" stroke="#38BDF8" stroke-width="1.6">
+      <circle cx="980" cy="200" r="16"/><circle cx="1120" cy="160" r="16"/><circle cx="1280" cy="240" r="16"/>
+      <circle cx="940" cy="330" r="16"/><circle cx="1240" cy="420" r="16"/><circle cx="1060" cy="470" r="16"/>
+      <circle cx="1360" cy="175" r="14"/><circle cx="1180" cy="560" r="14"/>
+    </g>
+    <g fill="none" stroke="#7DD3FC" stroke-width="1.3" stroke-linecap="round">
+      <path d="M972 204c0-4 3-7 7-7 1-4 6-5 8-2 4 0 6 3 5 6 3 1 3 5 0 6h-16c-3 0-5-2-4-3z"/>
+      <path d="M1120 153l6 3v7l-6 3-6-3v-7z"/>
+      <path d="M1272 236c0-4 3-7 7-7 1-4 6-5 8-2 4 0 6 3 5 6 3 1 3 5 0 6h-16c-3 0-5-2-4-3z"/>
+      <ellipse cx="940" cy="326" rx="6" ry="2.4"/><path d="M934 326v8c0 1.4 2.7 2.4 6 2.4s6-1 6-2.4v-8"/>
+      <path d="M1240 413l6 3v6c0 4-3 7-6 8-3-1-6-4-6-8v-6z"/>
+      <ellipse cx="1060" cy="466" rx="6" ry="2.4"/><path d="M1054 466v8c0 1.4 2.7 2.4 6 2.4s6-1 6-2.4v-8"/>
+    </g>
+  </svg>
+  <svg class="aurora-static aurora-static-mobile" viewBox="0 0 390 844" preserveAspectRatio="xMaxYMid meet">
+    <defs>
+      <radialGradient id="nebula-m-a" cx="82%" cy="18%" r="48%">
+        <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+        <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="390" height="844" fill="url(#nebula-m-a)"/>
+    <g fill="#E2E8F0" opacity="0.7">
+      <circle cx="40" cy="70" r="1"/><circle cx="120" cy="140" r="0.8"/><circle cx="210" cy="60" r="1.1"/>
+      <circle cx="300" cy="120" r="0.9"/><circle cx="350" cy="80" r="1"/><circle cx="70" cy="260" r="0.8"/>
+      <circle cx="160" cy="340" r="1"/><circle cx="280" cy="300" r="0.8"/><circle cx="40" cy="480" r="1"/>
+      <circle cx="150" cy="560" r="0.9"/><circle cx="320" cy="520" r="1.1"/><circle cx="90" cy="700" r="0.8"/>
+    </g>
+    <g fill="none" stroke-linecap="round" opacity="0.6">
+      <path d="M292 118 L338 96 L362 168 L340 250 L286 286 L268 196 Z" stroke="#38BDF8" stroke-width="1.3"/>
+      <path d="M338 96 L340 250" stroke="#3B82F6" stroke-width="1.1"/>
+      <path d="M286 286 L318 340" stroke="#818CF8" stroke-width="1.1"/>
+    </g>
+    <g fill="#0A1128" stroke="#38BDF8" stroke-width="1.5">
+      <circle cx="292" cy="118" r="13"/><circle cx="338" cy="96" r="13"/><circle cx="362" cy="168" r="13"/>
+      <circle cx="268" cy="196" r="13"/><circle cx="340" cy="250" r="13"/><circle cx="286" cy="286" r="13"/>
+      <circle cx="318" cy="340" r="12"/>
+    </g>
+  </svg>
+  <canvas id="space-architecture"></canvas>
+</div>
+
+<div class="page">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="HumanLayer AI, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0A1128"/><path d="M8 38c10-14 18-6 28-16 8-8 14-4 20 2" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/><path d="M8 46c12-10 18-4 28-12 8-6 14-3 20 2" fill="none" stroke="#3B82F6" stroke-width="3.5" stroke-linecap="round"/><path d="M10 28c10-8 16-2 26-10 7-6 13-3 18 1" fill="none" stroke="#818CF8" stroke-width="3" stroke-linecap="round"/></svg>
+      <span>HumanLayer AI</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="calculator.html" aria-current="page">Free Spend Calculator</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="index.html#proof">Proof</a>
+      <a href="index.html#opensource">Open Source</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <a class="btn btn-primary btn-contact" href="index.html#contact">Book a call</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-drawer"><span></span></button>
+  </div>
+</header>
+
+<dialog class="drawer" id="site-drawer" aria-label="Site menu">
+  <div class="drawer-sheet">
+    <button class="drawer-close" type="button" aria-label="Close menu">Close</button>
+    <a href="calculator.html" aria-current="page">Free Spend Calculator</a>
+    <a href="index.html#offers">Offers</a>
+    <a href="index.html#proof">Proof</a>
+    <a href="index.html#opensource">Open Source</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Get in touch</a>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="calc-hero" aria-labelledby="calc-title">
+  <div class="wrap">
+    <p class="kicker">HUMANLAYER AI · FREE TOOL</p>
+    <h1 id="calc-title">Cloud and AI spend leak calculator</h1>
+    <p class="lede">Move the sliders. You'll get an indicative monthly and annual range for spend you may be able to recover. It runs in your browser. Nothing is sent to a server.</p>
+  </div>
+</section>
+
+<section aria-labelledby="calc-form-title">
+  <div class="wrap calc-layout">
+    <form class="glass calc-panel" id="calc-form">
+      <div class="panel-head">
+        <h2 id="calc-form-title">Your spend</h2>
+        <fieldset class="currency">
+          <legend class="sr-only">Currency</legend>
+          <label><input type="radio" name="currency" value="GBP" checked><span>£ GBP</span></label>
+          <label><input type="radio" name="currency" value="USD"><span>$ USD</span></label>
+          <label><input type="radio" name="currency" value="EUR"><span>€ EUR</span></label>
+        </fieldset>
+      </div>
+      <p class="hint">Figures stay as entered. The toggle only changes the currency symbol.</p>
+
+      <div class="field">
+        <div class="field-top">
+          <label for="cloud-spend-num">Monthly cloud spend</label>
+          <div class="num-wrap">
+            <input type="number" id="cloud-spend-num" min="0" max="1000000" step="100" value="25000" inputmode="numeric">
+          </div>
+        </div>
+        <input type="range" id="cloud-spend" min="2000" max="250000" step="500" value="25000" aria-label="Monthly cloud spend slider" aria-valuetext="25000">
+        <p class="hint" id="cloud-hint">AWS, Azure or Google Cloud. Slider covers £2,000 to £250,000. Type a higher figure if you need to.</p>
+      </div>
+
+      <div class="field">
+        <div class="field-top">
+          <label for="nonprod-num">Non-prod running 24/7</label>
+          <div class="num-wrap">
+            <input type="number" id="nonprod-num" min="0" max="100" step="1" value="50" inputmode="numeric">
+            <span class="suffix">%</span>
+          </div>
+        </div>
+        <input type="range" id="nonprod" min="0" max="100" step="1" value="50" aria-label="Non-prod running 24/7 slider">
+        <label class="switch">
+          <span>Dev, test or staging stays on overnight and at weekends</span>
+          <input type="checkbox" id="nonprod-always" role="switch">
+          <span class="track" aria-hidden="true"></span>
+        </label>
+        <p class="hint">0% means non-prod already stops outside working hours. 100% means it runs all the time.</p>
+      </div>
+
+      <div class="toggle-row">
+        <label class="switch">
+          <span>Kubernetes clusters without strict CPU or memory right-sizing, or without autoscaling</span>
+          <input type="checkbox" id="k8s-loose" role="switch" checked>
+          <span class="track" aria-hidden="true"></span>
+        </label>
+      </div>
+
+      <fieldset class="choice-row">
+        <legend>Savings Plans or Reserved Instances coverage</legend>
+        <div class="choices">
+          <label><input type="radio" name="commit" value="none"><span>None / Low</span></label>
+          <label><input type="radio" name="commit" value="partial" checked><span>Partial</span></label>
+          <label><input type="radio" name="commit" value="high"><span>High</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <div class="field-top">
+          <label for="ai-spend-num">Monthly AI / LLM API spend</label>
+          <div class="num-wrap">
+            <input type="number" id="ai-spend-num" min="0" max="1000000" step="50" value="4000" inputmode="numeric">
+          </div>
+        </div>
+        <input type="range" id="ai-spend" min="0" max="50000" step="100" value="4000" aria-label="Monthly AI / LLM API spend slider">
+        <p class="hint" id="ai-hint">OpenAI, Anthropic, Bedrock or similar. Slider covers £0 to £50,000.</p>
+      </div>
+
+      <div class="toggle-row">
+        <label class="switch">
+          <span>Per-team AI spend caps and prompt or PII guardrails are in place</span>
+          <input type="checkbox" id="ai-guardrails" role="switch">
+          <span class="track" aria-hidden="true"></span>
+        </label>
+      </div>
+    </form>
+
+    <aside class="glass result-panel" aria-labelledby="result-title">
+      <p class="estimate-label">Indicative estimate range</p>
+      <h2 id="result-title">Recoverable waste</h2>
+      <p class="big-range" id="out-monthly">£0 to £0</p>
+      <p class="sub-range">a month. About <strong id="out-annual">£0 to £0</strong> a year.</p>
+      <p class="hint">This is a range from FinOps heuristics. It is not a quote, a forecast, or a guarantee.</p>
+      <p class="sr-only" id="calc-live" aria-live="polite"></p>
+
+      <h3>Where the savings typically come from</h3>
+      <ul class="bucket-list" id="out-buckets"></ul>
+      <p class="fineprint" id="out-formula"></p>
+
+      <h3>Top 3 read-only checks to run first</h3>
+      <ol class="check-list" id="out-checks"></ol>
+
+      <div class="copy-row">
+        <button class="btn btn-primary" type="button" id="copy-summary">Copy summary</button>
+        <p class="copy-status" id="copy-status" role="status"></p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section aria-labelledby="cta-title">
+  <div class="wrap">
+    <article class="glass cta-card">
+      <p class="kicker">January Founding Client Offer</p>
+      <h2 id="cta-title">Want the real numbers from your accounts?</h2>
+      <p>The calculator is a starting range. A read-only review checks the live bill. A named person still approves any later change.</p>
+      <div class="cta-offers">
+        <article>
+          <h3>48-Hour Cloud Cost Audit</h3>
+          <div class="price"><s>£1,500</s>£595<span>Intro price · first 3 teams</span></div>
+          <p>Read-only access. Human-approved changes only.</p>
+        </article>
+        <article>
+          <h3>Kubernetes &amp; Terraform Health Check</h3>
+          <div class="price"><s>£2,000</s>£795<span>Intro price · first 3 teams</span></div>
+          <p>Read-only where it says so. Human-approved changes only.</p>
+        </article>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="index.html#offers">See January offers</a>
+        <a class="btn btn-ghost" href="index.html#contact">Book a call</a>
+      </div>
+    </article>
+
+    <article class="glass method-card">
+      <h2>How the range is built</h2>
+      <p>Cloud waste surveys often land near 20% to 30% of spend. This tool splits that into four buckets and scales each one from your answers. Idle and non-prod rise if environments stay on. Compute rises if Kubernetes is loosely sized or commitment cover is low. Network and storage stay as a smaller share. AI waste is a share of the AI bill, and it drops if caps and guardrails are already in place.</p>
+      <p>Led by Abdihakim Said. 6 years in production infrastructure. 63% AWS cost cut and 99.95% uptime at Moorfields Private Eye Hospital. SLO framework across 15+ services at Luul Solutions. CKA and AWS Certified Solutions Architect - Associate. Open-source tools: aws-finops-platform and llm-guardrails-gateway.</p>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>HumanLayer AI · London</p>
+    <p><a href="index.html">Home</a> · <a href="https://www.linkedin.com/in/said-devops/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/abdihakim-said" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</footer>
+</div>
+
+<script src="assets/aurora.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/calculator.js"></script>
+</body>
+</html>
