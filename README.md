@@ -1,8 +1,8 @@
 # humanlayer.uk
 
-Source for [humanlayer.uk](https://humanlayer.uk), the site of Abdihakim Said (Cloud & Platform Engineer) and HumanLayer AI Ltd.
+Source for [humanlayer.uk](https://humanlayer.uk), the site of Abdihakim Said, Senior Platform, SRE and Cloud FinOps Engineer.
 
-- `index.html`: the site (static HTML and CSS, no build step)
+- `index.html`: the site (static HTML, CSS and a little vanilla JS, no build step)
 - `cv.html`: the CV page; `Abdihakim-Said-CV.pdf` is generated from it with headless Chrome
 - Hosted on GitHub Pages from `main`, with the custom domain in `CNAME`
 
