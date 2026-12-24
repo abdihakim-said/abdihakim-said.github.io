@@ -123,3 +123,5 @@
 /* dark architecture diagrams */
 .platform .thumb { display: block; background: #060A17; aspect-ratio: 16 / 9; transition: border-color .3s, box-shadow .3s; }
 .platform .thumb:hover { border-color: rgba(56,189,248,.5); box-shadow: 0 0 0 1px rgba(56,189,248,.25), 0 18px 50px rgba(37,99,235,.25); }
+.offer .note { color: var(--muted); font-size: 14px; margin: 4px 0 14px; }
+.form-privacy { color: var(--muted); font-size: 13.5px; margin-top: 10px; }
