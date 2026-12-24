@@ -132,6 +132,52 @@ class D:
         return "\n".join(o)
 
 
+class D2(D):
+    """D plus numbered flow-step badges at fixed points (cloudmart)."""
+
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        self.badges = []
+
+    def badge(self, x, y, n, kind="warn"):
+        self.badges.append((x, y, n, kind))
+
+    def render(self):
+        svg = super().render()
+        extra = []
+        for x, y, n, kind in self.badges:
+            extra.append(
+                f'<circle cx="{x}" cy="{y}" r="12" fill="#060A17" stroke="{rgb(kind)}" stroke-width="1.6"/>'
+                f'<circle cx="{x}" cy="{y}" r="15" fill="none" stroke="{rgb(kind, .25)}" stroke-width="3"/>'
+                f'<text class="m" x="{x}" y="{y + 4.2}" font-size="12" font-weight="700" text-anchor="middle" '
+                f'fill="{rgb(kind)}">{n}</text>'
+            )
+        return svg.replace("</svg>", "\n".join(extra) + "\n</svg>")
+
+
+class B(D):
+    """D plus numbered step badges that match a README walkthrough."""
+
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        self.steps = []
+
+    def step(self, n, node_id):
+        self.steps.append((n, node_id))
+
+    def render(self):
+        svg = super().render().replace('font-size="13.5"', 'font-size="14.5"')
+        badges = []
+        for n, nid in self.steps:
+            node = self.nodes[nid]
+            cx, cy = node["x"] - node["w"] / 2 + 2, node["y"] - self.nh / 2 + 2
+            badges.append(
+                f'<circle cx="{cx}" cy="{cy}" r="13" fill="#FBBF24" stroke="#060A17" stroke-width="3"/>'
+                f'<text class="m" x="{cx}" y="{cy + 4.5}" font-size="13" font-weight="800" text-anchor="middle" '
+                f'fill="#060A17">{esc(str(n))}</text>')
+        return svg.replace("</svg>", "\n".join(badges) + "\n</svg>")
+
+
 def llm_pilot():
     d = D("llm-pilot", 1200, 672, "llm-pilot-to-production · private GKE, London")
     d.zone(150, 120, 760, 505, "Private GKE · europe-west2 (London)", "k8s")
@@ -216,65 +262,150 @@ def robot_shop():
 
 
 def cloudmart():
-    d = D("cloudmart", 1200, 672, "cloudmart-enterprise-iam-automation · the LLM drafts, controls decide")
-    d.zone(200, 90, 420, 150, "Draft · untrusted output", "ai")
-    d.zone(650, 90, 250, 150, "Gate", "gate")
-    d.zone(420, 290, 470, 260, "Provision · boto3 + Terraform", "sec")
-    d.zone(930, 290, 245, 260, "Audit", "ops")
-    d.node("user", 100, 165, "Access request", "plain English", "user", "U", w=176)
-    d.node("bedrock", 312, 165, "Bedrock · Claude", "JSON only · temp 0.1", "ai", "AI", w=196)
-    d.node("parse", 512, 165, "Parse", "or template fallback", "ai", "PY", w=176)
-    d.node("gate", 775, 165, "Policy review", "LLM review today", "gate", "✓", w=200)
-    d.node("mfa", 540, 360, "MFA-deny", "inline policy", "sec", "MF")
-    d.node("pb", 540, 480, "Permission boundary", "caps any policy", "sec", "PB", w=200)
-    d.node("role", 785, 420, "IAM role", "least privilege", "sec", "IAM", w=170)
-    d.node("ct", 1052, 360, "CloudTrail", "every API call", "ops", "CT", w=200)
-    d.node("bucket", 1052, 480, "Audit bucket", "S3", "data", "S3", w=200)
-    d.node("tf", 785, 610, "Terraform", "baseline roles · env/dev", "net", "TF", w=200)
-    d.edge("user", "bedrock"); d.edge("bedrock", "parse"); d.edge("parse", "gate")
-    d.edge("gate", "role", "", "gate")
-    d.edge("mfa", "role"); d.edge("pb", "role", "caps", "gate")
-    d.edge("role", "ct"); d.edge("ct", "bucket")
-    d.edge("tf", "role", "", "muted", dashed=True)
+    d = D2("cloudmart", 1200, 672, "cloudmart-enterprise-iam-automation · agentic least-privilege IAM", nw=176, nh=50)
+    # request -> agent -> MCP tools -> AWS
+    d.zone(20, 140, 180, 205, "People", "user")
+    d.zone(220, 40, 250, 78, "Amazon Bedrock", "ai")
+    d.zone(220, 140, 250, 205, "Agent loop", "k8s")
+    d.zone(490, 40, 240, 305, "MCP tool server", "net")
+    d.zone(750, 40, 430, 305, "AWS APIs", "aws")
+    # lanes
+    d.zone(20, 374, 1160, 96, "Security controls · see threat model", "sec")
+    d.zone(20, 500, 780, 112, "Observability and evidence", "ops")
+    d.zone(820, 500, 360, 112, "Next · designed, not built", "user", dashed=True)
+
+    d.node("req", 110, 195, "Requester", "iam-agent run", "user", "U", w=164)
+    d.node("appr", 110, 300, "Approver", "named human", "user", "✓", w=164)
+    d.node("bedrock", 345, 79, "Bedrock", "Converse · ApplyGuardrail", "ai", "AI", w=220)
+    d.node("agent", 345, 195, "Agent", "tool use · stop rules", "k8s", "AG", w=220)
+    d.node("store", 345, 300, "Change request", "sha256-bound · 1 use", "gate", "CR", w=220)
+    d.node("t1", 610, 85, "analyse · draft", "fixed action catalogue", "net", "T1", w=210)
+    d.node("t2", 610, 180, "validate · simulate", "deterministic + AWS", "net", "T2", w=210)
+    d.node("t3", 610, 268, "open_change_request", "applies nothing", "net", "T3", w=210)
+    d.node("aa", 875, 85, "Access Analyzer", "ValidatePolicy · NoNewAccess", "aws", "AA", w=230)
+    d.node("sim", 875, 180, "IAM simulation", "SimulateCustomPolicy", "aws", "SM", w=230)
+    d.node("iam", 875, 300, "IAM", "CreateRole · apply role", "aws", "IAM", w=230)
+    d.node("bnd", 1085, 180, "Boundary", "permission ceiling", "sec", "PB", w=170)
+    d.node("role", 1085, 300, "New role", "/agent-managed/", "gate", "R", w=170)
+
+    sec = [("Injection checks", "request + tools", "sec", "IN"),
+           ("Guardrails", "Bedrock · in + out", "sec", "GR"),
+           ("Step allow-list", "JSON Schema args", "sec", "AL"),
+           ("Run budget", "turns, tokens, $", "warn", "$"),
+           ("Approval gate", "hash · 1 use", "warn", "✓"),
+           ("Split IAM roles", "read-only vs apply", "sec", "RO")]
+    for i, (lab, sub, kind, ic) in enumerate(sec):
+        d.node(f"s{i}", 112 + i * 194, 425, lab, sub, kind, ic, w=172)
+    obs = [("OTel GenAI spans", "chat · execute_tool", "OT"), ("JSON audit log", "every decision", "LG"),
+           ("Evaluation", "22 cases · 90% gate", "EV"), ("Adversarial suite", "15 attacks blocked", "AD")]
+    for i, (lab, sub, ic) in enumerate(obs):
+        d.node(f"o{i}", 117 + i * 189, 558, lab, sub, "ops", ic, w=178)
+    d.node("n0", 910, 558, "Approval UI", "Slack or web", "user", "UI", w=168)
+    d.node("n1", 1092, 558, "Live-model eval", "sandbox, scheduled", "user", "LM", w=168)
+
+    d.edge("req", "agent")
+    d.edge("agent", "bedrock", "", "flow")
+    d.edge("agent", "t1")
+    d.edge("agent", "t2")
+    d.edge("agent", "t3")
+    d.edge("t2", "aa")
+    d.edge("t2", "sim", "", "muted", dashed=True)
+    d.edge("aa", "bnd", "ceiling", "muted", dashed=True)
+    d.edge("t3", "store", "", "gate")
+    d.edge("appr", "store", "", "gate")
+    d.edge("store", "iam", "token + same hash", "warn", bend=62)
+    d.edge("iam", "role")
+    d.edge("bnd", "role", "caps", "gate")
+
+    steps = [(212, 180, 1), (370, 137, 2), (468, 128, 3), (735, 120, 4), (480, 262, 5), (212, 288, 6), (690, 342, 7)]
+    for x, y, n in steps:
+        d.badge(x, y, n)
     return d
 
 
 def healthhub():
-    d = D("healthhub", 1400, 784, "healthhub-enterprise-platform · serverless multi-cloud AI (lab)", nw=168, nh=50)
-    d.zone(196, 40, 200, 560, "Edge & auth", "net")
-    d.zone(420, 140, 200, 360, "API Gateway", "aws")
-    d.zone(644, 40, 210, 640, "Lambda services", "aws")
-    d.zone(880, 40, 230, 420, "Multi-cloud AI", "ai")
-    d.zone(880, 500, 230, 180, "Data", "data")
-    d.zone(1136, 40, 240, 300, "Monitoring & ops", "ops")
-    d.node("user", 100, 320, "Users", "patients · doctors", "user", "U", w=170)
-    for i, (lab, sub, ic) in enumerate([("CloudFront", "CDN", "CF"), ("AWS WAF", "web firewall", "WF"),
-                                        ("Cognito", "JWT auth", "ID"), ("API keys", "Secrets Manager", "SM"),
-                                        ("React app", "S3 static site", "S3")]):
-        d.node(f"e{i}", 296, 110 + i * 110, lab, sub, "sec" if i in (1, 3) else "net", ic)
-    for i, lab in enumerate(["Medical API", "User API", "AI API"]):
-        d.node(f"a{i}", 520, 210 + i * 110, lab, "REST", "aws", "AG")
-    svcs = ["Patient", "Appointments", "Doctor", "Medical image", "User", "Transcription", "AI interaction"]
-    for i, lab in enumerate(svcs):
-        d.node(f"l{i}", 749, 100 + i * 88, lab, "Lambda", "aws", "λ")
-    for i, (lab, sub, ic) in enumerate([("Google Vision", "images", "GV"), ("Azure Speech", "speech-to-text", "AZ"),
-                                        ("Amazon Translate", "languages", "TR"), ("OpenAI GPT-4", "assistant", "AI"),
-                                        ("Amazon Polly", "text-to-speech", "PL")]):
-        d.node(f"x{i}", 995, 110 + i * 78, lab, sub, "ai", ic, w=196)
-    d.node("ddb", 995, 560, "Patient data", "DynamoDB", "data", "DB", w=196)
-    d.node("s3", 995, 635, "Images · audio", "S3 · encrypted", "data", "S3", w=196)
-    for i, (lab, sub, ic) in enumerate([("CloudWatch", "metrics + alarms", "CW"), ("X-Ray", "distributed traces", "XR"),
-                                        ("CloudTrail", "audit log", "CT")]):
-        d.node(f"o{i}", 1256, 110 + i * 80, lab, sub, "ops", ic, w=196)
-    d.node("tf", 1256, 420, "Terraform", "all infrastructure", "net", "TF", w=196)
-    d.edge("user", "e0"); d.edge("user", "e2", "sign in", "muted")
-    d.edge("e0", "e1"); d.edge("e0", "e4", "", "muted", bend=-40)
-    for i in range(3):
-        d.edge("e1", f"a{i}")
-    d.edge("a0", "l0"); d.edge("a0", "l1"); d.edge("a0", "l2"); d.edge("a0", "l3")
-    d.edge("a1", "l4"); d.edge("a2", "l5"); d.edge("a2", "l6")
-    d.edge("l3", "x0"); d.edge("l5", "x1"); d.edge("l5", "x2"); d.edge("l6", "x3"); d.edge("l6", "x4")
-    d.edge("l0", "ddb", "", "muted"); d.edge("l3", "s3", "", "muted"); d.edge("l5", "s3", "", "muted")
+    d = B("healthhub", 1600, 836,
+          "healthhub-enterprise-platform · agentic patient communications · rebuild of client work",
+          nw=210, nh=58)
+    # Zones
+    d.zone(430, 45, 1160, 100, "AWS AI services", "ai")
+    d.zone(195, 185, 210, 365, "Edge and auth (existing)", "net")
+    d.zone(430, 185, 530, 365, "Step Functions · patient-comms workflow", "k8s")
+    d.zone(1235, 185, 355, 230, "MCP tools", "ops")
+    d.zone(1235, 445, 355, 105, "Next · not built yet", "user", dashed=True)
+    d.zone(30, 585, 1560, 72, "Security controls · each covered by tests", "sec")
+    d.zone(30, 692, 1560, 72, "Observability and evaluation", "ops")
+
+    # AWS AI services (top row, each directly above the step or tool that calls it)
+    d.node("cm", 560, 95, "Comprehend Medical", "DetectPHI", "ai", "CM", w=220)
+    d.node("bedrock", 830, 95, "Bedrock model", "Converse + tool use", "ai", "AI", w=220)
+    d.node("guard", 1100, 95, "Bedrock Guardrails", "in-loop + ApplyGuardrail", "ai", "GR", w=230)
+    d.node("translate_svc", 1340, 95, "Translate", "Amazon Translate", "aws", "TR", w=160)
+    d.node("transcribe_svc", 1503, 95, "Transcribe", "Amazon Transcribe", "aws", "TS", w=160)
+
+    # Clients and existing edge
+    d.node("patient", 100, 250, "Patient", "message, audio", "user", "U", w=170)
+    d.node("reviewer", 100, 370, "Reviewer", "named clinic staff", "user", "R", w=170)
+    d.node("cf", 300, 250, "CloudFront · WAF", "", "net", "CF", w=190)
+    d.node("cognito", 300, 370, "Cognito", "JWT · reviewers group", "sec", "ID", w=190)
+    d.node("api", 300, 490, "API Gateway", "existing services", "net", "AG", w=190)
+
+    # Workflow
+    d.node("redact", 560, 250, "Redact PHI", "before any model call", "k8s", "λ")
+    d.node("draft", 830, 250, "Draft agent", "budgeted tool loop", "ai", "λ")
+    d.node("gcheck", 830, 370, "Guardrail check", "final draft", "gate", "λ")
+    d.node("review", 560, 370, "Human review", "task token · single use", "warn", "✓")
+    d.node("send", 830, 490, "Send", "SNS · approved hash only", "gate", "λ")
+
+    # Tools
+    d.node("translate", 1340, 250, "translate", "draft step", "ops", "T", w=160)
+    d.node("transcribe", 1503, 250, "transcribe", "Redact step only", "ops", "T", w=160)
+    d.node("extract", 1340, 360, "extract", "draft step", "ops", "T", w=160)
+    d.node("summarise", 1503, 360, "summarise", "draft step", "ops", "T", w=160)
+
+    # Next
+    d.node("ui", 1340, 497, "Reviewer UI", "API route", "user", "…", w=160)
+    d.node("trigger", 1503, 497, "Trigger", "StartExecution", "user", "…", w=160)
+
+    # Security lane
+    for i, (lab, sub, ic) in enumerate([
+        ("PHI redaction", "Comprehend Medical + regex", "R"),
+        ("Injection defences", "data, never instructions", "!"),
+        ("Tool allow-list", "per step · schema-checked", "A"),
+        ("Run budget", "iterations · tokens · cost", "$"),
+        ("Output guard", "no PHI, links or advice", "O"),
+        ("Least privilege", "role per Lambda · KMS", "IAM"),
+    ]):
+        d.node(f"s{i}", 165 + i * 255, 621, lab, sub, "sec", ic, w=240)
+
+    # Observability lane
+    for i, (lab, sub, ic) in enumerate([
+        ("OpenTelemetry", "GenAI spans: chat · execute_tool", "OT"),
+        ("JSON logs", "counts and hashes, no message text", "{}"),
+        ("CloudWatch · X-Ray", "configured in Terraform", "CW"),
+        ("Eval + adversarial", "15 cases · 15 attacks, pytest", "EV"),
+    ]):
+        d.node(f"o{i}", 225 + i * 383, 728, lab, sub, "ops", ic, w=330)
+
+    # Edges
+    d.edge("patient", "cf")
+    d.edge("cognito", "api", "JWT", "muted")
+    d.edge("reviewer", "cognito")
+    d.edge("cognito", "review", "decision", "warn", dashed=True)
+    d.edge("redact", "cm")
+    d.edge("redact", "draft")
+    d.edge("draft", "bedrock")
+    d.edge("draft", "translate", "tool use")
+    d.edge("draft", "extract", "", "flow")
+    d.edge("draft", "gcheck")
+    d.edge("gcheck", "guard", "", bend=-40)
+    d.edge("gcheck", "review", "", "gate")
+    d.edge("review", "send", "approved", "gate")
+    d.edge("translate", "translate_svc")
+    d.edge("transcribe", "transcribe_svc")
+
+    for n, nid in enumerate(["redact", "draft", "gcheck", "review", "send"], 1):
+        d.step(n, nid)
     return d
 
 

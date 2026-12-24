@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 784" role="img" aria-label="healthhub-enterprise-platform · serverless multi-cloud AI (lab)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 836" role="img" aria-label="healthhub-enterprise-platform · agentic patient communications · rebuild of client work">
 <defs>
 <radialGradient id="g1" cx=".15" cy=".1" r=".7"><stop offset="0" stop-color="#1E3A8A" stop-opacity=".45"/><stop offset="1" stop-color="#1E3A8A" stop-opacity="0"/></radialGradient>
 <radialGradient id="g2" cx=".9" cy=".95" r=".6"><stop offset="0" stop-color="#6D28D9" stop-opacity=".35"/><stop offset="1" stop-color="#6D28D9" stop-opacity="0"/></radialGradient>
@@ -20,260 +20,287 @@
 .pulse{animation:p 3.2s ease-in-out infinite} @keyframes p{50%{opacity:.35}}
 @media (prefers-reduced-motion: reduce){.fl,.pulse{animation:none}}
 </style>
-<rect width="1400" height="784" fill="#060A17"/><rect width="1400" height="784" fill="url(#grid)" opacity=".55"/><rect width="1400" height="784" fill="url(#g1)"/><rect width="1400" height="784" fill="url(#g2)"/>
-<text class="m" x="26" y="766" font-size="11" fill="#4B5B7C" letter-spacing="1.5">HEALTHHUB-ENTERPRISE-PLATFORM · SERVERLESS MULTI-CLOUD AI (LAB)</text>
-<text class="m" x="1374" y="766" font-size="11" fill="#4B5B7C" letter-spacing="1.5" text-anchor="end">HUMANLAYER AI</text>
-<rect x="196" y="40" width="200" height="560" rx="18" fill="rgba(129,140,248,0.035)" stroke="rgba(129,140,248,0.38)" stroke-width="1.2"/>
-<rect x="212" y="31" width="99.4" height="18" rx="9" fill="#060A17" stroke="rgba(129,140,248,0.45)"/>
-<text class="m" x="221" y="44" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(129,140,248,0.95)">EDGE &amp; AUTH</text>
-<rect x="420" y="140" width="200" height="360" rx="18" fill="rgba(251,191,36,0.035)" stroke="rgba(251,191,36,0.38)" stroke-width="1.2"/>
-<rect x="436" y="131" width="99.4" height="18" rx="9" fill="#060A17" stroke="rgba(251,191,36,0.45)"/>
-<text class="m" x="445" y="144" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(251,191,36,0.95)">API GATEWAY</text>
-<rect x="644" y="40" width="210" height="640" rx="18" fill="rgba(251,191,36,0.035)" stroke="rgba(251,191,36,0.38)" stroke-width="1.2"/>
-<rect x="660" y="31" width="129.0" height="18" rx="9" fill="#060A17" stroke="rgba(251,191,36,0.45)"/>
-<text class="m" x="669" y="44" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(251,191,36,0.95)">LAMBDA SERVICES</text>
-<rect x="880" y="40" width="230" height="420" rx="18" fill="rgba(167,139,250,0.035)" stroke="rgba(167,139,250,0.38)" stroke-width="1.2"/>
-<rect x="896" y="31" width="121.60000000000001" height="18" rx="9" fill="#060A17" stroke="rgba(167,139,250,0.45)"/>
-<text class="m" x="905" y="44" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(167,139,250,0.95)">MULTI-CLOUD AI</text>
-<rect x="880" y="500" width="230" height="180" rx="18" fill="rgba(96,165,250,0.035)" stroke="rgba(96,165,250,0.38)" stroke-width="1.2"/>
-<rect x="896" y="491" width="47.6" height="18" rx="9" fill="#060A17" stroke="rgba(96,165,250,0.45)"/>
-<text class="m" x="905" y="504" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(96,165,250,0.95)">DATA</text>
-<rect x="1136" y="40" width="240" height="300" rx="18" fill="rgba(45,212,191,0.035)" stroke="rgba(45,212,191,0.38)" stroke-width="1.2"/>
-<rect x="1152" y="31" width="136.4" height="18" rx="9" fill="#060A17" stroke="rgba(45,212,191,0.45)"/>
-<text class="m" x="1161" y="44" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(45,212,191,0.95)">MONITORING &amp; OPS</text>
-<path class="base" d="M126.1 292.0 Q198.0 215.0 269.9 138.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M126.1 292.0 Q198.0 215.0 269.9 138.0" stroke="#38BDF8"/>
-<path class="base" d="M188.0 324.5 Q198.0 325.0 209.0 325.6" marker-end="url(#m-muted)"/>
-<path class="fl" d="M188.0 324.5 Q198.0 325.0 209.0 325.6" stroke="#64748B"/>
-<path class="base" d="M296.0 138.0 Q296.0 165.0 296.0 192.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M296.0 138.0 Q296.0 165.0 296.0 192.0" stroke="#38BDF8"/>
-<path class="base" d="M301.1 138.0 Q336.0 330.0 301.1 522.0" marker-end="url(#m-muted)"/>
-<path class="fl" d="M301.1 138.0 Q336.0 330.0 301.1 522.0" stroke="#64748B"/>
-<path class="base" d="M383.0 216.1 Q408.0 215.0 433.0 213.9" marker-end="url(#m-flow)"/>
-<path class="fl" d="M383.0 216.1 Q408.0 215.0 433.0 213.9" stroke="#38BDF8"/>
-<path class="base" d="M358.7 248.0 Q408.0 270.0 457.3 292.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M358.7 248.0 Q408.0 270.0 457.3 292.0" stroke="#38BDF8"/>
-<path class="base" d="M325.9 248.0 Q408.0 325.0 490.1 402.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M325.9 248.0 Q408.0 325.0 490.1 402.0" stroke="#38BDF8"/>
-<path class="base" d="M578.3 182.0 Q634.5 155.0 690.7 128.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M578.3 182.0 Q634.5 155.0 690.7 128.0" stroke="#38BDF8"/>
-<path class="base" d="M607.0 201.6 Q634.5 199.0 662.0 196.4" marker-end="url(#m-flow)"/>
-<path class="fl" d="M607.0 201.6 Q634.5 199.0 662.0 196.4" stroke="#38BDF8"/>
-<path class="base" d="M607.0 235.1 Q634.5 243.0 662.0 250.9" marker-end="url(#m-flow)"/>
-<path class="fl" d="M607.0 235.1 Q634.5 243.0 662.0 250.9" stroke="#38BDF8"/>
-<path class="base" d="M561.6 238.0 Q634.5 287.0 707.4 336.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M561.6 238.0 Q634.5 287.0 707.4 336.0" stroke="#38BDF8"/>
-<path class="base" d="M568.6 348.0 Q634.5 386.0 700.4 424.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M568.6 348.0 Q634.5 386.0 700.4 424.0" stroke="#38BDF8"/>
-<path class="base" d="M578.3 458.0 Q634.5 485.0 690.7 512.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M578.3 458.0 Q634.5 485.0 690.7 512.0" stroke="#38BDF8"/>
-<path class="base" d="M552.4 458.0 Q634.5 529.0 716.6 600.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M552.4 458.0 Q634.5 529.0 716.6 600.0" stroke="#38BDF8"/>
-<path class="base" d="M776.1 336.0 Q872.0 237.0 967.9 138.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M776.1 336.0 Q872.0 237.0 967.9 138.0" stroke="#38BDF8"/>
-<path class="base" d="M768.6 512.0 Q872.0 364.0 975.4 216.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M768.6 512.0 Q872.0 364.0 975.4 216.0" stroke="#38BDF8"/>
-<path class="base" d="M774.1 512.0 Q872.0 403.0 969.9 294.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M774.1 512.0 Q872.0 403.0 969.9 294.0" stroke="#38BDF8"/>
-<path class="base" d="M773.3 600.0 Q872.0 486.0 970.7 372.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M773.3 600.0 Q872.0 486.0 970.7 372.0" stroke="#38BDF8"/>
-<path class="base" d="M782.4 600.0 Q872.0 525.0 961.6 450.0" marker-end="url(#m-flow)"/>
-<path class="fl" d="M782.4 600.0 Q872.0 525.0 961.6 450.0" stroke="#38BDF8"/>
-<path class="base" d="M764.0 128.0 Q872.0 330.0 980.0 532.0" marker-end="url(#m-muted)"/>
-<path class="fl" d="M764.0 128.0 Q872.0 330.0 980.0 532.0" stroke="#64748B"/>
-<path class="base" d="M774.4 392.0 Q872.0 499.5 969.6 607.0" marker-end="url(#m-muted)"/>
-<path class="fl" d="M774.4 392.0 Q872.0 499.5 969.6 607.0" stroke="#64748B"/>
-<path class="base" d="M821.5 568.0 Q872.0 587.5 922.5 607.0" marker-end="url(#m-muted)"/>
-<path class="fl" d="M821.5 568.0 Q872.0 587.5 922.5 607.0" stroke="#64748B"/>
-<rect class="pulse" x="11.0" y="291.0" width="178" height="58" rx="16" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="15.0" y="295.0" width="170" height="50" rx="13" fill="url(#card)" stroke="rgba(148,163,184,0.6)" stroke-width="1.3"/>
-<rect x="16.0" y="296.0" width="168" height="1.4" rx=".7" fill="rgba(148,163,184,0.5)"/>
-<rect x="25.0" y="303.0" width="34" height="34" rx="10" fill="rgba(148,163,184,0.14)" stroke="rgba(148,163,184,0.55)"/>
-<text class="m" x="42.0" y="325.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(148,163,184,1.0)">U</text>
-<text class="t" x="69.0" y="317.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Users</text>
-<text class="m" x="69.0" y="333.0" font-size="10" fill="#8494AB">patients · doctors</text>
-<rect class="pulse" x="208.0" y="81.0" width="176" height="58" rx="16" fill="none" stroke="rgba(129,140,248,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="212.0" y="85.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(129,140,248,0.6)" stroke-width="1.3"/>
-<rect x="213.0" y="86.0" width="166" height="1.4" rx=".7" fill="rgba(129,140,248,0.5)"/>
-<rect x="222.0" y="93.0" width="34" height="34" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.55)"/>
-<text class="m" x="239.0" y="114.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(129,140,248,1.0)">CF</text>
-<text class="t" x="266.0" y="107.0" font-size="13.5" font-weight="650" fill="#F1F5F9">CloudFront</text>
-<text class="m" x="266.0" y="123.0" font-size="10" fill="#8494AB">CDN</text>
-<rect class="pulse" x="208.0" y="191.0" width="176" height="58" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="212.0" y="195.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
-<rect x="213.0" y="196.0" width="166" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
-<rect x="222.0" y="203.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
-<text class="m" x="239.0" y="224.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">WF</text>
-<text class="t" x="266.0" y="217.0" font-size="13.5" font-weight="650" fill="#F1F5F9">AWS WAF</text>
-<text class="m" x="266.0" y="233.0" font-size="10" fill="#8494AB">web firewall</text>
-<rect class="pulse" x="208.0" y="301.0" width="176" height="58" rx="16" fill="none" stroke="rgba(129,140,248,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="212.0" y="305.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(129,140,248,0.6)" stroke-width="1.3"/>
-<rect x="213.0" y="306.0" width="166" height="1.4" rx=".7" fill="rgba(129,140,248,0.5)"/>
-<rect x="222.0" y="313.0" width="34" height="34" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.55)"/>
-<text class="m" x="239.0" y="334.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(129,140,248,1.0)">ID</text>
-<text class="t" x="266.0" y="327.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Cognito</text>
-<text class="m" x="266.0" y="343.0" font-size="10" fill="#8494AB">JWT auth</text>
-<rect class="pulse" x="208.0" y="411.0" width="176" height="58" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="212.0" y="415.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
-<rect x="213.0" y="416.0" width="166" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
-<rect x="222.0" y="423.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
-<text class="m" x="239.0" y="444.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">SM</text>
-<text class="t" x="266.0" y="437.0" font-size="13.5" font-weight="650" fill="#F1F5F9">API keys</text>
-<text class="m" x="266.0" y="453.0" font-size="10" fill="#8494AB">Secrets Manager</text>
-<rect class="pulse" x="208.0" y="521.0" width="176" height="58" rx="16" fill="none" stroke="rgba(129,140,248,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="212.0" y="525.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(129,140,248,0.6)" stroke-width="1.3"/>
-<rect x="213.0" y="526.0" width="166" height="1.4" rx=".7" fill="rgba(129,140,248,0.5)"/>
-<rect x="222.0" y="533.0" width="34" height="34" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.55)"/>
-<text class="m" x="239.0" y="554.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(129,140,248,1.0)">S3</text>
-<text class="t" x="266.0" y="547.0" font-size="13.5" font-weight="650" fill="#F1F5F9">React app</text>
-<text class="m" x="266.0" y="563.0" font-size="10" fill="#8494AB">S3 static site</text>
-<rect class="pulse" x="432.0" y="181.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="436.0" y="185.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="437.0" y="186.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="446.0" y="193.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="463.0" y="214.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">AG</text>
-<text class="t" x="490.0" y="207.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Medical API</text>
-<text class="m" x="490.0" y="223.0" font-size="10" fill="#8494AB">REST</text>
-<rect class="pulse" x="432.0" y="291.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="436.0" y="295.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="437.0" y="296.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="446.0" y="303.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="463.0" y="324.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">AG</text>
-<text class="t" x="490.0" y="317.0" font-size="13.5" font-weight="650" fill="#F1F5F9">User API</text>
-<text class="m" x="490.0" y="333.0" font-size="10" fill="#8494AB">REST</text>
-<rect class="pulse" x="432.0" y="401.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="436.0" y="405.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="437.0" y="406.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="446.0" y="413.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="463.0" y="434.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">AG</text>
-<text class="t" x="490.0" y="427.0" font-size="13.5" font-weight="650" fill="#F1F5F9">AI API</text>
-<text class="m" x="490.0" y="443.0" font-size="10" fill="#8494AB">REST</text>
-<rect class="pulse" x="661.0" y="71.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="665.0" y="75.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="666.0" y="76.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="675.0" y="83.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="692.0" y="105.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">λ</text>
-<text class="t" x="719.0" y="97.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Patient</text>
-<text class="m" x="719.0" y="113.0" font-size="10" fill="#8494AB">Lambda</text>
-<rect class="pulse" x="661.0" y="159.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="665.0" y="163.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="666.0" y="164.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="675.0" y="171.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="692.0" y="193.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">λ</text>
-<text class="t" x="719.0" y="185.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Appointments</text>
-<text class="m" x="719.0" y="201.0" font-size="10" fill="#8494AB">Lambda</text>
-<rect class="pulse" x="661.0" y="247.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="665.0" y="251.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="666.0" y="252.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="675.0" y="259.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="692.0" y="281.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">λ</text>
-<text class="t" x="719.0" y="273.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Doctor</text>
-<text class="m" x="719.0" y="289.0" font-size="10" fill="#8494AB">Lambda</text>
-<rect class="pulse" x="661.0" y="335.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="665.0" y="339.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="666.0" y="340.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="675.0" y="347.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="692.0" y="369.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">λ</text>
-<text class="t" x="719.0" y="361.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Medical image</text>
-<text class="m" x="719.0" y="377.0" font-size="10" fill="#8494AB">Lambda</text>
-<rect class="pulse" x="661.0" y="423.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="665.0" y="427.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="666.0" y="428.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="675.0" y="435.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="692.0" y="457.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">λ</text>
-<text class="t" x="719.0" y="449.0" font-size="13.5" font-weight="650" fill="#F1F5F9">User</text>
-<text class="m" x="719.0" y="465.0" font-size="10" fill="#8494AB">Lambda</text>
-<rect class="pulse" x="661.0" y="511.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="665.0" y="515.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="666.0" y="516.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="675.0" y="523.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="692.0" y="545.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">λ</text>
-<text class="t" x="719.0" y="537.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Transcription</text>
-<text class="m" x="719.0" y="553.0" font-size="10" fill="#8494AB">Lambda</text>
-<rect class="pulse" x="661.0" y="599.0" width="176" height="58" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="665.0" y="603.0" width="168" height="50" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
-<rect x="666.0" y="604.0" width="166" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
-<rect x="675.0" y="611.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
-<text class="m" x="692.0" y="633.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">λ</text>
-<text class="t" x="719.0" y="625.0" font-size="13.5" font-weight="650" fill="#F1F5F9">AI interaction</text>
-<text class="m" x="719.0" y="641.0" font-size="10" fill="#8494AB">Lambda</text>
-<rect class="pulse" x="893.0" y="81.0" width="204" height="58" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="897.0" y="85.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
-<rect x="898.0" y="86.0" width="194" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
-<rect x="907.0" y="93.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
-<text class="m" x="924.0" y="114.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">GV</text>
-<text class="t" x="951.0" y="107.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Google Vision</text>
-<text class="m" x="951.0" y="123.0" font-size="10" fill="#8494AB">images</text>
-<rect class="pulse" x="893.0" y="159.0" width="204" height="58" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="897.0" y="163.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
-<rect x="898.0" y="164.0" width="194" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
-<rect x="907.0" y="171.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
-<text class="m" x="924.0" y="192.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">AZ</text>
-<text class="t" x="951.0" y="185.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Azure Speech</text>
-<text class="m" x="951.0" y="201.0" font-size="10" fill="#8494AB">speech-to-text</text>
-<rect class="pulse" x="893.0" y="237.0" width="204" height="58" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="897.0" y="241.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
-<rect x="898.0" y="242.0" width="194" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
-<rect x="907.0" y="249.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
-<text class="m" x="924.0" y="270.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">TR</text>
-<text class="t" x="951.0" y="263.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Amazon Translate</text>
-<text class="m" x="951.0" y="279.0" font-size="10" fill="#8494AB">languages</text>
-<rect class="pulse" x="893.0" y="315.0" width="204" height="58" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="897.0" y="319.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
-<rect x="898.0" y="320.0" width="194" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
-<rect x="907.0" y="327.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
-<text class="m" x="924.0" y="348.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">AI</text>
-<text class="t" x="951.0" y="341.0" font-size="13.5" font-weight="650" fill="#F1F5F9">OpenAI GPT-4</text>
-<text class="m" x="951.0" y="357.0" font-size="10" fill="#8494AB">assistant</text>
-<rect class="pulse" x="893.0" y="393.0" width="204" height="58" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="897.0" y="397.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
-<rect x="898.0" y="398.0" width="194" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
-<rect x="907.0" y="405.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
-<text class="m" x="924.0" y="426.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">PL</text>
-<text class="t" x="951.0" y="419.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Amazon Polly</text>
-<text class="m" x="951.0" y="435.0" font-size="10" fill="#8494AB">text-to-speech</text>
-<rect class="pulse" x="893.0" y="531.0" width="204" height="58" rx="16" fill="none" stroke="rgba(96,165,250,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="897.0" y="535.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(96,165,250,0.6)" stroke-width="1.3"/>
-<rect x="898.0" y="536.0" width="194" height="1.4" rx=".7" fill="rgba(96,165,250,0.5)"/>
-<rect x="907.0" y="543.0" width="34" height="34" rx="10" fill="rgba(96,165,250,0.14)" stroke="rgba(96,165,250,0.55)"/>
-<text class="m" x="924.0" y="564.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(96,165,250,1.0)">DB</text>
-<text class="t" x="951.0" y="557.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Patient data</text>
-<text class="m" x="951.0" y="573.0" font-size="10" fill="#8494AB">DynamoDB</text>
-<rect class="pulse" x="893.0" y="606.0" width="204" height="58" rx="16" fill="none" stroke="rgba(96,165,250,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="897.0" y="610.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(96,165,250,0.6)" stroke-width="1.3"/>
-<rect x="898.0" y="611.0" width="194" height="1.4" rx=".7" fill="rgba(96,165,250,0.5)"/>
-<rect x="907.0" y="618.0" width="34" height="34" rx="10" fill="rgba(96,165,250,0.14)" stroke="rgba(96,165,250,0.55)"/>
-<text class="m" x="924.0" y="639.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(96,165,250,1.0)">S3</text>
-<text class="t" x="951.0" y="632.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Images · audio</text>
-<text class="m" x="951.0" y="648.0" font-size="10" fill="#8494AB">S3 · encrypted</text>
-<rect class="pulse" x="1154.0" y="81.0" width="204" height="58" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="1158.0" y="85.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
-<rect x="1159.0" y="86.0" width="194" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
-<rect x="1168.0" y="93.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
-<text class="m" x="1185.0" y="114.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">CW</text>
-<text class="t" x="1212.0" y="107.0" font-size="13.5" font-weight="650" fill="#F1F5F9">CloudWatch</text>
-<text class="m" x="1212.0" y="123.0" font-size="10" fill="#8494AB">metrics + alarms</text>
-<rect class="pulse" x="1154.0" y="161.0" width="204" height="58" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="1158.0" y="165.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
-<rect x="1159.0" y="166.0" width="194" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
-<rect x="1168.0" y="173.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
-<text class="m" x="1185.0" y="194.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">XR</text>
-<text class="t" x="1212.0" y="187.0" font-size="13.5" font-weight="650" fill="#F1F5F9">X-Ray</text>
-<text class="m" x="1212.0" y="203.0" font-size="10" fill="#8494AB">distributed traces</text>
-<rect class="pulse" x="1154.0" y="241.0" width="204" height="58" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="1158.0" y="245.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
-<rect x="1159.0" y="246.0" width="194" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
-<rect x="1168.0" y="253.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
-<text class="m" x="1185.0" y="274.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">CT</text>
-<text class="t" x="1212.0" y="267.0" font-size="13.5" font-weight="650" fill="#F1F5F9">CloudTrail</text>
-<text class="m" x="1212.0" y="283.0" font-size="10" fill="#8494AB">audit log</text>
-<rect class="pulse" x="1154.0" y="391.0" width="204" height="58" rx="16" fill="none" stroke="rgba(129,140,248,0.22)" stroke-width="6" filter="url(#glow)"/>
-<rect x="1158.0" y="395.0" width="196" height="50" rx="13" fill="url(#card)" stroke="rgba(129,140,248,0.6)" stroke-width="1.3"/>
-<rect x="1159.0" y="396.0" width="194" height="1.4" rx=".7" fill="rgba(129,140,248,0.5)"/>
-<rect x="1168.0" y="403.0" width="34" height="34" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.55)"/>
-<text class="m" x="1185.0" y="424.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(129,140,248,1.0)">TF</text>
-<text class="t" x="1212.0" y="417.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Terraform</text>
-<text class="m" x="1212.0" y="433.0" font-size="10" fill="#8494AB">all infrastructure</text>
-<rect x="169.2" y="315.0" width="58.1" height="19" rx="9.5" fill="#0A1124" stroke="#64748B" stroke-opacity=".45"/>
-<text class="m" x="198.2" y="328.6" font-size="10" text-anchor="middle" fill="#64748B">sign in</text>
+<rect width="1600" height="836" fill="#060A17"/><rect width="1600" height="836" fill="url(#grid)" opacity=".55"/><rect width="1600" height="836" fill="url(#g1)"/><rect width="1600" height="836" fill="url(#g2)"/>
+<text class="m" x="26" y="818" font-size="11" fill="#4B5B7C" letter-spacing="1.5">HEALTHHUB-ENTERPRISE-PLATFORM · AGENTIC PATIENT COMMUNICATIONS · REBUILD OF CLIENT WORK</text>
+<text class="m" x="1574" y="818" font-size="11" fill="#4B5B7C" letter-spacing="1.5" text-anchor="end">HUMANLAYER AI</text>
+<rect x="430" y="45" width="1160" height="100" rx="18" fill="rgba(167,139,250,0.035)" stroke="rgba(167,139,250,0.38)" stroke-width="1.2"/>
+<rect x="446" y="36" width="129.0" height="18" rx="9" fill="#060A17" stroke="rgba(167,139,250,0.45)"/>
+<text class="m" x="455" y="49" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(167,139,250,0.95)">AWS AI SERVICES</text>
+<rect x="195" y="185" width="210" height="365" rx="18" fill="rgba(129,140,248,0.035)" stroke="rgba(129,140,248,0.38)" stroke-width="1.2"/>
+<rect x="211" y="176" width="195.60000000000002" height="18" rx="9" fill="#060A17" stroke="rgba(129,140,248,0.45)"/>
+<text class="m" x="220" y="189" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(129,140,248,0.95)">EDGE AND AUTH (EXISTING)</text>
+<rect x="430" y="185" width="530" height="365" rx="18" fill="rgba(56,189,248,0.035)" stroke="rgba(56,189,248,0.38)" stroke-width="1.2"/>
+<rect x="446" y="176" width="306.6" height="18" rx="9" fill="#060A17" stroke="rgba(56,189,248,0.45)"/>
+<text class="m" x="455" y="189" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(56,189,248,0.95)">STEP FUNCTIONS · PATIENT-COMMS WORKFLOW</text>
+<rect x="1235" y="185" width="355" height="230" rx="18" fill="rgba(45,212,191,0.035)" stroke="rgba(45,212,191,0.38)" stroke-width="1.2"/>
+<rect x="1251" y="176" width="84.60000000000001" height="18" rx="9" fill="#060A17" stroke="rgba(45,212,191,0.45)"/>
+<text class="m" x="1260" y="189" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(45,212,191,0.95)">MCP TOOLS</text>
+<rect x="1235" y="445" width="355" height="105" rx="18" fill="rgba(148,163,184,0.035)" stroke="rgba(148,163,184,0.38)" stroke-width="1.2" stroke-dasharray="6 6"/>
+<rect x="1251" y="436" width="166.0" height="18" rx="9" fill="#060A17" stroke="rgba(148,163,184,0.45)"/>
+<text class="m" x="1260" y="449" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(148,163,184,0.95)">NEXT · NOT BUILT YET</text>
+<rect x="30" y="585" width="1560" height="72" rx="18" fill="rgba(248,113,113,0.035)" stroke="rgba(248,113,113,0.38)" stroke-width="1.2"/>
+<rect x="46" y="576" width="321.40000000000003" height="18" rx="9" fill="#060A17" stroke="rgba(248,113,113,0.45)"/>
+<text class="m" x="55" y="589" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(248,113,113,0.95)">SECURITY CONTROLS · EACH COVERED BY TESTS</text>
+<rect x="30" y="692" width="1560" height="72" rx="18" fill="rgba(45,212,191,0.035)" stroke="rgba(45,212,191,0.38)" stroke-width="1.2"/>
+<rect x="46" y="683" width="225.20000000000002" height="18" rx="9" fill="#060A17" stroke="rgba(45,212,191,0.45)"/>
+<text class="m" x="55" y="696" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(45,212,191,0.95)">OBSERVABILITY AND EVALUATION</text>
+<path class="base" d="M188.0 250.0 Q200.0 250.0 202.0 250.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M188.0 250.0 Q200.0 250.0 202.0 250.0" stroke="#38BDF8"/>
+<path class="base" d="M300.0 402.0 Q300.0 430.0 300.0 458.0" marker-end="url(#m-muted)"/>
+<path class="fl" d="M300.0 402.0 Q300.0 430.0 300.0 458.0" stroke="#64748B"/>
+<path class="base" d="M188.0 370.0 Q200.0 370.0 202.0 370.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M188.0 370.0 Q200.0 370.0 202.0 370.0" stroke="#38BDF8"/>
+<path class="base" d="M398.0 370.0 Q430.0 370.0 452.0 370.0" stroke-dasharray="5 6" marker-end="url(#m-warn)"/>
+<path class="fl d" d="M398.0 370.0 Q430.0 370.0 452.0 370.0" stroke="#FB923C"/>
+<path class="base" d="M560.0 218.0 Q560.0 172.5 560.0 127.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M560.0 218.0 Q560.0 172.5 560.0 127.0" stroke="#38BDF8"/>
+<path class="base" d="M668.0 250.0 Q695.0 250.0 722.0 250.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M668.0 250.0 Q695.0 250.0 722.0 250.0" stroke="#38BDF8"/>
+<path class="base" d="M830.0 218.0 Q830.0 172.5 830.0 127.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M830.0 218.0 Q830.0 172.5 830.0 127.0" stroke="#38BDF8"/>
+<path class="base" d="M938.0 250.0 Q1085.0 250.0 1257.0 250.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M938.0 250.0 Q1085.0 250.0 1257.0 250.0" stroke="#38BDF8"/>
+<path class="base" d="M938.0 273.3 Q1085.0 305.0 1257.0 342.1" marker-end="url(#m-flow)"/>
+<path class="fl" d="M938.0 273.3 Q1085.0 305.0 1257.0 342.1" stroke="#38BDF8"/>
+<path class="base" d="M830.0 282.0 Q830.0 310.0 830.0 338.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M830.0 282.0 Q830.0 310.0 830.0 338.0" stroke="#38BDF8"/>
+<path class="base" d="M850.6 338.0 Q936.5 204.5 1052.2 127.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M850.6 338.0 Q936.5 204.5 1052.2 127.0" stroke="#38BDF8"/>
+<path class="base" d="M722.0 370.0 Q695.0 370.0 668.0 370.0" marker-end="url(#m-gate)"/>
+<path class="fl" d="M722.0 370.0 Q695.0 370.0 668.0 370.0" stroke="#34D399"/>
+<path class="base" d="M632.0 402.0 Q695.0 430.0 758.0 458.0" marker-end="url(#m-gate)"/>
+<path class="fl" d="M632.0 402.0 Q695.0 430.0 758.0 458.0" stroke="#34D399"/>
+<path class="base" d="M1340.0 218.0 Q1340.0 172.5 1340.0 127.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M1340.0 218.0 Q1340.0 172.5 1340.0 127.0" stroke="#38BDF8"/>
+<path class="base" d="M1503.0 218.0 Q1503.0 172.5 1503.0 127.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M1503.0 218.0 Q1503.0 172.5 1503.0 127.0" stroke="#38BDF8"/>
+<rect class="pulse" x="446.0" y="62.0" width="228" height="66" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="450.0" y="66.0" width="220" height="58" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
+<rect x="451.0" y="67.0" width="218" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
+<rect x="460.0" y="78.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
+<text class="m" x="477.0" y="99.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">CM</text>
+<text class="t" x="504.0" y="92.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Comprehend Medical</text>
+<text class="m" x="504.0" y="108.0" font-size="10" fill="#8494AB">DetectPHI</text>
+<rect class="pulse" x="716.0" y="62.0" width="228" height="66" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="720.0" y="66.0" width="220" height="58" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
+<rect x="721.0" y="67.0" width="218" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
+<rect x="730.0" y="78.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
+<text class="m" x="747.0" y="99.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">AI</text>
+<text class="t" x="774.0" y="92.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Bedrock model</text>
+<text class="m" x="774.0" y="108.0" font-size="10" fill="#8494AB">Converse + tool use</text>
+<rect class="pulse" x="981.0" y="62.0" width="238" height="66" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="985.0" y="66.0" width="230" height="58" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
+<rect x="986.0" y="67.0" width="228" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
+<rect x="995.0" y="78.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
+<text class="m" x="1012.0" y="99.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">GR</text>
+<text class="t" x="1039.0" y="92.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Bedrock Guardrails</text>
+<text class="m" x="1039.0" y="108.0" font-size="10" fill="#8494AB">in-loop + ApplyGuardrail</text>
+<rect class="pulse" x="1256.0" y="62.0" width="168" height="66" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1260.0" y="66.0" width="160" height="58" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
+<rect x="1261.0" y="67.0" width="158" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
+<rect x="1270.0" y="78.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
+<text class="m" x="1287.0" y="99.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">TR</text>
+<text class="t" x="1314.0" y="92.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Translate</text>
+<text class="m" x="1314.0" y="108.0" font-size="10" fill="#8494AB">Amazon Translate</text>
+<rect class="pulse" x="1419.0" y="62.0" width="168" height="66" rx="16" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1423.0" y="66.0" width="160" height="58" rx="13" fill="url(#card)" stroke="rgba(251,191,36,0.6)" stroke-width="1.3"/>
+<rect x="1424.0" y="67.0" width="158" height="1.4" rx=".7" fill="rgba(251,191,36,0.5)"/>
+<rect x="1433.0" y="78.0" width="34" height="34" rx="10" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.55)"/>
+<text class="m" x="1450.0" y="99.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(251,191,36,1.0)">TS</text>
+<text class="t" x="1477.0" y="92.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Transcribe</text>
+<text class="m" x="1477.0" y="108.0" font-size="10" fill="#8494AB">Amazon Transcribe</text>
+<rect class="pulse" x="11.0" y="217.0" width="178" height="66" rx="16" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="15.0" y="221.0" width="170" height="58" rx="13" fill="url(#card)" stroke="rgba(148,163,184,0.6)" stroke-width="1.3"/>
+<rect x="16.0" y="222.0" width="168" height="1.4" rx=".7" fill="rgba(148,163,184,0.5)"/>
+<rect x="25.0" y="233.0" width="34" height="34" rx="10" fill="rgba(148,163,184,0.14)" stroke="rgba(148,163,184,0.55)"/>
+<text class="m" x="42.0" y="255.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(148,163,184,1.0)">U</text>
+<text class="t" x="69.0" y="247.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Patient</text>
+<text class="m" x="69.0" y="263.0" font-size="10" fill="#8494AB">message, audio</text>
+<rect class="pulse" x="11.0" y="337.0" width="178" height="66" rx="16" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="15.0" y="341.0" width="170" height="58" rx="13" fill="url(#card)" stroke="rgba(148,163,184,0.6)" stroke-width="1.3"/>
+<rect x="16.0" y="342.0" width="168" height="1.4" rx=".7" fill="rgba(148,163,184,0.5)"/>
+<rect x="25.0" y="353.0" width="34" height="34" rx="10" fill="rgba(148,163,184,0.14)" stroke="rgba(148,163,184,0.55)"/>
+<text class="m" x="42.0" y="375.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(148,163,184,1.0)">R</text>
+<text class="t" x="69.0" y="367.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Reviewer</text>
+<text class="m" x="69.0" y="383.0" font-size="10" fill="#8494AB">named clinic staff</text>
+<rect class="pulse" x="201.0" y="217.0" width="198" height="66" rx="16" fill="none" stroke="rgba(129,140,248,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="205.0" y="221.0" width="190" height="58" rx="13" fill="url(#card)" stroke="rgba(129,140,248,0.6)" stroke-width="1.3"/>
+<rect x="206.0" y="222.0" width="188" height="1.4" rx=".7" fill="rgba(129,140,248,0.5)"/>
+<rect x="215.0" y="233.0" width="34" height="34" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.55)"/>
+<text class="m" x="232.0" y="254.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(129,140,248,1.0)">CF</text>
+<text class="t" x="259.0" y="255.0" font-size="14.5" font-weight="650" fill="#F1F5F9">CloudFront · WAF</text>
+<rect class="pulse" x="201.0" y="337.0" width="198" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="205.0" y="341.0" width="190" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="206.0" y="342.0" width="188" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="215.0" y="353.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="232.0" y="374.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">ID</text>
+<text class="t" x="259.0" y="367.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Cognito</text>
+<text class="m" x="259.0" y="383.0" font-size="10" fill="#8494AB">JWT · reviewers group</text>
+<rect class="pulse" x="201.0" y="457.0" width="198" height="66" rx="16" fill="none" stroke="rgba(129,140,248,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="205.0" y="461.0" width="190" height="58" rx="13" fill="url(#card)" stroke="rgba(129,140,248,0.6)" stroke-width="1.3"/>
+<rect x="206.0" y="462.0" width="188" height="1.4" rx=".7" fill="rgba(129,140,248,0.5)"/>
+<rect x="215.0" y="473.0" width="34" height="34" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.55)"/>
+<text class="m" x="232.0" y="494.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(129,140,248,1.0)">AG</text>
+<text class="t" x="259.0" y="487.0" font-size="14.5" font-weight="650" fill="#F1F5F9">API Gateway</text>
+<text class="m" x="259.0" y="503.0" font-size="10" fill="#8494AB">existing services</text>
+<rect class="pulse" x="451.0" y="217.0" width="218" height="66" rx="16" fill="none" stroke="rgba(56,189,248,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="455.0" y="221.0" width="210" height="58" rx="13" fill="url(#card)" stroke="rgba(56,189,248,0.6)" stroke-width="1.3"/>
+<rect x="456.0" y="222.0" width="208" height="1.4" rx=".7" fill="rgba(56,189,248,0.5)"/>
+<rect x="465.0" y="233.0" width="34" height="34" rx="10" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.55)"/>
+<text class="m" x="482.0" y="255.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(56,189,248,1.0)">λ</text>
+<text class="t" x="509.0" y="247.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Redact PHI</text>
+<text class="m" x="509.0" y="263.0" font-size="10" fill="#8494AB">before any model call</text>
+<rect class="pulse" x="721.0" y="217.0" width="218" height="66" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="725.0" y="221.0" width="210" height="58" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
+<rect x="726.0" y="222.0" width="208" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
+<rect x="735.0" y="233.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
+<text class="m" x="752.0" y="255.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">λ</text>
+<text class="t" x="779.0" y="247.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Draft agent</text>
+<text class="m" x="779.0" y="263.0" font-size="10" fill="#8494AB">budgeted tool loop</text>
+<rect class="pulse" x="721.0" y="337.0" width="218" height="66" rx="16" fill="none" stroke="rgba(52,211,153,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="725.0" y="341.0" width="210" height="58" rx="13" fill="url(#card)" stroke="rgba(52,211,153,0.6)" stroke-width="1.3"/>
+<rect x="726.0" y="342.0" width="208" height="1.4" rx=".7" fill="rgba(52,211,153,0.5)"/>
+<rect x="735.0" y="353.0" width="34" height="34" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.55)"/>
+<text class="m" x="752.0" y="375.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(52,211,153,1.0)">λ</text>
+<text class="t" x="779.0" y="367.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Guardrail check</text>
+<text class="m" x="779.0" y="383.0" font-size="10" fill="#8494AB">final draft</text>
+<rect class="pulse" x="451.0" y="337.0" width="218" height="66" rx="16" fill="none" stroke="rgba(251,146,60,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="455.0" y="341.0" width="210" height="58" rx="13" fill="url(#card)" stroke="rgba(251,146,60,0.6)" stroke-width="1.3"/>
+<rect x="456.0" y="342.0" width="208" height="1.4" rx=".7" fill="rgba(251,146,60,0.5)"/>
+<rect x="465.0" y="353.0" width="34" height="34" rx="10" fill="rgba(251,146,60,0.14)" stroke="rgba(251,146,60,0.55)"/>
+<text class="m" x="482.0" y="375.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(251,146,60,1.0)">✓</text>
+<text class="t" x="509.0" y="367.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Human review</text>
+<text class="m" x="509.0" y="383.0" font-size="10" fill="#8494AB">task token · single use</text>
+<rect class="pulse" x="721.0" y="457.0" width="218" height="66" rx="16" fill="none" stroke="rgba(52,211,153,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="725.0" y="461.0" width="210" height="58" rx="13" fill="url(#card)" stroke="rgba(52,211,153,0.6)" stroke-width="1.3"/>
+<rect x="726.0" y="462.0" width="208" height="1.4" rx=".7" fill="rgba(52,211,153,0.5)"/>
+<rect x="735.0" y="473.0" width="34" height="34" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.55)"/>
+<text class="m" x="752.0" y="495.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(52,211,153,1.0)">λ</text>
+<text class="t" x="779.0" y="487.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Send</text>
+<text class="m" x="779.0" y="503.0" font-size="10" fill="#8494AB">SNS · approved hash only</text>
+<rect class="pulse" x="1256.0" y="217.0" width="168" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1260.0" y="221.0" width="160" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="1261.0" y="222.0" width="158" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="1270.0" y="233.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="1287.0" y="255.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">T</text>
+<text class="t" x="1314.0" y="247.0" font-size="14.5" font-weight="650" fill="#F1F5F9">translate</text>
+<text class="m" x="1314.0" y="263.0" font-size="10" fill="#8494AB">draft step</text>
+<rect class="pulse" x="1419.0" y="217.0" width="168" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1423.0" y="221.0" width="160" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="1424.0" y="222.0" width="158" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="1433.0" y="233.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="1450.0" y="255.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">T</text>
+<text class="t" x="1477.0" y="247.0" font-size="14.5" font-weight="650" fill="#F1F5F9">transcribe</text>
+<text class="m" x="1477.0" y="263.0" font-size="10" fill="#8494AB">Redact step only</text>
+<rect class="pulse" x="1256.0" y="327.0" width="168" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1260.0" y="331.0" width="160" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="1261.0" y="332.0" width="158" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="1270.0" y="343.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="1287.0" y="365.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">T</text>
+<text class="t" x="1314.0" y="357.0" font-size="14.5" font-weight="650" fill="#F1F5F9">extract</text>
+<text class="m" x="1314.0" y="373.0" font-size="10" fill="#8494AB">draft step</text>
+<rect class="pulse" x="1419.0" y="327.0" width="168" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1423.0" y="331.0" width="160" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="1424.0" y="332.0" width="158" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="1433.0" y="343.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="1450.0" y="365.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">T</text>
+<text class="t" x="1477.0" y="357.0" font-size="14.5" font-weight="650" fill="#F1F5F9">summarise</text>
+<text class="m" x="1477.0" y="373.0" font-size="10" fill="#8494AB">draft step</text>
+<rect class="pulse" x="1256.0" y="464.0" width="168" height="66" rx="16" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1260.0" y="468.0" width="160" height="58" rx="13" fill="url(#card)" stroke="rgba(148,163,184,0.6)" stroke-width="1.3"/>
+<rect x="1261.0" y="469.0" width="158" height="1.4" rx=".7" fill="rgba(148,163,184,0.5)"/>
+<rect x="1270.0" y="480.0" width="34" height="34" rx="10" fill="rgba(148,163,184,0.14)" stroke="rgba(148,163,184,0.55)"/>
+<text class="m" x="1287.0" y="502.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(148,163,184,1.0)">…</text>
+<text class="t" x="1314.0" y="494.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Reviewer UI</text>
+<text class="m" x="1314.0" y="510.0" font-size="10" fill="#8494AB">API route</text>
+<rect class="pulse" x="1419.0" y="464.0" width="168" height="66" rx="16" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1423.0" y="468.0" width="160" height="58" rx="13" fill="url(#card)" stroke="rgba(148,163,184,0.6)" stroke-width="1.3"/>
+<rect x="1424.0" y="469.0" width="158" height="1.4" rx=".7" fill="rgba(148,163,184,0.5)"/>
+<rect x="1433.0" y="480.0" width="34" height="34" rx="10" fill="rgba(148,163,184,0.14)" stroke="rgba(148,163,184,0.55)"/>
+<text class="m" x="1450.0" y="502.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(148,163,184,1.0)">…</text>
+<text class="t" x="1477.0" y="494.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Trigger</text>
+<text class="m" x="1477.0" y="510.0" font-size="10" fill="#8494AB">StartExecution</text>
+<rect class="pulse" x="41.0" y="588.0" width="248" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="45.0" y="592.0" width="240" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="46.0" y="593.0" width="238" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="55.0" y="604.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="72.0" y="626.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">R</text>
+<text class="t" x="99.0" y="618.0" font-size="14.5" font-weight="650" fill="#F1F5F9">PHI redaction</text>
+<text class="m" x="99.0" y="634.0" font-size="10" fill="#8494AB">Comprehend Medical + regex</text>
+<rect class="pulse" x="296.0" y="588.0" width="248" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="300.0" y="592.0" width="240" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="301.0" y="593.0" width="238" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="310.0" y="604.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="327.0" y="626.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">!</text>
+<text class="t" x="354.0" y="618.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Injection defences</text>
+<text class="m" x="354.0" y="634.0" font-size="10" fill="#8494AB">data, never instructions</text>
+<rect class="pulse" x="551.0" y="588.0" width="248" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="555.0" y="592.0" width="240" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="556.0" y="593.0" width="238" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="565.0" y="604.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="582.0" y="626.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">A</text>
+<text class="t" x="609.0" y="618.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Tool allow-list</text>
+<text class="m" x="609.0" y="634.0" font-size="10" fill="#8494AB">per step · schema-checked</text>
+<rect class="pulse" x="806.0" y="588.0" width="248" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="810.0" y="592.0" width="240" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="811.0" y="593.0" width="238" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="820.0" y="604.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="837.0" y="626.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">$</text>
+<text class="t" x="864.0" y="618.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Run budget</text>
+<text class="m" x="864.0" y="634.0" font-size="10" fill="#8494AB">iterations · tokens · cost</text>
+<rect class="pulse" x="1061.0" y="588.0" width="248" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1065.0" y="592.0" width="240" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="1066.0" y="593.0" width="238" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="1075.0" y="604.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="1092.0" y="626.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">O</text>
+<text class="t" x="1119.0" y="618.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Output guard</text>
+<text class="m" x="1119.0" y="634.0" font-size="10" fill="#8494AB">no PHI, links or advice</text>
+<rect class="pulse" x="1316.0" y="588.0" width="248" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1320.0" y="592.0" width="240" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="1321.0" y="593.0" width="238" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="1330.0" y="604.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="1347.0" y="624.6" font-size="10" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">IAM</text>
+<text class="t" x="1374.0" y="618.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Least privilege</text>
+<text class="m" x="1374.0" y="634.0" font-size="10" fill="#8494AB">role per Lambda · KMS</text>
+<rect class="pulse" x="56.0" y="695.0" width="338" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="60.0" y="699.0" width="330" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="61.0" y="700.0" width="328" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="70.0" y="711.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="87.0" y="732.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">OT</text>
+<text class="t" x="114.0" y="725.0" font-size="14.5" font-weight="650" fill="#F1F5F9">OpenTelemetry</text>
+<text class="m" x="114.0" y="741.0" font-size="10" fill="#8494AB">GenAI spans: chat · execute_tool</text>
+<rect class="pulse" x="439.0" y="695.0" width="338" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="443.0" y="699.0" width="330" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="444.0" y="700.0" width="328" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="453.0" y="711.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="470.0" y="732.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">{}</text>
+<text class="t" x="497.0" y="725.0" font-size="14.5" font-weight="650" fill="#F1F5F9">JSON logs</text>
+<text class="m" x="497.0" y="741.0" font-size="10" fill="#8494AB">counts and hashes, no message text</text>
+<rect class="pulse" x="822.0" y="695.0" width="338" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="826.0" y="699.0" width="330" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="827.0" y="700.0" width="328" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="836.0" y="711.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="853.0" y="732.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">CW</text>
+<text class="t" x="880.0" y="725.0" font-size="14.5" font-weight="650" fill="#F1F5F9">CloudWatch · X-Ray</text>
+<text class="m" x="880.0" y="741.0" font-size="10" fill="#8494AB">configured in Terraform</text>
+<rect class="pulse" x="1205.0" y="695.0" width="338" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="1209.0" y="699.0" width="330" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="1210.0" y="700.0" width="328" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="1219.0" y="711.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="1236.0" y="732.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">EV</text>
+<text class="t" x="1263.0" y="725.0" font-size="14.5" font-weight="650" fill="#F1F5F9">Eval + adversarial</text>
+<text class="m" x="1263.0" y="741.0" font-size="10" fill="#8494AB">15 cases · 15 attacks, pytest</text>
+<rect x="283.6" y="420.0" width="32.9" height="19" rx="9.5" fill="#0A1124" stroke="#64748B" stroke-opacity=".45"/>
+<text class="m" x="300.0" y="433.6" font-size="10" text-anchor="middle" fill="#64748B">JWT</text>
+<rect x="395.3" y="360.0" width="64.4" height="19" rx="9.5" fill="#0A1124" stroke="#FB923C" stroke-opacity=".45"/>
+<text class="m" x="427.5" y="373.6" font-size="10" text-anchor="middle" fill="#FB923C">decision</text>
+<rect x="1059.0" y="240.0" width="64.4" height="19" rx="9.5" fill="#0A1124" stroke="#38BDF8" stroke-opacity=".45"/>
+<text class="m" x="1091.2" y="253.6" font-size="10" text-anchor="middle" fill="#38BDF8">tool use</text>
+<rect x="662.8" y="420.0" width="64.4" height="19" rx="9.5" fill="#0A1124" stroke="#34D399" stroke-opacity=".45"/>
+<text class="m" x="695.0" y="433.6" font-size="10" text-anchor="middle" fill="#34D399">approved</text>
+<circle cx="457.0" cy="223.0" r="13" fill="#FBBF24" stroke="#060A17" stroke-width="3"/><text class="m" x="457.0" y="227.5" font-size="13" font-weight="800" text-anchor="middle" fill="#060A17">1</text>
+<circle cx="727.0" cy="223.0" r="13" fill="#FBBF24" stroke="#060A17" stroke-width="3"/><text class="m" x="727.0" y="227.5" font-size="13" font-weight="800" text-anchor="middle" fill="#060A17">2</text>
+<circle cx="727.0" cy="343.0" r="13" fill="#FBBF24" stroke="#060A17" stroke-width="3"/><text class="m" x="727.0" y="347.5" font-size="13" font-weight="800" text-anchor="middle" fill="#060A17">3</text>
+<circle cx="457.0" cy="343.0" r="13" fill="#FBBF24" stroke="#060A17" stroke-width="3"/><text class="m" x="457.0" y="347.5" font-size="13" font-weight="800" text-anchor="middle" fill="#060A17">4</text>
+<circle cx="727.0" cy="463.0" r="13" fill="#FBBF24" stroke="#060A17" stroke-width="3"/><text class="m" x="727.0" y="467.5" font-size="13" font-weight="800" text-anchor="middle" fill="#060A17">5</text>
 </svg>

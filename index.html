@@ -530,11 +530,11 @@
         <div><h3>GitOps and DevSecOps on Azure AKS</h3><p>Layered Terraform, build-once images promoted by Git commit, Argo CD, Key Vault secrets via CSI, a Trivy image gate with SBOMs, and SLO alerting.</p><a href="https://github.com/abdihakim-said/robot-shop-azure-platform" target="_blank" rel="noopener">Architecture and code</a></div>
       </article>
       <article class="glass platform">
-        <a class="thumb" href="assets/arch/cloudmart.svg" target="_blank" rel="noopener" title="Open full-size diagram"><img src="assets/arch/cloudmart.svg" alt="Architecture: an LLM drafts an IAM policy, a gate validates it, and permission boundaries cap it" loading="lazy"></a>
+        <a class="thumb" href="assets/arch/cloudmart.svg" target="_blank" rel="noopener" title="Open full-size diagram"><img src="assets/arch/cloudmart.svg" alt="Architecture: a Bedrock agent drafts an IAM policy through MCP tools, Access Analyzer validates it, a named approver approves the exact policy hash, and a permission boundary caps the new role" loading="lazy"></a>
         <div><span class="lab">Lab</span><h3>AI-assisted IAM with guardrails</h3><p>Amazon Bedrock drafts least-privilege IAM policies from plain-English requests. Permission boundaries cap what any generated policy can grant.</p><a href="https://github.com/abdihakim-said/cloudmart-enterprise-iam-automation" target="_blank" rel="noopener">Architecture and code</a></div>
       </article>
       <article class="glass platform">
-        <a class="thumb" href="assets/arch/healthhub.svg" target="_blank" rel="noopener" title="Open full-size diagram"><img src="assets/arch/healthhub.svg" alt="AWS serverless architecture with Azure, OpenAI and Google AI integrations" loading="lazy"></a>
+        <a class="thumb" href="assets/arch/healthhub.svg" target="_blank" rel="noopener" title="Open full-size diagram"><img src="assets/arch/healthhub.svg" alt="Architecture: a Step Functions workflow redacts PHI, a Bedrock agent drafts a patient message with MCP tools, Guardrails checks it, and a named reviewer approves it before anything is sent" loading="lazy"></a>
         <div><span class="lab">Lab</span><h3>Serverless multi-cloud AI integration</h3><p>AWS Lambda services orchestrating Azure AI Speech, OpenAI and Google Vision, with Cognito JWT authentication and Terraform-managed infrastructure.</p><a href="https://github.com/abdihakim-said/healthhub-enterprise-platform" target="_blank" rel="noopener">Architecture and code</a></div>
       </article>
     </div>
