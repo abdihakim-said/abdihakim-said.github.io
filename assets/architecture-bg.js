@@ -23,20 +23,21 @@
                  ai: "167,139,250", ops: "94,234,212", gate: "52,211,153" };
 
   function resize() {
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    dpr = Math.min(window.devicePixelRatio || 1, window.innerWidth < 760 ? 1 : 2);
     W = window.innerWidth; H = window.innerHeight;
     canvas.width = Math.floor(W * dpr); canvas.height = Math.floor(H * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     var mobile = W < 760;
     nodes = DESKTOP.map(function (n, i) {
       var x = n[1], y = n[2];
-      if (mobile) { x = i % 2 ? .93 : .07; y = .07 + Math.floor(i / 2) * .105; }
-      return { label: n[0], kind: n[3], x: x * W, y: y * H, r: n[3] === "gate" ? 7 : 5, glow: 0,
+      if (mobile) { x = i % 2 ? .9 : .1; y = .07 + Math.floor(i / 2) * .105; }
+      return { label: n[0], kind: n[3], side: mobile ? (i % 2 ? "right" : "left") : "center", x: x * W, y: y * H, r: n[3] === "gate" ? 7 : 5, glow: 0,
                ph: Math.random() * 6.28 };
     });
     edges = LINKS.filter(function (l) { return l[0] < nodes.length && l[1] < nodes.length; });
     packets = [];
     edges.forEach(function (e, i) {
+      if (mobile && i % 2) return;
       packets.push({ e: i, p: Math.random(), v: .0016 + Math.random() * .0022, ok: false });
       if (i % 3 === 0) packets.push({ e: i, p: Math.random(), v: .0012 + Math.random() * .002, ok: false });
     });
@@ -133,7 +134,8 @@
       if (n.kind === "gate") { ctx.rect(n.x - n.r, n.y - n.r, n.r * 2, n.r * 2); } else { ctx.arc(n.x, n.y, n.r, 0, 6.283); }
       ctx.fill(); ctx.stroke();
       ctx.fillStyle = "rgba(226,232,240," + (.62 + glow * .38) + ")";
-      ctx.fillText(n.label, n.x, n.y + n.r + 15);
+      ctx.textAlign = n.side === "center" ? "center" : n.side === "right" ? "right" : "left";
+      ctx.fillText(n.label, n.side === "center" ? n.x : n.side === "right" ? n.x + n.r + 4 : n.x - n.r - 4, n.y + n.r + 15);
     }
   }
 
@@ -167,7 +169,9 @@
     if (!raf) { last = 0; raf = requestAnimationFrame(frame); }
   }
 
-  window.addEventListener("resize", function () { resize(); if (reduce.matches) still(); });
+  var lastW = window.innerWidth;
+  // iOS fires resize when the address bar shows/hides; only rebuild when the width really changes
+  window.addEventListener("resize", function () { if (window.innerWidth === lastW) return; lastW = window.innerWidth; resize(); if (reduce.matches) still(); });
   window.addEventListener("pointermove", function (e) { mouse.tx = e.clientX; mouse.ty = e.clientY; }, { passive: true });
   document.addEventListener("visibilitychange", function () {
     if (document.hidden) { cancelAnimationFrame(raf); raf = 0; } else if (!reduce.matches) { start(); }

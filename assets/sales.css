@@ -114,3 +114,9 @@
 .honest { margin-top: 14px; color: var(--muted); font-size: 14.5px; }
 @media (max-width: 980px) { .sec-grid { grid-template-columns: minmax(0,1fr); } }
 @media (prefers-reduced-motion: reduce) { .layers .atk, .layers .block { animation: none; } .layers .atk { stroke-dasharray: none; opacity: .5; } }
+/* phones: let wide diagrams scroll sideways instead of shrinking to unreadable */
+@media (max-width: 760px) {
+  .flow { padding: 16px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .flow svg { min-width: 760px; }
+  .flow::after { content: "← swipe →"; display: block; text-align: center; font: 500 11px var(--mono); color: var(--muted); margin-top: 6px; position: sticky; left: 0; }
+}

@@ -105,3 +105,17 @@
   .c-log div { transition: none; }
   .budget .fill { transition: none; }
 }
+/* no-JS safety: content only hides for the reveal animation when JS is running */
+.reveal { opacity: 1; transform: none; }
+.js .reveal { opacity: 0; transform: translateY(26px); }
+.js .reveal.in { opacity: 1; transform: none; }
+.c-side .muted { color: #8494AB; }
+.oss-card .shot video { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; }
+.m-cta { display: none; }
+@media (max-width: 760px) {
+  .m-cta { display: block; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50; text-align: center;
+    padding: 13px 16px; border-radius: 12px; font: 600 15px var(--display); color: #041018;
+    background: linear-gradient(90deg, #38BDF8, #818CF8); box-shadow: 0 10px 30px rgba(0,0,0,.45); text-decoration: none; }
+  footer { padding-bottom: 80px; }
+}
+@media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; } }

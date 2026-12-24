@@ -36,7 +36,7 @@
       '<span class="g">✓</span> approved by <b>j.lee@team</b> · 14:02',
       '<span class="y">↷</span> snap-0d1f skipped: now backs an AMI (changed since scan)',
       '<span class="g">✓</span> 2 applied · 1 skipped · 0 touched outside the plan'
-    ], function () { document.getElementById("kpi-saved").textContent = "$412/mo"; });
+    ], function () { document.getElementById("kpi-saved").textContent = "$300.60/mo"; });
   }
   btn.addEventListener("click", playPlan);
 
