@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 672" role="img" aria-label="cloudmart-enterprise-iam-automation · the LLM drafts, controls decide">
+<defs>
+<radialGradient id="g1" cx=".15" cy=".1" r=".7"><stop offset="0" stop-color="#1E3A8A" stop-opacity=".45"/><stop offset="1" stop-color="#1E3A8A" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx=".9" cy=".95" r=".6"><stop offset="0" stop-color="#6D28D9" stop-opacity=".35"/><stop offset="1" stop-color="#6D28D9" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1B2540" stroke-width=".6"/></pattern>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111A33"/><stop offset="1" stop-color="#0A1124"/></linearGradient>
+
+<marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#38BDF8"/></marker>
+<marker id="m-gate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#34D399"/></marker>
+<marker id="m-warn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#FB923C"/></marker>
+<marker id="m-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748B"/></marker>
+</defs>
+<style>
+.t{font-family:Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif;} .m{font-family:'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;}
+.base{fill:none;stroke:#2A3756;stroke-width:1.6}
+.fl{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:3 15;animation:f 1.4s linear infinite}
+.fl.d{animation-duration:2.4s}
+@keyframes f{to{stroke-dashoffset:-18}}
+.pulse{animation:p 3.2s ease-in-out infinite} @keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion: reduce){.fl,.pulse{animation:none}}
+</style>
+<rect width="1200" height="672" fill="#060A17"/><rect width="1200" height="672" fill="url(#grid)" opacity=".55"/><rect width="1200" height="672" fill="url(#g1)"/><rect width="1200" height="672" fill="url(#g2)"/>
+<text class="m" x="26" y="654" font-size="11" fill="#4B5B7C" letter-spacing="1.5">CLOUDMART-ENTERPRISE-IAM-AUTOMATION · THE LLM DRAFTS, CONTROLS DECIDE</text>
+<text class="m" x="1174" y="654" font-size="11" fill="#4B5B7C" letter-spacing="1.5" text-anchor="end">HUMANLAYER AI</text>
+<rect x="200" y="90" width="420" height="150" rx="18" fill="rgba(167,139,250,0.035)" stroke="rgba(167,139,250,0.38)" stroke-width="1.2"/>
+<rect x="216" y="81" width="195.60000000000002" height="18" rx="9" fill="#060A17" stroke="rgba(167,139,250,0.45)"/>
+<text class="m" x="225" y="94" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(167,139,250,0.95)">DRAFT · UNTRUSTED OUTPUT</text>
+<rect x="650" y="90" width="250" height="150" rx="18" fill="rgba(52,211,153,0.035)" stroke="rgba(52,211,153,0.38)" stroke-width="1.2"/>
+<rect x="666" y="81" width="47.6" height="18" rx="9" fill="#060A17" stroke="rgba(52,211,153,0.45)"/>
+<text class="m" x="675" y="94" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(52,211,153,0.95)">GATE</text>
+<rect x="420" y="290" width="470" height="260" rx="18" fill="rgba(248,113,113,0.035)" stroke="rgba(248,113,113,0.38)" stroke-width="1.2"/>
+<rect x="436" y="281" width="232.60000000000002" height="18" rx="9" fill="#060A17" stroke="rgba(248,113,113,0.45)"/>
+<text class="m" x="445" y="294" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(248,113,113,0.95)">PROVISION · BOTO3 + TERRAFORM</text>
+<rect x="930" y="290" width="245" height="260" rx="18" fill="rgba(45,212,191,0.035)" stroke="rgba(45,212,191,0.38)" stroke-width="1.2"/>
+<rect x="946" y="281" width="55.0" height="18" rx="9" fill="#060A17" stroke="rgba(45,212,191,0.45)"/>
+<text class="m" x="955" y="294" font-size="10.5" font-weight="600" letter-spacing=".8" fill="rgba(45,212,191,0.95)">AUDIT</text>
+<path class="base" d="M191.0 165.0 Q206.0 165.0 211.0 165.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M191.0 165.0 Q206.0 165.0 211.0 165.0" stroke="#38BDF8"/>
+<path class="base" d="M413.0 165.0 Q412.0 165.0 421.0 165.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M413.0 165.0 Q412.0 165.0 421.0 165.0" stroke="#38BDF8"/>
+<path class="base" d="M603.0 165.0 Q643.5 165.0 672.0 165.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M603.0 165.0 Q643.5 165.0 672.0 165.0" stroke="#38BDF8"/>
+<path class="base" d="M776.3 197.0 Q780.0 292.5 783.7 388.0" marker-end="url(#m-gate)"/>
+<path class="fl" d="M776.3 197.0 Q780.0 292.5 783.7 388.0" stroke="#34D399"/>
+<path class="base" d="M631.0 382.3 Q662.5 390.0 697.0 398.4" marker-end="url(#m-flow)"/>
+<path class="fl" d="M631.0 382.3 Q662.5 390.0 697.0 398.4" stroke="#38BDF8"/>
+<path class="base" d="M643.0 454.8 Q662.5 450.0 697.0 441.6" marker-end="url(#m-gate)"/>
+<path class="fl" d="M643.0 454.8 Q662.5 450.0 697.0 441.6" stroke="#34D399"/>
+<path class="base" d="M873.0 400.2 Q918.5 390.0 949.0 383.1" marker-end="url(#m-flow)"/>
+<path class="fl" d="M873.0 400.2 Q918.5 390.0 949.0 383.1" stroke="#38BDF8"/>
+<path class="base" d="M1052.0 392.0 Q1052.0 420.0 1052.0 448.0" marker-end="url(#m-flow)"/>
+<path class="fl" d="M1052.0 392.0 Q1052.0 420.0 1052.0 448.0" stroke="#38BDF8"/>
+<path class="base" d="M785.0 578.0 Q785.0 515.0 785.0 452.0" stroke-dasharray="5 6" marker-end="url(#m-muted)"/>
+<path class="fl d" d="M785.0 578.0 Q785.0 515.0 785.0 452.0" stroke="#64748B"/>
+<rect class="pulse" x="8.0" y="132.0" width="184" height="66" rx="16" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="12.0" y="136.0" width="176" height="58" rx="13" fill="url(#card)" stroke="rgba(148,163,184,0.6)" stroke-width="1.3"/>
+<rect x="13.0" y="137.0" width="174" height="1.4" rx=".7" fill="rgba(148,163,184,0.5)"/>
+<rect x="22.0" y="148.0" width="34" height="34" rx="10" fill="rgba(148,163,184,0.14)" stroke="rgba(148,163,184,0.55)"/>
+<text class="m" x="39.0" y="170.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(148,163,184,1.0)">U</text>
+<text class="t" x="66.0" y="162.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Access request</text>
+<text class="m" x="66.0" y="178.0" font-size="10" fill="#8494AB">plain English</text>
+<rect class="pulse" x="210.0" y="132.0" width="204" height="66" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="214.0" y="136.0" width="196" height="58" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
+<rect x="215.0" y="137.0" width="194" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
+<rect x="224.0" y="148.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
+<text class="m" x="241.0" y="169.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">AI</text>
+<text class="t" x="268.0" y="162.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Bedrock · Claude</text>
+<text class="m" x="268.0" y="178.0" font-size="10" fill="#8494AB">JSON only · temp 0.1</text>
+<rect class="pulse" x="420.0" y="132.0" width="184" height="66" rx="16" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="424.0" y="136.0" width="176" height="58" rx="13" fill="url(#card)" stroke="rgba(167,139,250,0.6)" stroke-width="1.3"/>
+<rect x="425.0" y="137.0" width="174" height="1.4" rx=".7" fill="rgba(167,139,250,0.5)"/>
+<rect x="434.0" y="148.0" width="34" height="34" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.55)"/>
+<text class="m" x="451.0" y="169.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(167,139,250,1.0)">PY</text>
+<text class="t" x="478.0" y="162.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Parse</text>
+<text class="m" x="478.0" y="178.0" font-size="10" fill="#8494AB">or template fallback</text>
+<rect class="pulse" x="671.0" y="132.0" width="208" height="66" rx="16" fill="none" stroke="rgba(52,211,153,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="675.0" y="136.0" width="200" height="58" rx="13" fill="url(#card)" stroke="rgba(52,211,153,0.6)" stroke-width="1.3"/>
+<rect x="676.0" y="137.0" width="198" height="1.4" rx=".7" fill="rgba(52,211,153,0.5)"/>
+<rect x="685.0" y="148.0" width="34" height="34" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.55)"/>
+<text class="m" x="702.0" y="170.4" font-size="15" font-weight="700" text-anchor="middle" fill="rgba(52,211,153,1.0)">✓</text>
+<text class="t" x="729.0" y="162.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Policy review</text>
+<text class="m" x="729.0" y="178.0" font-size="10" fill="#8494AB">LLM review today</text>
+<rect class="pulse" x="448.0" y="327.0" width="184" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="452.0" y="331.0" width="176" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="453.0" y="332.0" width="174" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="462.0" y="343.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="479.0" y="364.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">MF</text>
+<text class="t" x="506.0" y="357.0" font-size="13.5" font-weight="650" fill="#F1F5F9">MFA-deny</text>
+<text class="m" x="506.0" y="373.0" font-size="10" fill="#8494AB">inline policy</text>
+<rect class="pulse" x="436.0" y="447.0" width="208" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="440.0" y="451.0" width="200" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="441.0" y="452.0" width="198" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="450.0" y="463.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="467.0" y="484.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">PB</text>
+<text class="t" x="494.0" y="477.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Permission boundary</text>
+<text class="m" x="494.0" y="493.0" font-size="10" fill="#8494AB">caps any policy</text>
+<rect class="pulse" x="696.0" y="387.0" width="178" height="66" rx="16" fill="none" stroke="rgba(248,113,113,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="700.0" y="391.0" width="170" height="58" rx="13" fill="url(#card)" stroke="rgba(248,113,113,0.6)" stroke-width="1.3"/>
+<rect x="701.0" y="392.0" width="168" height="1.4" rx=".7" fill="rgba(248,113,113,0.5)"/>
+<rect x="710.0" y="403.0" width="34" height="34" rx="10" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)"/>
+<text class="m" x="727.0" y="423.6" font-size="10" font-weight="700" text-anchor="middle" fill="rgba(248,113,113,1.0)">IAM</text>
+<text class="t" x="754.0" y="417.0" font-size="13.5" font-weight="650" fill="#F1F5F9">IAM role</text>
+<text class="m" x="754.0" y="433.0" font-size="10" fill="#8494AB">least privilege</text>
+<rect class="pulse" x="948.0" y="327.0" width="208" height="66" rx="16" fill="none" stroke="rgba(45,212,191,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="952.0" y="331.0" width="200" height="58" rx="13" fill="url(#card)" stroke="rgba(45,212,191,0.6)" stroke-width="1.3"/>
+<rect x="953.0" y="332.0" width="198" height="1.4" rx=".7" fill="rgba(45,212,191,0.5)"/>
+<rect x="962.0" y="343.0" width="34" height="34" rx="10" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.55)"/>
+<text class="m" x="979.0" y="364.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(45,212,191,1.0)">CT</text>
+<text class="t" x="1006.0" y="357.0" font-size="13.5" font-weight="650" fill="#F1F5F9">CloudTrail</text>
+<text class="m" x="1006.0" y="373.0" font-size="10" fill="#8494AB">every API call</text>
+<rect class="pulse" x="948.0" y="447.0" width="208" height="66" rx="16" fill="none" stroke="rgba(96,165,250,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="952.0" y="451.0" width="200" height="58" rx="13" fill="url(#card)" stroke="rgba(96,165,250,0.6)" stroke-width="1.3"/>
+<rect x="953.0" y="452.0" width="198" height="1.4" rx=".7" fill="rgba(96,165,250,0.5)"/>
+<rect x="962.0" y="463.0" width="34" height="34" rx="10" fill="rgba(96,165,250,0.14)" stroke="rgba(96,165,250,0.55)"/>
+<text class="m" x="979.0" y="484.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(96,165,250,1.0)">S3</text>
+<text class="t" x="1006.0" y="477.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Audit bucket</text>
+<text class="m" x="1006.0" y="493.0" font-size="10" fill="#8494AB">S3</text>
+<rect class="pulse" x="681.0" y="577.0" width="208" height="66" rx="16" fill="none" stroke="rgba(129,140,248,0.22)" stroke-width="6" filter="url(#glow)"/>
+<rect x="685.0" y="581.0" width="200" height="58" rx="13" fill="url(#card)" stroke="rgba(129,140,248,0.6)" stroke-width="1.3"/>
+<rect x="686.0" y="582.0" width="198" height="1.4" rx=".7" fill="rgba(129,140,248,0.5)"/>
+<rect x="695.0" y="593.0" width="34" height="34" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.55)"/>
+<text class="m" x="712.0" y="614.3" font-size="12" font-weight="700" text-anchor="middle" fill="rgba(129,140,248,1.0)">TF</text>
+<text class="t" x="739.0" y="607.0" font-size="13.5" font-weight="650" fill="#F1F5F9">Terraform</text>
+<text class="m" x="739.0" y="623.0" font-size="10" fill="#8494AB">baseline roles · env/dev</text>
+<rect x="646.6" y="439.1" width="39.2" height="19" rx="9.5" fill="#0A1124" stroke="#34D399" stroke-opacity=".45"/>
+<text class="m" x="666.2" y="452.7" font-size="10" text-anchor="middle" fill="#34D399">caps</text>
+</svg>
