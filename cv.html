@@ -330,12 +330,12 @@
 
     <section>
         <h2>Open Source &amp; Independent Work</h2>
-        <p class="intro">Director, HumanLayer AI Ltd, my own limited company (since Feb 2026). My Luul contract runs through it. Everything below was built in my own time, in my own AWS and Azure accounts, with no customer data.</p>
+        <p class="intro">Director, HumanLayer AI Ltd, my own limited company (since Feb 2026). My Luul contract runs through it. The open-source tools below were built in my own time with no customer data. The two client builds are published as anonymised rebuilds, with no client names, data or account details.</p>
         <ul>
             <li><span class="project-name">LLM guardrails gateway</span> (open source, Python, 21 tests): wraps every model call and agent tool call in deterministic controls. Per-team budgets reserved before each call, redaction of personal data before anything is logged, tool allow-lists, single-use human approval for risky tools, and a tamper-evident audit log with OpenTelemetry traces.</li>
             <li><span class="project-name">AWS FinOps tool: plan, approve, apply</span> (open source, Python, Terraform, 33 tests): finds AWS waste and writes a plan. Nothing changes until a named person approves it, and every action is re-checked against the live resource first. gp2 to gp3 with IOPS parity, safe snapshot clean-up, a read-only scan role and an apply role limited to three actions.</li>
-            <li><span class="project-name">AI-assisted IAM with Amazon Bedrock</span> (lab, built in my own AWS account): Bedrock drafts least-privilege IAM policies from plain-English requests, and permission boundaries cap what any generated policy can grant.</li>
-            <li><span class="project-name">Serverless AI integration</span> (lab, built in my own AWS account, sample data): AWS Lambda services orchestrating Azure AI Speech, OpenAI and Google Vision, with Cognito JWT authentication and Terraform.</li>
+            <li><span class="project-name">AI-assisted IAM with Amazon Bedrock</span> (client work, anonymised rebuild): Bedrock drafts least-privilege IAM policies from plain-English requests, and permission boundaries cap what any generated policy can grant.</li>
+            <li><span class="project-name">Serverless AI integration</span> (client work, anonymised rebuild): AWS Lambda services orchestrating Azure AI Speech, OpenAI and Google Vision, with Cognito JWT authentication and Terraform.</li>
             <li><span class="project-name">UK banking agent platform</span> (reference build, synthetic customers, 118 tests): PII redacted before any model sees it, agents reach backends only through MCP tool servers, and the customer confirms every action. A 39-attack AI red team runs in CI and fails the build on any successful attack.</li>
         </ul>
         <p class="note">Public, anonymised rebuilds of my Luul Jenkins and AKS work are also on GitHub: jenkins-enterprise-platform and robot-shop-azure-platform.</p>
