@@ -366,6 +366,14 @@
     html += '<div class="glass au-panel au-cta"><h3>Want the full autopsy?</h3><p>The bill shows what you pay for, not what\'s idle. The £995 Cloud Waste Audit adds read-only checks for idle databases, oversized instances and orphaned disks. If it finds less than 3× the fee in yearly savings, you don\'t pay (bills of £3k a month or more).</p>'
       + '<a class="btn btn-primary" href="index.html#contact">Book a 20-min call</a>'
       + '<a class="au-link" href="https://www.linkedin.com/newsletters/cloud-bill-autopsy-7541552489674760192/" target="_blank" rel="noopener">Or get one bill trap a week in the newsletter</a></div>';
+    if (ASK_URL) {
+      html += '<div class="glass au-panel au-ask" id="au-ask"><h3>Ask about this bill</h3>'
+        + '<p class="au-small">AI answers from your findings only. Your file never leaves your browser.</p>'
+        + '<div class="au-ask-chips">'
+        + ['What should I fix first?', 'Which fix is safest?', 'Explain this to my CFO'].map(function (q) { return '<button type="button" class="au-chip">' + esc(q) + "</button>"; }).join("")
+        + '</div><form id="au-ask-form"><input id="au-ask-q" maxlength="400" autocomplete="off" placeholder="Ask a question about your bill" aria-label="Your question">'
+        + '<button class="btn btn-primary" type="submit">Ask</button></form><div id="au-ask-out" aria-live="polite"></div></div>';
+    }
     html += "</aside></div></div>";
     out.innerHTML = html;
     out.hidden = false;
@@ -373,6 +381,45 @@
     $("#au-copy").addEventListener("click", copyPlan);
     $("#au-card").addEventListener("click", downloadCard);
     $("#au-share").addEventListener("click", copyShare);
+    if (ASK_URL) wireAsk(res);
+  }
+
+  /* ---------- Ask about this bill (off unless the page sets hl-ask-url) ---------- */
+  var ASK_URL = (function () { var m = document.querySelector('meta[name="hl-ask-url"]'); return m && /^(https:\/\/|http:\/\/(localhost|127\.0\.0\.1)[:\/])/.test(m.content) ? m.content : ""; })();
+
+  function askSummary(res) {
+    // Only the findings summary is sent. No bill lines, no account ids, no resource names.
+    return {
+      total: Math.round(res.total * 100) / 100, grade: res.grade,
+      saving_lo: Math.round((res.safeLo + res.chkLo) * 100) / 100, saving_hi: Math.round((res.safeHi + res.chkHi) * 100) / 100,
+      findings: res.findings.slice(0, 20).map(function (f) { return { kind: f.kind, title: f.title, evidence: f.evidence, lo: Math.round(f.lo * 100) / 100, hi: Math.round(f.hi * 100) / 100 }; }),
+      top: res.top.slice(0, 10).map(function (t) { return { name: t.name, cost: Math.round(t.cost * 100) / 100 }; })
+    };
+  }
+
+  function wireAsk(res) {
+    var form = $("#au-ask-form"), input = $("#au-ask-q"), out = $("#au-ask-out"), busy = false;
+    function ask(q) {
+      if (busy || q.trim().length < 3) return;
+      busy = true;
+      out.innerHTML = '<p class="au-small">Thinking...</p>';
+      fetch(ASK_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ question: q.trim(), summary: askSummary(res) }) })
+        .then(function (r) { return r.json().then(function (b) { return { s: r.status, b: b }; }); })
+        .then(function (x) {
+          var b = x.b, html;
+          if (x.s === 429) html = "<p>You have used today's 10 free questions. Come back tomorrow, or book a call.</p>";
+          else if (b.answer) {
+            html = '<div class="au-ask-a"><p class="au-small">Q: ' + esc(q) + "</p><p>" + esc(b.answer) + "</p>"
+              + (b.used_findings && b.used_findings.length ? '<p class="au-small">From findings: ' + esc(b.used_findings.map(function (id) { var f = res.findings[+id.slice(1) - 1]; return f ? f.title : id; }).join(", ")) + "</p>" : "")
+              + (b.checked ? '<p class="au-small">Every number checked against your findings.</p>' : '<p class="au-small"><a href="index.html#contact">Book a 20-min call</a></p>')
+              + "</div>";
+          } else html = "<p>Ask is not available right now. Your findings above are still complete.</p>";
+          out.innerHTML = html;
+        }, function () { out.innerHTML = "<p>Couldn't reach Ask. Your findings above are still complete.</p>"; })
+        .then(function () { busy = false; });
+    }
+    form.addEventListener("submit", function (e) { e.preventDefault(); ask(input.value); });
+    Array.prototype.forEach.call(document.querySelectorAll(".au-chip"), function (c) { c.addEventListener("click", function () { input.value = c.textContent; ask(c.textContent); }); });
   }
 
   function say(t) { var m = $("#au-msg"); if (m) m.textContent = t; }
