@@ -271,7 +271,7 @@
       ["AWS Secrets Manager", "EUW2-AWSSecretsManager-Secrets", 0.4, 1, ""],
       ["Amazon Route 53", "DNS-Queries", 0.53, 1300000, ""]
     ]) },
-    ai: { name: "AI scale-up, about $38k a month", hasTags: true, lines: sampleLines([
+    ai: { name: "AI scale-up, about $40k a month", hasTags: true, lines: sampleLines([
       ["Amazon SageMaker", "EUW2-Hosting:ml.g5.2xlarge", 9800, 6400, "ml"],
       ["Amazon Bedrock", "EUW2-Claude-InputTokens", 7400, 0, "ml"],
       ["Amazon EC2", "EUW2-BoxUsage:g5.4xlarge", 6300, 4800, ""],
@@ -446,6 +446,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    if (!$("#au-drop")) return; // engine only on other pages (e.g. the homepage preview)
     document.querySelectorAll("[data-sample]").forEach(function (b) {
       b.addEventListener("click", function () {
         var s = SAMPLES[b.getAttribute("data-sample")];
@@ -462,6 +463,10 @@
       a.href = URL.createObjectURL(new Blob([sampleCSV()], { type: "text/csv" }));
       a.download = "sample-cur2-bill.csv"; a.click();
     });
+    // homepage links here as autopsy.html#sample=saas
+    var m = /sample=(saas|ai|tidy)/.exec(location.hash);
+    var btn = m && document.querySelector('[data-sample="' + m[1] + '"]');
+    if (btn) btn.click();
   });
 
   // exposed for tests
