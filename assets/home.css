@@ -50,3 +50,4 @@
 .free-strip p { margin: 0; max-width: 620px; }
 .free-strip .kicker { color: #34d399; }
 .free-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.free-strip .free-app { margin-top: 10px; padding-top: 10px; border-top: 1px solid #1e2a47; }
