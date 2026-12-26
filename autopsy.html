@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free AWS Bill Autopsy: find waste in your bill | HumanLayer AI</title>
+<meta name="description" content="Drop in your AWS cost file and get a graded bill autopsy in seconds: gp2 disks, idle IPs, NAT Gateway costs, log storage and more. Runs in your browser. Your file never leaves your laptop.">
+<link rel="canonical" href="https://humanlayer.uk/autopsy.html">
+<meta name="theme-color" content="#050914">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HumanLayer AI">
+<meta property="og:title" content="Free AWS Bill Autopsy: find waste in your bill | HumanLayer AI">
+<meta property="og:description" content="Get a graded AWS bill autopsy with fixes. Runs in your browser. No upload, no account.">
+<meta property="og:url" content="https://humanlayer.uk/autopsy.html">
+<meta property="og:image" content="https://humanlayer.uk/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HumanLayer AI: Cloud FinOps, Kubernetes SRE and AI Guardrails">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free AWS Bill Autopsy: find waste in your bill | HumanLayer AI">
+<meta name="twitter:description" content="A graded AWS bill autopsy, calculated in your browser.">
+<meta name="twitter:image" content="https://humanlayer.uk/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AWS Bill Autopsy","url":"https://humanlayer.uk/autopsy.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"publisher":{"@type":"Organization","name":"HumanLayer AI","url":"https://humanlayer.uk/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/calculator.css">
+<link rel="stylesheet" href="assets/autopsy.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="aurora" aria-hidden="true">
+  <svg class="aurora-static aurora-static-desktop" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <radialGradient id="nebula-a" cx="78%" cy="22%" r="42%">
+        <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+        <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="nebula-b" cx="18%" cy="78%" r="40%">
+        <stop offset="0%" stop-color="#818CF8" stop-opacity="0.2"/>
+        <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="1440" height="900" fill="url(#nebula-a)"/>
+    <rect width="1440" height="900" fill="url(#nebula-b)"/>
+    <g fill="#E2E8F0" opacity="0.7">
+      <circle cx="120" cy="80" r="1.2"/><circle cx="260" cy="160" r="0.9"/><circle cx="410" cy="70" r="1.1"/>
+      <circle cx="540" cy="210" r="0.8"/><circle cx="690" cy="90" r="1.3"/><circle cx="820" cy="180" r="0.8"/>
+      <circle cx="980" cy="60" r="1"/><circle cx="1120" cy="140" r="1.2"/><circle cx="1280" cy="90" r="0.9"/>
+      <circle cx="180" cy="320" r="0.8"/><circle cx="340" cy="410" r="1.1"/><circle cx="500" cy="360" r="0.7"/>
+      <circle cx="760" cy="300" r="1"/><circle cx="910" cy="390" r="0.8"/><circle cx="1210" cy="340" r="1.1"/>
+      <circle cx="150" cy="560" r="1"/><circle cx="300" cy="640" r="0.8"/><circle cx="470" cy="590" r="1.2"/>
+      <circle cx="640" cy="700" r="0.9"/><circle cx="880" cy="620" r="1"/><circle cx="1090" cy="680" r="0.8"/>
+      <circle cx="1300" cy="610" r="1.1"/><circle cx="220" cy="780" r="0.9"/><circle cx="760" cy="820" r="1"/>
+    </g>
+    <g fill="none" stroke-linecap="round" opacity="0.55">
+      <path d="M980 200 L1120 160 L1280 240 L1240 420 L1060 470 L940 330 Z" stroke="#38BDF8" stroke-width="1.4"/>
+      <path d="M1120 160 L1240 420" stroke="#3B82F6" stroke-width="1.2"/>
+      <path d="M1280 240 L1360 175" stroke="#818CF8" stroke-width="1.2"/>
+      <path d="M1060 470 L1180 560" stroke="#38BDF8" stroke-width="1.2"/>
+    </g>
+    <g fill="#0A1128" stroke="#38BDF8" stroke-width="1.6">
+      <circle cx="980" cy="200" r="16"/><circle cx="1120" cy="160" r="16"/><circle cx="1280" cy="240" r="16"/>
+      <circle cx="940" cy="330" r="16"/><circle cx="1240" cy="420" r="16"/><circle cx="1060" cy="470" r="16"/>
+      <circle cx="1360" cy="175" r="14"/><circle cx="1180" cy="560" r="14"/>
+    </g>
+    <g fill="none" stroke="#7DD3FC" stroke-width="1.3" stroke-linecap="round">
+      <path d="M972 204c0-4 3-7 7-7 1-4 6-5 8-2 4 0 6 3 5 6 3 1 3 5 0 6h-16c-3 0-5-2-4-3z"/>
+      <path d="M1120 153l6 3v7l-6 3-6-3v-7z"/>
+      <path d="M1272 236c0-4 3-7 7-7 1-4 6-5 8-2 4 0 6 3 5 6 3 1 3 5 0 6h-16c-3 0-5-2-4-3z"/>
+      <ellipse cx="940" cy="326" rx="6" ry="2.4"/><path d="M934 326v8c0 1.4 2.7 2.4 6 2.4s6-1 6-2.4v-8"/>
+      <path d="M1240 413l6 3v6c0 4-3 7-6 8-3-1-6-4-6-8v-6z"/>
+      <ellipse cx="1060" cy="466" rx="6" ry="2.4"/><path d="M1054 466v8c0 1.4 2.7 2.4 6 2.4s6-1 6-2.4v-8"/>
+    </g>
+  </svg>
+  <svg class="aurora-static aurora-static-mobile" viewBox="0 0 390 844" preserveAspectRatio="xMaxYMid meet">
+    <defs>
+      <radialGradient id="nebula-m-a" cx="82%" cy="18%" r="48%">
+        <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+        <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="390" height="844" fill="url(#nebula-m-a)"/>
+    <g fill="#E2E8F0" opacity="0.7">
+      <circle cx="40" cy="70" r="1"/><circle cx="120" cy="140" r="0.8"/><circle cx="210" cy="60" r="1.1"/>
+      <circle cx="300" cy="120" r="0.9"/><circle cx="350" cy="80" r="1"/><circle cx="70" cy="260" r="0.8"/>
+      <circle cx="160" cy="340" r="1"/><circle cx="280" cy="300" r="0.8"/><circle cx="40" cy="480" r="1"/>
+      <circle cx="150" cy="560" r="0.9"/><circle cx="320" cy="520" r="1.1"/><circle cx="90" cy="700" r="0.8"/>
+    </g>
+    <g fill="none" stroke-linecap="round" opacity="0.6">
+      <path d="M292 118 L338 96 L362 168 L340 250 L286 286 L268 196 Z" stroke="#38BDF8" stroke-width="1.3"/>
+      <path d="M338 96 L340 250" stroke="#3B82F6" stroke-width="1.1"/>
+      <path d="M286 286 L318 340" stroke="#818CF8" stroke-width="1.1"/>
+    </g>
+    <g fill="#0A1128" stroke="#38BDF8" stroke-width="1.5">
+      <circle cx="292" cy="118" r="13"/><circle cx="338" cy="96" r="13"/><circle cx="362" cy="168" r="13"/>
+      <circle cx="268" cy="196" r="13"/><circle cx="340" cy="250" r="13"/><circle cx="286" cy="286" r="13"/>
+      <circle cx="318" cy="340" r="12"/>
+    </g>
+  </svg>
+  <canvas id="space-architecture"></canvas>
+</div>
+
+<div class="page">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="HumanLayer AI, home">
+      <svg viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" rx="100" fill="#0A1128"/><g transform="translate(200 200) scale(1.12) translate(-200 -180)"><polygon points="80,216 200,276 200,292 80,232" fill="#1E2A4A"/><polygon points="320,216 200,276 200,292 320,232" fill="#25335A"/><polygon points="200,156 320,216 200,276 80,216" fill="#2E3E6B"/><polygon points="80,172 200,232 200,248 80,188" fill="#2F5BC0"/><polygon points="320,172 200,232 200,248 320,188" fill="#3B6FE0"/><polygon points="200,112 320,172 200,232 80,172" fill="#3B82F6"/><polygon points="80,128 200,188 200,204 80,144" fill="#1C8FC4"/><polygon points="320,128 200,188 200,204 320,144" fill="#22A6E0"/><polygon points="200,68 320,128 200,188 80,128" fill="#38BDF8"/></g></svg>
+      <span>HumanLayer AI</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="autopsy.html" aria-current="page">Bill Autopsy</a>
+      <a href="calculator.html">Spend Calculator</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="index.html#opensource">Open Source</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <a class="btn btn-primary btn-contact" href="index.html#contact">Book a call</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-drawer"><span></span></button>
+  </div>
+</header>
+
+<dialog class="drawer" id="site-drawer" aria-label="Site menu">
+  <div class="drawer-sheet">
+    <button class="drawer-close" type="button" aria-label="Close menu">Close</button>
+    <a href="autopsy.html" aria-current="page">Bill Autopsy</a>
+    <a href="calculator.html">Spend Calculator</a>
+    <a href="index.html#offers">Offers</a>
+    <a href="index.html#opensource">Open Source</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Get in touch</a>
+  </div>
+</dialog>
+
+<main id="main">
+<section class="au-hero">
+  <div class="wrap">
+    <p class="au-kicker">Free tool · Cloud Bill Autopsy</p>
+    <h1>Drop in your AWS bill. Get a grade and the fixes in 10 seconds.</h1>
+    <p class="lede">It reads the lines on your bill and finds the usual leaks: gp2 disks, idle public IPs, NAT Gateway data, old snapshots, logs that never expire and small lines nobody owns. Each finding comes with the fix.</p>
+    <div class="au-trust"><span>Runs in your browser</span><span>Your file is never uploaded</span><span>No account, no email</span><span>Checks from an open-source tool</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap au-start">
+    <div class="glass">
+      <h2>Try a sample bill</h2>
+      <p>Made-up bills, so you can see what it finds.</p>
+      <div class="au-samples">
+        <button class="au-sample" type="button" data-sample="saas"><span>SaaS start-up<br><small>EC2, RDS, NAT, the usual mix</small></span><b>~$9k/mo</b></button>
+        <button class="au-sample" type="button" data-sample="ai"><span>AI scale-up<br><small>GPUs, SageMaker, Bedrock</small></span><b>~$38k/mo</b></button>
+        <button class="au-sample" type="button" data-sample="tidy"><span>Well-run team<br><small>What good looks like</small></span><b>~$3k/mo</b></button>
+      </div>
+    </div>
+    <div class="glass">
+      <h2>Or use your own bill</h2>
+      <p>A Cost and Usage Report (CUR or CUR 2.0) CSV, or a Cost Explorer CSV grouped by Usage type. .gz works too.</p>
+      <label class="au-drop" id="au-drop" for="au-file">
+        <strong>Drop the CSV here or click to choose</strong>
+        <span>It's read on your laptop. Nothing is sent anywhere.</span>
+        <input type="file" id="au-file" accept=".csv,.gz,text/csv">
+      </label>
+      <p class="au-status" id="au-status" role="status"></p>
+      <p class="au-error" id="au-error" role="alert" hidden></p>
+      <details class="au-help">
+        <summary>How do I get the file?</summary>
+        <ol>
+          <li><b>Quickest:</b> AWS console → Billing → Cost Explorer → Monthly, Group by <b>Usage type</b> → Download CSV.</li>
+          <li><b>Most detail:</b> Billing → Data Exports → open your CUR 2.0 export in S3 and download one month's CSV.</li>
+          <li>Want to see the format first? <button class="au-linkbtn" type="button" id="au-sample-csv">Download a sample CSV</button></li>
+        </ol>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="au-results" aria-live="polite" hidden></section>
+
+<section class="au-how">
+  <div class="wrap">
+    <div class="glass">
+      <h2>What it checks, and how</h2>
+      <p>The checks come from <a href="https://github.com/abdihakim-said/aws-finops-platform" target="_blank" rel="noopener">aws-finops-platform</a>, my open-source tool (MIT licence), changed to work from bill lines only. Savings use the costs in your own file, so regional prices are already included.</p>
+      <div class="au-checks">
+        <div><b>gp2 → gp3 disks</b>Safe action. About 20% cheaper per GB, online change.</div>
+        <div><b>Idle public IPs</b>Safe action. $3.65 a month each for nothing.</div>
+        <div><b>NAT Gateway data</b>Needs a check. S3 and DynamoDB can use free gateway endpoints.</div>
+        <div><b>Old snapshots</b>Needs a check. Often left behind after the disk is gone.</div>
+        <div><b>Logs that never expire</b>Needs a check. Set retention, keep old logs in S3.</div>
+        <div><b>Idle load balancers</b>Needs a check. About $16 to $19 a month each with zero traffic.</div>
+        <div><b>Small lines nobody owns</b>The mystery $0.53. A sign of something forgotten.</div>
+        <div><b>Spend with no owner</b>If your file has tags: how much has no owner or team.</div>
+      </div>
+      <p><b>What a bill can't show:</b> idle databases, oversized instances and unattached disks need read-only access. That's what the full audit adds. Savings Plans and discounts are not modelled.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>HumanLayer AI · London</p>
+    <p><a href="index.html">Home</a> · <a href="calculator.html">Spend Calculator</a> · <a href="https://www.linkedin.com/in/said-devops/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/newsletters/cloud-bill-autopsy-7541552489674760192/" target="_blank" rel="noopener">Newsletter</a> · <a href="https://github.com/abdihakim-said" target="_blank" rel="noopener">GitHub</a> · <a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
+</div>
+
+<script src="assets/aurora.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/autopsy.js"></script>
+</body>
+</html>
