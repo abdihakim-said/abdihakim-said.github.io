@@ -43,3 +43,10 @@
 @media (max-width: 640px) { .hau-body { min-height: 0; } .hau-grade { width: 60px; height: 60px; font-size: 30px; } .hau-total { font-size: 17px; } }
 .nav-links a, .nav .btn-contact { white-space: nowrap; }
 @media (max-width: 640px) { .hau-row .t { white-space: normal; } }
+
+/* Free first step */
+.free-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 28px; margin-bottom: 24px; border: 1px solid rgba(52,211,153,.45); }
+.free-strip h3 { margin: 6px 0 8px; }
+.free-strip p { margin: 0; max-width: 620px; }
+.free-strip .kicker { color: #34d399; }
+.free-actions { display: flex; flex-wrap: wrap; gap: 10px; }
