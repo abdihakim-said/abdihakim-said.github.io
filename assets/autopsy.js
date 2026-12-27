@@ -226,6 +226,87 @@
       }
     }
 
+    // 9-14: more checks from billing lines only (no access to the account needed)
+    var REGION = { USE1: "N. Virginia (us-east-1)", USE2: "Ohio (us-east-2)", USW1: "N. California (us-west-1)", USW2: "Oregon (us-west-2)",
+      EUW1: "Ireland (eu-west-1)", EUW2: "London (eu-west-2)", EUW3: "Paris (eu-west-3)", EUC1: "Frankfurt (eu-central-1)", EUN1: "Stockholm (eu-north-1)",
+      EUS1: "Milan (eu-south-1)", APS1: "Singapore (ap-southeast-1)", APS2: "Sydney (ap-southeast-2)", APS3: "Mumbai (ap-south-1)",
+      APN1: "Tokyo (ap-northeast-1)", APN2: "Seoul (ap-northeast-2)", APN3: "Osaka (ap-northeast-3)", CAN1: "Canada (ca-central-1)", SAE1: "Sao Paulo (sa-east-1)" };
+    var regionOf = function (ut) { var m = String(ut || "").match(/^([A-Z]{2,4}\d?)-(?=[A-Za-z])/); return m ? m[1] : "USE1"; };
+    var rname = function (r) { return REGION[r] || r; };
+    var byRegion = function (re) {
+      var out = {};
+      L.forEach(function (l) { if (re.test(base(l.usageType))) { var r = regionOf(l.usageType); out[r] = (out[r] || 0) + l.cost / M; } });
+      return out;
+    };
+    var diskR = byRegion(/EBS:VolumeUsage/), boxR = byRegion(/BoxUsage|SpotUsage|DedicatedUsage|HostUsage/);
+
+    // 9. Disks in regions where (almost) no servers ran: disks of stopped or deleted servers
+    var lonely = Object.keys(diskR).filter(function (r) { return diskR[r] >= 0.5 && (boxR[r] || 0) < diskR[r] * 0.25; });
+    if (lonely.length) {
+      var lonelyCost = lonely.reduce(function (t, r) { return t + diskR[r]; }, 0);
+      F.push({ id: "lonelydisk", kind: "check", risk: "Medium", title: "Disks where no servers are running",
+        lo: lonelyCost * 0.5, hi: lonelyCost, evidence: money(lonelyCost) + " a month of disk storage in " + plural(lonely.length, "region") + " with almost no server hours",
+        list: lonely.map(function (r) { return rname(r) + ": disks " + money(diskR[r], 2) + ", servers " + money(boxR[r] || 0, 2); }),
+        why: "Disks are billed even when their server is stopped, and they stay after a server is deleted unless they were set to delete with it. A region with disk cost but no server cost usually means stopped servers or leftover disks.",
+        fix: "aws ec2 describe-instances --region REGION --filters Name=instance-state-name,Values=stopped\naws ec2 describe-volumes --region REGION --filters Name=status,Values=available\n# Snapshot what you need (tag it finops:keep=true), then terminate or delete" });
+    }
+
+    // 10. Public IPs in use: AWS bills every public IPv4 address, attached or not
+    var ipUse = sum(function (l) { return /PublicIPv4:InUseAddress/.test(base(l.usageType)); });
+    if (ipUse >= 3) {
+      F.push({ id: "ipuse", kind: "info", risk: "", title: "Public IPs in use cost money too",
+        lo: 0, hi: 0, evidence: money(ipUse) + " a month on public IPv4 addresses that are attached (about " + plural(Math.max(1, Math.round(ipUse / 3.65)), "address") + ")",
+        why: "Since February 2024 AWS charges $0.005 an hour for every public IPv4 address. Servers that don't need to be reached from the internet can sit in a private subnet, and an IP on a stopped server is billed as idle.",
+        fix: "aws ec2 describe-addresses --query 'Addresses[].[PublicIp,InstanceId]'\n# Terraform: associate_public_ip_address = false for private servers" });
+    }
+
+    // 11. Big servers: often test or batch jobs left running
+    var big = {};
+    L.forEach(function (l) {
+      var m = base(l.usageType).match(/BoxUsage:([a-z0-9-]+\.(\d*)xlarge)/);
+      if (m && (m[2] === "" ? 1 : +m[2]) >= 2) { var k = rname(regionOf(l.usageType)) + ": " + m[1]; big[k] = (big[k] || 0) + l.cost / M; }
+    });
+    var bigKeys = Object.keys(big).filter(function (k) { return big[k] >= 5; }).sort(function (a, b) { return big[b] - big[a]; });
+    var bigSum = bigKeys.reduce(function (t, k) { return t + big[k]; }, 0);
+    if (bigSum >= 20) {
+      F.push({ id: "big", kind: "info", risk: "", title: "Large servers to check",
+        lo: 0, hi: 0, evidence: money(bigSum) + " a month on servers of 2xlarge or bigger",
+        list: bigKeys.slice(0, 8).map(function (k) { return k + " = " + money(big[k], 2); }),
+        why: "Large servers are fine for real work, but test, build and batch jobs are often left on. If they run on and off, Spot can cost up to 90% less (AWS's figure) and a schedule stops them out of hours. If they run all the time, a Savings Plan cuts the rate.",
+        fix: "# What is running now, by size:\naws ec2 describe-instances --filters Name=instance-state-name,Values=running \\\n  --query 'Reservations[].Instances[].[InstanceId,InstanceType,LaunchTime,Tags[?Key==`Name`]|[0].Value]'" });
+    }
+
+    // 12. Spend spread across regions
+    var ec2R = byRegion(/BoxUsage|EBS:|PublicIPv4|NatGateway|SpotUsage/);
+    var rKeys = Object.keys(ec2R).sort(function (a, b) { return ec2R[b] - ec2R[a]; });
+    var rTot = rKeys.reduce(function (t, r) { return t + ec2R[r]; }, 0);
+    if (rKeys.length >= 2 && rTot >= 20) {
+      F.push({ id: "regions", kind: "info", risk: "", title: "Spend in " + rKeys.length + " regions",
+        lo: 0, hi: 0, evidence: "Biggest: " + rname(rKeys[0]) + " with " + Math.round(ec2R[rKeys[0]] / rTot * 100) + "% of server, disk and IP spend",
+        list: rKeys.slice(0, 8).map(function (r) { return rname(r) + " = " + money(ec2R[r], 2); }),
+        why: "Resources in regions your team doesn't normally use are easy to forget, and the console only shows one region at a time. Check that each region is meant to be used.",
+        fix: "for r in $(aws ec2 describe-regions --query 'Regions[].RegionName' --output text); do\n  echo $r; aws ec2 describe-instances --region $r --query 'length(Reservations)'\ndone" });
+    }
+
+    // 13. Older server generations
+    var oldGen = sum(function (l) { return /BoxUsage:(t2|m4|m3|c4|c3|r4|r3|i3)\./.test(base(l.usageType)); });
+    if (oldGen >= 10) {
+      F.push({ id: "oldgen", kind: "info", risk: "", title: "Older server types",
+        lo: 0, hi: 0, evidence: money(oldGen) + " a month on older types (t2, m4, c4, r4 and similar)",
+        why: "Newer types (for example t3, m6i, c7i, or Graviton t4g, m7g) usually cost the same or less for more speed. Test first, as some older software needs changes for Graviton.",
+        fix: "# Terraform: instance_type = \"t3.medium\"   # was t2.medium\n# Change during a maintenance window: stop, change type, start" });
+    }
+
+    // 14. Steady compute with no Savings Plan or Reserved Instance lines
+    var commit = sum(function (l) { return /SavingsPlan|HeavyUsage|Reserved/i.test(l.usageType); });
+    var compute = sum(function (l) { return /BoxUsage|Fargate|Lambda-GB-Second/.test(base(l.usageType)); });
+    if (compute >= 500 && commit === 0) {
+      F.push({ id: "sp", kind: "info", risk: "", title: "No Savings Plan on steady compute",
+        lo: 0, hi: 0, evidence: money(compute) + " a month of on-demand compute and no Savings Plan or Reserved Instance lines",
+        why: "If part of this runs all the time, a Compute Savings Plan lowers the rate (AWS quotes up to 66% for Compute Savings Plans). Only commit to the part that is steady. AWS can recommend an amount from your own usage.",
+        fix: "aws ce get-savings-plans-purchase-recommendation --savings-plans-type COMPUTE_SP \\\n  --term-in-years ONE_YEAR --payment-option NO_UPFRONT --lookback-period-in-days THIRTY_DAYS" });
+    }
+
     // Top services
     var svc = {};
     var nice = function (p) {
