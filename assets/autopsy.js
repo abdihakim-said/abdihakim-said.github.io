@@ -417,7 +417,7 @@
     res.findings.forEach(function (f, n) {
       html += '<article class="glass au-card k-' + f.kind + '">'
         + '<div class="au-card-head"><span class="au-tag t-' + f.kind + '">' + kindLabel[f.kind] + (f.risk ? " · " + f.risk + " risk" : "") + "</span>"
-        + (f.hi > 0 ? '<span class="au-save">' + (f.lo === f.hi ? money(f.hi) : (f.lo > 0 ? money(f.lo, 0) + "–" : "up to ") + money(f.hi, 0)) + "/mo</span>" : "")
+        + (f.hi > 0 ? '<span class="au-save">' + (f.lo === f.hi ? money(f.hi) : (f.lo > 0 ? money(f.lo) + "–" : "up to ") + money(f.hi)) + "/mo</span>" : "")
         + "</div><h3>" + esc(f.title) + "</h3>"
         + '<p class="au-evidence">' + esc(f.evidence) + "</p>"
         + (f.list ? '<ul class="au-list">' + f.list.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "")
@@ -511,7 +511,7 @@
   function copyPlan() {
     var r = state.res, lines = ["Cloud bill autopsy (humanlayer.uk/autopsy.html)", "Monthly bill: " + money(r.total, 0) + "  Grade: " + r.grade, ""];
     r.findings.forEach(function (f) {
-      lines.push("- [" + kindLabel[f.kind] + (f.risk ? ", " + f.risk + " risk" : "") + "] " + f.title + (f.hi > 0 ? " (" + (f.lo === f.hi ? money(f.hi) : (f.lo > 0 ? money(f.lo, 0) + "-" : "up to ") + money(f.hi, 0)) + "/mo)" : ""));
+      lines.push("- [" + kindLabel[f.kind] + (f.risk ? ", " + f.risk + " risk" : "") + "] " + f.title + (f.hi > 0 ? " (" + (f.lo === f.hi ? money(f.hi) : (f.lo > 0 ? money(f.lo) + "-" : "up to ") + money(f.hi)) + "/mo)" : ""));
       lines.push("  Evidence: " + f.evidence);
     });
     lines.push("", "Approve before apply. Nothing changes without a named person signing off.");
