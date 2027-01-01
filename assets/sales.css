@@ -58,8 +58,8 @@
 .report .risk.m { background: #FEF3C7; color: #92400E; }
 .report .fade { position: absolute; inset: auto 0 0 0; height: 90px; background: linear-gradient(transparent, #F8FAFC); }
 .report .total { margin-top: 14px; display: flex; justify-content: space-between; font: 700 15px var(--display); }
-.access { padding: 26px; display: flex; flex-direction: column; gap: 12px; }
-.access pre { margin: 0; background: rgba(2,6,23,.7); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font: 12.5px/1.5 var(--mono); color: var(--slate); overflow-x: auto; }
+.access { padding: 26px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.access pre { margin: 0; max-width: 100%; background: rgba(2,6,23,.7); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font: 12.5px/1.5 var(--mono); color: var(--slate); overflow-x: auto; }
 .access pre .k { color: var(--cyan); }
 .access ul { margin: 0; padding-left: 18px; color: var(--slate); display: grid; gap: 6px; }
 
