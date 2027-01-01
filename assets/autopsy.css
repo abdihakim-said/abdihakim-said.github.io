@@ -79,7 +79,14 @@
 .au-actions .btn { width: 100%; justify-content: center; }
 .au-cta p { color: var(--slate); margin-bottom: 14px; font-size: 15px; }
 .au-cta .btn { width: 100%; justify-content: center; }
+.au-cta-actions { display: grid; gap: 10px; }
 .au-link { display: block; margin-top: 10px; font-size: 14px; color: var(--cyan); text-align: center; }
+
+.au-next { padding: 8px 0 28px; }
+.au-next .glass { padding: 24px 26px; }
+.au-next h2 { font-size: 22px; margin-bottom: 8px; }
+.au-next p { color: var(--slate); max-width: 46em; }
+.au-next-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 
 .au-how { padding: 10px 0 40px; }
 .au-how .glass { padding: 24px; }

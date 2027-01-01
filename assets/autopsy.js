@@ -444,8 +444,9 @@
       + '<button class="btn btn-ghost" type="button" id="au-card">Download report card</button>'
       + '<button class="btn btn-ghost" type="button" id="au-share">Copy LinkedIn post</button></div><p class="au-small" id="au-msg" role="status"></p></div>';
 
-    html += '<div class="glass au-panel au-cta"><h3>Want the full autopsy?</h3><p>The bill shows what you pay for, not what\'s idle. The £995 Cloud Waste Audit adds read-only checks for idle databases, oversized instances and orphaned disks. If it finds less than 3× the fee in yearly savings, you don\'t pay (bills of £3k a month or more).</p>'
-      + '<a class="btn btn-primary" href="index.html#contact">Book a 20-min call</a>'
+    html += '<div class="glass au-panel au-cta"><h3>Want the full autopsy?</h3><p>The bill shows what you pay for, not what\'s idle. The Cloud Waste Audit adds read-only checks for idle databases, oversized instances and orphaned disks. It is £495 for the first 3 founding clients (£995 standard), with the report in 5 working days. If it finds less than 3× the fee in yearly savings, you don\'t pay (bills of £3k a month or more).</p>'
+      + '<div class="au-cta-actions"><a class="btn btn-primary" href="index.html#contact">Book a free 20-min review</a>'
+      + '<a class="btn btn-ghost" href="index.html#offers">Claim a £495 founding spot</a></div>'
       + '<a class="au-link" href="https://www.linkedin.com/newsletters/cloud-bill-autopsy-7541552489674760192/" target="_blank" rel="noopener">Or get one bill trap a week in the newsletter</a></div>';
     if (ASK_URL) {
       html += '<div class="glass au-panel au-ask" id="au-ask"><h3>Ask about this bill</h3>'
