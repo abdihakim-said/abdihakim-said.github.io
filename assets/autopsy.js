@@ -459,6 +459,8 @@
     html += "</aside></div></div>";
     out.innerHTML = html;
     out.hidden = false;
+    var next = $("#au-next");
+    if (next) next.hidden = false;
     out.scrollIntoView({ behavior: "smooth", block: "start" });
     $("#au-copy").addEventListener("click", copyPlan);
     $("#au-card").addEventListener("click", downloadCard);
