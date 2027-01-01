@@ -24,6 +24,10 @@
     return select.querySelector('option[data-need="' + need + '"]');
   }
 
+  function scrollBehavior() {
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  }
+
   function applyNeed(need, shouldScroll) {
     var option = optionFor(need);
     if (!option) return false;
@@ -31,7 +35,7 @@
     option.selected = true;
     select.dispatchEvent(new Event("change", { bubbles: true }));
     if (shouldScroll) {
-      contact.scrollIntoView({ behavior: "smooth", block: "start" });
+      contact.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
       try { select.focus({ preventScroll: true }); } catch (err) { select.focus(); }
     }
     return true;
@@ -43,6 +47,10 @@
     } catch (err) {
       return null;
     }
+  }
+
+  function wantsContactScroll() {
+    return window.location.hash === "#contact";
   }
 
   function isContactHref(href) {
@@ -85,17 +93,17 @@
     else window.location.hash = "contact";
   });
 
-  function syncFromUrl(shouldScroll) {
+  function syncFromUrl() {
     var need = needFromLocation();
     if (!need) return;
-    applyNeed(need, shouldScroll || window.location.hash === "#contact");
+    applyNeed(need, wantsContactScroll());
   }
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () { syncFromUrl(true); });
+    document.addEventListener("DOMContentLoaded", syncFromUrl);
   } else {
-    syncFromUrl(true);
+    syncFromUrl();
   }
 
-  window.addEventListener("popstate", function () { syncFromUrl(true); });
+  window.addEventListener("popstate", syncFromUrl);
 })();
