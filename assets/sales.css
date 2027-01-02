@@ -56,8 +56,9 @@
 .report td.s { font-weight: 700; color: #047857; font-variant-numeric: tabular-nums; }
 .report .risk { font: 600 10px var(--mono); padding: 2px 6px; border-radius: 6px; background: #DCFCE7; color: #166534; }
 .report .risk.m { background: #FEF3C7; color: #92400E; }
-.report .fade { position: absolute; inset: auto 0 0 0; height: 90px; background: linear-gradient(transparent, #F8FAFC); }
 .report .total { margin-top: 14px; display: flex; justify-content: space-between; font: 700 15px var(--display); }
+.report .total-sub { margin-top: 4px; text-align: right; font: 500 12px/1.5 var(--mono); color: #475569; }
+.report td.s, .report th:last-child { white-space: nowrap; text-align: right; }
 .access { padding: 26px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .access pre { margin: 0; max-width: 100%; background: rgba(2,6,23,.7); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font: 12.5px/1.5 var(--mono); color: var(--slate); overflow-x: auto; }
 .access pre .k { color: var(--cyan); }

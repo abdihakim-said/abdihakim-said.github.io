@@ -133,6 +133,7 @@
       ctx.lineWidth = 1.4; ctx.beginPath();
       if (n.kind === "gate") { ctx.rect(n.x - n.r, n.y - n.r, n.r * 2, n.r * 2); } else { ctx.arc(n.x, n.y, n.r, 0, 6.283); }
       ctx.fill(); ctx.stroke();
+      if (W < 768) continue; // small screens: no labels behind the hero text
       ctx.fillStyle = "rgba(226,232,240," + (.62 + glow * .38) + ")";
       ctx.textAlign = n.side === "center" ? "center" : n.side === "right" ? "right" : "left";
       ctx.fillText(n.label, n.side === "center" ? n.x : n.side === "right" ? n.x + n.r + 4 : n.x - n.r - 4, n.y + n.r + 15);

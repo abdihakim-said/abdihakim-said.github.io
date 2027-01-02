@@ -115,7 +115,10 @@
 @media (max-width: 760px) {
   .m-cta { display: block; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50; text-align: center;
     padding: 13px 16px; border-radius: 12px; font: 600 15px var(--display); color: #041018;
-    background: linear-gradient(90deg, #38BDF8, #818CF8); box-shadow: 0 10px 30px rgba(0,0,0,.45); text-decoration: none; }
-  footer { padding-bottom: 80px; }
+    background: linear-gradient(90deg, #38BDF8, #3B82F6); box-shadow: 0 10px 30px rgba(0,0,0,.45); text-decoration: none; }
+  /* With JS, assets/sticky-cta.js adds .show after the hero buttons. Without JS the bar stays visible. */
+  .js .m-cta { visibility: hidden; opacity: 0; transform: translateY(16px); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
+  .js .m-cta.show { visibility: visible; opacity: 1; transform: none; }
+  footer { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 }
 @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; } }
