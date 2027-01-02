@@ -1,0 +1,87 @@
+# HumanLayer AI
+
+> HumanLayer AI is a London consultancy that finds and cuts waste in AWS, Azure, Google Cloud, Kubernetes and AI/LLM spend. It was founded by Abdihakim Said, a Site Reliability Engineer (SRE). Audits are read-only, and nothing changes unless a named person on your team approves it.
+
+## Who runs it
+
+Abdihakim Said is the founder and does the work directly, with no hand-off to a junior team. Abdihakim has 6 years in production infrastructure, is a Certified Kubernetes Administrator (CKA) and an AWS Certified Solutions Architect - Associate.
+
+Result: AWS costs cut by 63% at Moorfields Private Eye Hospital, while holding 99.95% uptime on patient-facing systems.
+
+## Free tools and sample
+
+- [Free Bill Autopsy](https://humanlayer.uk/autopsy): grades an AWS bill and lists the waste. It runs in the browser only, and the file is never uploaded.
+- [Spend Calculator](https://humanlayer.uk/calculator.html): gives an indicative range for cloud and AI spend you may be able to recover. It is not a quote or a guarantee.
+- [Sample Cloud Waste Audit (PDF)](https://humanlayer.uk/assets/HumanLayer-Sample-Cloud-Waste-Audit.pdf): an anonymised sample report with example data.
+
+The Bill Autopsy reads an AWS Cost and Usage Report CSV, or a Cost Explorer CSV grouped by usage type. There is no account and no sign-up. A bill alone can't show idle databases, oversized instances or unattached disks. Those need the read-only audit.
+
+## Cloud Waste Audit
+
+- Price: £495 founding price for the first 3 clients. The standard price is £995.
+- Covers: AWS, Azure or Google Cloud, including Kubernetes and AI/LLM spend.
+- Access: read-only, and you can revoke it at any time. A billing export works too.
+- Delivery: 5 working days. The report lists every saving in £ per year, how risky it is and how long it takes, followed by a 45-minute walkthrough.
+- Also included: a free 30-day re-check of your savings.
+- Guarantee: if the audit doesn't find at least 3x its fee in yearly savings, you don't pay. This applies to cloud bills of £3,000/month or more. The 50% deposit is refunded, the rest is never invoiced, and you keep the report.
+- Founding clients who are happy with the result agree to a short case study.
+
+How it works:
+
+1. Day 0: you create a read-only role with a CloudFormation or Terraform snippet.
+2. Days 1 to 3: compute, storage, Kubernetes, data transfer, commitments and AI/LLM spend are reviewed.
+3. Day 4: you get the report.
+4. Day 5: a walkthrough with your team. You choose what to do.
+
+## After the audit
+
+- **Monthly DevOps, SRE and FinOps Retainer** (£2,500/month): Ongoing cloud cost control, reliability, Kubernetes and Terraform delivery, and human-approved FinOps guardrails.
+- **FinOps or AI Guardrails Sprint** (Fixed quote from £2,950): Hands-on work over 2 to 4 weeks to implement the savings or guardrails: budgets, alerts, cost per team, human approval gates and an audit log. The audit fee is credited if booked within 60 days.
+
+## Other fixed-price services
+
+- **Kubernetes Reliability Review** (Fixed price £1,250): A 3-day review of SLOs, alerting, on-call noise, rollback safety, the deploy pipeline, Terraform drift and security gates, with a ranked fix list your team can own.
+- **AI Production Readiness Review** (Fixed price £1,250): Your LLM, RAG or agent feature checked end to end: evals, rollback, latency, cost per request, data, PII and access risks, with a go-live checklist with owners.
+- **MLOps / LLMOps Platform** (Fixed quote from £3,950): Model serving on Kubernetes or a managed service, eval gates in CI, canary releases that roll back on their own, MLflow tracking, GPU autoscaling and cost per model, delivered as Terraform and GitOps.
+- **AI Agents for your team** (Fixed quote from £3,500 per agent): Internal, multi-agent, security and Kubernetes on-call agents, each with MCP tool servers, human approval for risky actions, an audit log, budgets and evals.
+- **AI Security Quick Check** (Fixed price £395): A 90-minute session on your agent or LLM feature, then a written top-5 risk list within 2 working days.
+- **AI Agent Security Review** (Fixed price £1,450): Your agent or LLM feature tested against the OWASP Top 10 for LLM apps, with tool permissions, MCP servers and data flows mapped, and ranked fixes with code examples.
+- **Cloud IAM Least-Privilege Review** (Fixed price £950): A read-only 3-day review of unused and over-broad permissions and long-lived keys, with permission boundaries, guardrail policies and ready-to-apply Terraform changes.
+- **AI Observability Setup** (Fixed quote from £1,950): OpenTelemetry traces for every model and tool call, cost per call, team and customer, alerts on spend spikes, errors and latency, and dashboards your team and finance can read.
+
+## Common questions
+
+### Is it safe to give you access?
+
+The role is read-only and uses short sessions, so I can't change or delete anything. You create it, you can see everything it does in CloudTrail, and you can remove it the moment we're done. If you'd rather not grant access, a billing export is enough for most of the audit.
+
+### What if you don't find much?
+
+If the audit doesn't find at least 3× its fee in yearly savings, on a bill of £3,000 a month or more, you don't pay. You still keep the report.
+
+### Who actually does the work?
+
+I do, personally. There's no hand-off to a junior team. You get the same person on the kickoff call, in the analysis and on the walkthrough.
+
+### We're small. Is this worth it?
+
+If your cloud bill is under about £3,000 a month, the free calculator and a 20-minute call are probably enough. I'll tell you honestly if an audit isn't worth it.
+
+### How do contracts, invoices and IR35 work?
+
+You contract with HumanLayer AI Ltd for a fixed deliverable at a fixed price. I invoice 50% at kickoff and 50% on delivery. Fixed-scope work like this is normally outside IR35, and I'm happy to go through your contract's status determination.
+
+### Is the AI security review a penetration test?
+
+No. It's a hands-on review of how your agent, its tools, its IAM roles and its data flows are built, with test cases for prompt injection and data leaks that your team keeps. If a client or regulator needs a CREST-accredited pen test, I'll tell you and help you scope it.
+
+### What happens after the audit?
+
+Your team can do the work from the plan, or I can keep going on a £2,500/month retainer for ongoing cloud cost control, reliability and delivery. If you prefer a one-off project, I can do the work in a fixed-price sprint. If you book a sprint within 60 days, the audit fee comes off its price.
+
+## Contact
+
+- [Contact form](https://humanlayer.uk/#contact)
+- Email: abdihakim@humanlayer.uk
+- [LinkedIn](https://www.linkedin.com/in/said-devops/)
+- [GitHub](https://github.com/abdihakim-said)

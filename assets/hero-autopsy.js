@@ -6,7 +6,7 @@
   var tabs = document.querySelectorAll("[data-hau]");
   var open = document.getElementById("hau-open");
   function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
-  function range(lo, hi) { return Math.round(lo) === Math.round(hi) ? money(hi) : money(lo) + "–" + money(hi).slice(1); }
+  function range(lo, hi) { return Math.round(lo) === Math.round(hi) ? money(hi) : money(lo) + " to " + money(hi); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function show(key) {
     var s = B.SAMPLES[key]; if (!s) return;

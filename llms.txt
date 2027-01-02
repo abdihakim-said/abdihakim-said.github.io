@@ -1,0 +1,27 @@
+# HumanLayer AI
+
+> HumanLayer AI is a London consultancy that finds and cuts waste in AWS, Azure, Google Cloud, Kubernetes and AI/LLM spend. It was founded by Abdihakim Said, a Site Reliability Engineer (SRE). Audits are read-only, and nothing changes unless a named person on your team approves it.
+
+## Free tools and sample
+
+- [Free Bill Autopsy](https://humanlayer.uk/autopsy): grades an AWS bill and lists the waste. It runs in the browser only, and the file is never uploaded.
+- [Spend Calculator](https://humanlayer.uk/calculator.html): gives an indicative range for cloud and AI spend you may be able to recover. It is not a quote or a guarantee.
+- [Sample Cloud Waste Audit (PDF)](https://humanlayer.uk/assets/HumanLayer-Sample-Cloud-Waste-Audit.pdf): an anonymised sample report with example data.
+
+## Main services
+
+- [Cloud Waste Audit](https://humanlayer.uk/#offers): £495 founding price for the first 3 clients, then £995. Read-only, with a report in 5 working days. 3x yearly savings guarantee on cloud bills of £3,000/month or more.
+- [Monthly DevOps, SRE and FinOps Retainer](https://humanlayer.uk/#offers): £2,500/month.
+- [FinOps or AI Guardrails Sprint](https://humanlayer.uk/#offers): fixed quote from £2,950.
+
+## Contact
+
+- [Contact form](https://humanlayer.uk/#contact)
+- Email: abdihakim@humanlayer.uk
+- [LinkedIn](https://www.linkedin.com/in/said-devops/)
+- [GitHub](https://github.com/abdihakim-said)
+
+## Optional
+
+- [Full version for AI tools](https://humanlayer.uk/llms-full.txt): all services, prices and common questions.
+- [Privacy notice](https://humanlayer.uk/privacy.html)
