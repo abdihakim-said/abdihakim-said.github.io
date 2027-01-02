@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Waste Audit | Find the waste in your AWS bill in 5 working days | HumanLayer AI</title>
+<script>document.documentElement.classList.add("js")</script>
+<meta name="description" content="A read-only AWS cost audit for UK teams with a bill of £3,000+ a month. £495 founding price for the first 3 clients, then £995. If I don't find 3x the fee in yearly savings, you don't pay.">
+<link rel="canonical" href="https://humanlayer.uk/audit">
+<meta name="theme-color" content="#050914">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HumanLayer AI">
+<meta property="og:title" content="Find the waste in your AWS bill in 5 working days">
+<meta property="og:description" content="Read-only Cloud Waste Audit. £495 founding price for the first 3 clients, then £995. If I don't find 3x the fee in yearly savings, you don't pay.">
+<meta property="og:url" content="https://humanlayer.uk/audit">
+<meta property="og:image" content="https://humanlayer.uk/assets/video/cloud-waste-audit-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://humanlayer.uk/assets/video/cloud-waste-audit-poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/audit.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><canvas id="space-architecture"></canvas></div>
+
+<div class="page">
+<header class="nav lp-nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="HumanLayer AI, home">
+      <svg viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" rx="100" fill="#0A1128"/><g transform="translate(200 200) scale(1.12) translate(-200 -180)"><polygon points="80,216 200,276 200,292 80,232" fill="#1E2A4A"/><polygon points="320,216 200,276 200,292 320,232" fill="#25335A"/><polygon points="200,156 320,216 200,276 80,216" fill="#2E3E6B"/><polygon points="80,172 200,232 200,248 80,188" fill="#2F5BC0"/><polygon points="320,172 200,232 200,248 320,188" fill="#3B6FE0"/><polygon points="200,112 320,172 200,232 80,172" fill="#3B82F6"/><polygon points="80,128 200,188 200,204 80,144" fill="#1C8FC4"/><polygon points="320,128 200,188 200,204 320,144" fill="#22A6E0"/><polygon points="200,68 320,128 200,188 80,128" fill="#38BDF8"/></g></svg>
+      <span>HumanLayer AI</span>
+    </a>
+    <a class="btn btn-primary" href="#apply">Apply for a short call</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="lp-hero">
+  <div class="wrap">
+    <div>
+      <p class="lp-for">For UK teams with an AWS bill of £3,000+ a month</p>
+      <h1>Find the waste in your AWS bill <span class="grad">in 5 working days.</span></h1>
+      <p class="lp-sub">A read-only audit by an SRE who cut AWS costs by 63% at Moorfields Private Eye Hospital, with patient systems at 99.95% uptime.</p>
+      <div class="lp-cta">
+        <a class="btn btn-primary" href="#apply">Apply for a short call</a>
+        <p class="lp-price"><strong>£495 founding price</strong> for the first 3 clients, then £995. If I don't find 3x the fee, you don't pay.</p>
+      </div>
+    </div>
+    <div>
+      <div class="lp-video-wrap">
+      <div class="lp-video" id="vsl">
+        <video preload="none" playsinline controls poster="assets/video/cloud-waste-audit-poster.jpg" aria-label="Video: how the Cloud Waste Audit works, 1 minute 53 seconds, with voiceover and captions">
+          <source src="assets/video/cloud-waste-audit.mp4" type="video/mp4">
+        </video>
+        <button class="lp-play" type="button" aria-label="Play the video, 2 minutes 35 seconds">
+          <span><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#38BDF8"/><path d="M13.5 10.5v13l10-6.5z" fill="#041018"/></svg>Watch how it works · 1:53</span>
+        </button>
+      </div>
+      <span class="chip chip-a" aria-hidden="true"><b>●</b> idle servers found</span>
+      <span class="chip chip-b" aria-hidden="true"><b>✓</b> read-only role</span>
+      <span class="chip chip-c" aria-hidden="true"><b>◆</b> savings ranked by risk</span>
+      </div>
+      <p class="lp-vnote">Turn your sound on. Captions are in the video too.</p>
+    </div>
+  </div>
+</section>
+
+<section id="waste">
+  <div class="reveal wrap lp-bill-grid">
+    <div class="glass bill" id="bill" aria-label="Example AWS bill with the three common kinds of waste marked">
+      <div class="bill-top"><span>Example AWS bill</span><span>monthly</span></div>
+      <div class="bill-line ok"><span>RDS · production database <em>· in use</em></span><span class="bill-tag">keep</span></div>
+      <div class="bill-line waste"><span>EC2 · large servers <em>· mostly idle</em></span><span class="bill-tag">too big</span></div>
+      <div class="bill-line ok"><span>S3 · app storage <em>· in use</em></span><span class="bill-tag">keep</span></div>
+      <div class="bill-line waste"><span>EC2 · test environment <em>· on all weekend</em></span><span class="bill-tag">switch off</span></div>
+      <div class="bill-line ok"><span>CloudFront · website <em>· in use</em></span><span class="bill-tag">keep</span></div>
+      <div class="bill-line waste"><span>EBS · old snapshots and volumes <em>· no owner</em></span><span class="bill-tag">delete</span></div>
+      <div class="bill-foot">Illustration only. Your audit uses your real bill.</div>
+      <div class="bill-scan" aria-hidden="true"></div>
+    </div>
+    <div>
+      <h2>Where the money usually goes</h2>
+      <ul class="lp-pains">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><div><b>Servers bigger than they need to be</b><span>Sized for a launch day, then never changed.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Test environments running all weekend</b><span>Nobody uses them on Saturday, but you still pay.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M6 7l1 13h10l1-13M9 7V4h6v3"/></svg><div><b>Old snapshots and volumes nobody remembers</b><span>Left behind by projects that ended long ago.</span></div></li>
+      </ul>
+      <p class="lp-after">It builds up slowly, and nobody has time to read the bill line by line.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How the audit works</h2>
+      <p>You stay in control the whole time. I can read, but I can't change anything.</p>
+    </div>
+    <ol class="steps reveal">
+      <li class="step"><div class="step-n" aria-hidden="true">1</div><h3>You give me a read-only role</h3><p>I send you the exact policy first, so you see what I can read.</p></li>
+      <li class="step"><div class="step-n" aria-hidden="true">2</div><h3>I go through your account</h3><p>Your resources and your bill, line by line.</p></li>
+      <li class="step"><div class="step-n" aria-hidden="true">3</div><h3>You get every saving</h3><p>Each one with its yearly value and its risk, quick wins first.</p></li>
+      <li class="step"><div class="step-n" aria-hidden="true">4</div><h3>We go through it together</h3><p>A 30-minute call, so your team knows what to do next.</p></li>
+    </ol>
+    <p class="steps-done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Done in 5 working days</p>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <div class="reveal glass who">
+      <div class="who-photo"><img src="assets/abdihakim-said.jpg" width="600" height="600" alt="Abdihakim Said" loading="lazy"></div>
+      <div>
+        <h2>I do the work myself</h2>
+        <p class="who-role">Abdihakim Said, SRE and platform engineer, London</p>
+        <div class="badges"><span class="badge">CKA</span><span class="badge">AWS Solutions Architect Associate</span></div>
+        <div class="stats">
+          <div class="stat"><b>63%</b><span>lower AWS costs at Moorfields Private Eye Hospital</span></div>
+          <div class="stat"><b>99.95%</b><span>uptime for patient systems at the same time</span></div>
+        </div>
+        <a class="who-link" href="https://github.com/abdihakim-said/aws-finops-platform" target="_blank" rel="noopener">See my open-source FinOps platform on GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guarantee">
+  <div class="wrap">
+    <div class="reveal glass guarantee">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l20 7v16c0 13-8.5 23-20 29C20.5 52 12 42 12 29V13z"/><path d="M23 32l6.5 6.5L42 26"/></svg>
+      <div>
+        <h2>If I don't find 3x my fee, you don't pay</h2>
+        <p>If your bill is £3,000 a month or more and I find less than 3 times the fee in yearly savings, you pay nothing.</p>
+      </div>
+      <div class="g-price"><b>£495</b><span>founding price, first 3 clients (then £995)</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="apply">
+  <div class="wrap apply">
+    <div>
+      <h2>Apply for a short call</h2>
+      <p class="lede" style="margin-top:12px">Six quick questions. I read every answer myself and reply within one working day.</p>
+    </div>
+    <div>
+      <form class="glass apply-form" id="apply-form" action="https://formspree.io/f/xpwagqko" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="Cloud Waste Audit application (humanlayer.uk/audit)">
+        <input type="hidden" name="source" value="audit landing page">
+        <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+        <div class="progress" aria-hidden="true"><span class="progress-n">1 / 6</span><div class="progress-bar"><i></i></div></div>
+
+        <div class="q"><label>Your name<input type="text" name="name" autocomplete="name" required></label></div>
+        <div class="q"><label>Work email<input type="email" name="email" autocomplete="email" required></label></div>
+        <div class="q"><label>Company name<input type="text" name="company" autocomplete="organization" required></label></div>
+        <fieldset class="q"><legend>Roughly how much is your monthly AWS bill?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="monthly_aws_bill" value="Under £3k" required><span>Under £3k</span></label>
+            <label class="choice"><input type="radio" name="monthly_aws_bill" value="£3k to £10k"><span>£3k to £10k</span></label>
+            <label class="choice"><input type="radio" name="monthly_aws_bill" value="£10k to £50k"><span>£10k to £50k</span></label>
+            <label class="choice"><input type="radio" name="monthly_aws_bill" value="£50k+"><span>£50k+</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q"><legend>Do you run AI or LLM workloads in production?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="ai_in_production" value="Yes" required><span>Yes</span></label>
+            <label class="choice"><input type="radio" name="ai_in_production" value="No"><span>No</span></label>
+            <label class="choice"><input type="radio" name="ai_in_production" value="Starting soon"><span>Starting soon</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q"><legend>When do you want to start?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="start" value="This month" required><span>This month</span></label>
+            <label class="choice"><input type="radio" name="start" value="Next month"><span>Next month</span></label>
+            <label class="choice"><input type="radio" name="start" value="Just looking"><span>Just looking</span></label>
+          </div>
+        </fieldset>
+
+        <p class="form-err" role="alert"></p>
+        <div class="form-nav">
+          <button type="button" class="btn btn-ghost" data-back hidden>Back</button>
+          <button type="button" class="btn btn-primary" data-next>Next</button>
+          <button type="submit" class="btn btn-primary" data-send>Send my answers</button>
+        </div>
+        <p class="form-privacy">I only use your details to reply to you. No tracking cookies. <a href="privacy.html">Privacy notice</a>.</p>
+      </form>
+
+      <div class="glass thanks" id="thanks" hidden tabindex="-1">
+        <h3>Thanks, your answers are in.</h3>
+        <p>I'll email you within one working day with a few times for a 20-minute call.</p>
+        <p class="small-bill" hidden>One note: the 3x guarantee is for bills of £3,000 a month or more. You're still very welcome to have the call, and I'll tell you honestly if the audit is worth it for you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head"><h2>Questions people ask</h2></div>
+    <div class="reveal faq">
+      <details class="glass"><summary>Can you change anything in my account?</summary><p>No. The role is read-only, and you see the exact policy before you create it.</p></details>
+      <details class="glass"><summary>What do I get at the end?</summary><p>A list of every saving with its yearly value and its risk, a plan in the right order, and a 30-minute call to go through it.</p></details>
+      <details class="glass"><summary>How long does it take?</summary><p>5 working days from the day the read-only role works.</p></details>
+      <details class="glass"><summary>What if you find nothing?</summary><p>If your bill is £3,000 a month or more and I find less than 3 times the fee in yearly savings, you don't pay.</p></details>
+      <details class="glass"><summary>Do you make the fixes too?</summary><p>Yes, if you want. That is a separate sprint with its own fixed price, agreed after the audit.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="lp-end">
+  <div class="wrap">
+    <h2>Is your AWS bill still growing?</h2>
+    <a class="btn btn-primary" href="#apply" style="padding:15px 24px;font-size:16px">Apply for a short call</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>HumanLayer AI Ltd · London</p>
+    <p><a href="/">humanlayer.uk</a> · <a href="https://www.linkedin.com/in/said-devops/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:abdihakim@humanlayer.uk">abdihakim@humanlayer.uk</a> · <a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
+</div>
+
+<script src="assets/architecture-bg.js"></script>
+<script src="assets/audit.js"></script>
+</body>
+</html>
