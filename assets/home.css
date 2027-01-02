@@ -33,6 +33,10 @@
 .hero-review { margin: 12px 0 0; font-size: 15px; }
 .hero-review a { color: var(--cyan); font-weight: 600; text-decoration: none; }
 .hero-review a:hover { text-decoration: underline; }
+.hero-sample { margin: 12px 0 0; font-size: 15px; }
+.hero-sample a { color: var(--cyan); font-weight: 600; text-decoration: none; }
+.hero-sample a:hover { text-decoration: underline; }
+.hero-sample a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .hero-after { color: var(--slate); font-size: 15.5px; line-height: 1.55; max-width: 38em; margin-top: 16px; }
 .hero-after a { color: var(--cyan); }
 .hero-after strong { color: var(--white); font-weight: 600; }
