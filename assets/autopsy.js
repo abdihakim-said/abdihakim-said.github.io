@@ -445,8 +445,8 @@
       + '<button class="btn btn-ghost" type="button" id="au-share">Copy LinkedIn post</button></div><p class="au-small" id="au-msg" role="status"></p></div>';
 
     html += '<div class="glass au-panel au-cta"><h3>Want the full autopsy?</h3><p>The bill shows what you pay for, not what\'s idle. The Cloud Waste Audit adds read-only checks for idle databases, oversized instances and orphaned disks. It is £495 for the first 3 founding clients (£995 standard), with the report in 5 working days. If it finds less than 3× the fee in yearly savings, you don\'t pay (bills of £3k a month or more).</p>'
-      + '<div class="au-cta-actions"><a class="btn btn-primary" href="index.html#contact">Book a free 20-min review</a>'
-      + '<a class="btn btn-ghost" href="index.html#offers">Claim a £495 founding spot</a></div>'
+      + '<div class="au-cta-actions"><a class="btn btn-primary" href="index.html?need=review#contact">Book a free 20-min review</a>'
+      + '<a class="btn btn-ghost" href="index.html?need=audit#contact">Claim a £495 founding spot</a></div>'
       + '<a class="au-link" href="https://www.linkedin.com/newsletters/cloud-bill-autopsy-7541552489674760192/" target="_blank" rel="noopener">Or get one bill trap a week in the newsletter</a></div>';
     if (ASK_URL) {
       html += '<div class="glass au-panel au-ask" id="au-ask"><h3>Ask about this bill</h3>'
@@ -495,7 +495,7 @@
           else if (b.answer) {
             html = '<div class="au-ask-a"><p class="au-small">Q: ' + esc(q) + "</p><p>" + esc(b.answer) + "</p>"
               + (b.used_findings && b.used_findings.length ? '<p class="au-small">From findings: ' + esc(b.used_findings.map(function (id) { var f = res.findings[+id.slice(1) - 1]; return f ? f.title : id; }).join(", ")) + "</p>" : "")
-              + (b.checked ? '<p class="au-small">Every number checked against your findings.</p>' : '<p class="au-small"><a href="index.html#contact">Book a 20-min call</a></p>')
+              + (b.checked ? '<p class="au-small">Every number checked against your findings.</p>' : '<p class="au-small"><a href="index.html?need=review#contact">Book a 20-min call</a></p>')
               + "</div>";
           } else html = "<p>Ask is not available right now. Your findings above are still complete.</p>";
           out.innerHTML = html;
