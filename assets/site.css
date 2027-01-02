@@ -425,6 +425,11 @@ section { padding-block: 88px; }
 .price span { display: block; font: 500 12px var(--mono); color: var(--muted); margin-top: 8px; letter-spacing: 0.04em; text-transform: uppercase; }
 .offer p { color: var(--muted); }
 .offer .btn { align-self: flex-start; margin-top: auto; }
+.offer-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-top: auto; }
+.offer-actions .btn { margin-top: 0; }
+.sample-audit { color: var(--cyan); font-weight: 600; font-size: 14px; text-decoration: none; }
+.sample-audit:hover { text-decoration: underline; }
+.sample-audit:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 
 /* Contact */
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 36px; }
